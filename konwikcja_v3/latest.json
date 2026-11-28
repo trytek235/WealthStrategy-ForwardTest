@@ -1,7 +1,7 @@
 {
   "schema": "konwikcja_v3_shadow_v1",
   "spec_version": "v3.0",
-  "updated_utc": "2026-11-27T20:44:58Z",
+  "updated_utc": "2026-11-28T20:36:19Z",
   "signal_date": "20261127",
   "anchor_date": "20261124",
   "wig_close": 154629.6719,
@@ -11,13 +11,13 @@
     "pool_size": 30,
     "mapped_bankier_count": 30,
     "espi_items_45d": 170,
-    "espi_archived_added": 44,
+    "espi_archived_added": 2,
     "rek_items_120d": 18,
-    "rek_archived_added": 1,
+    "rek_archived_added": 0,
     "knf_shorts_total": 27,
     "bos_mentions_count": 0,
-    "ollama_calls_made": 13,
-    "ollama_cache_hits": 152,
+    "ollama_calls_made": 0,
+    "ollama_cache_hits": 165,
     "ollama_errors": 0
   },
   "top3_vet_full": [
@@ -124,17 +124,17 @@
     {
       "ticker": "PCO",
       "name": "PCO",
-      "score": 80.32,
+      "score": 83.32,
       "p1_vet": null,
       "p1_core": null,
-      "p2_hard_signals": 77.09,
+      "p2_hard_signals": 81.09,
       "p3_risk_flow": 90.0,
       "conv1": 0.0,
       "conv2": 0.0,
       "momentum": 13.48,
       "espi_score_raw": 3.215,
       "broker_score_raw": 0.7,
-      "insider_score_raw": 0.0,
+      "insider_score_raw": 1.0,
       "knf_short_pct": 0.0
     },
     {
@@ -189,11 +189,11 @@
       "sent2": 50.0,
       "uniq90": 0,
       "ok2": false,
-      "p2_hard_signals": 77.09,
+      "p2_hard_signals": 81.09,
       "p3_risk_flow": 90.0,
       "espi_score_raw": 3.215,
       "broker_score_raw": 0.7,
-      "insider_score_raw": 0.0,
+      "insider_score_raw": 1.0,
       "knf_short_pct": 0.0,
       "whale_acc": false,
       "whale_dist": false,
@@ -239,12 +239,25 @@
           "institution": "William O'Neil & Co"
         }
       ],
-      "insider_events": [],
+      "insider_events": [
+        {
+          "date": "2026-11-23",
+          "kind": "art69",
+          "delta": 0.5,
+          "label": "🟢 ZWIĘKSZENIE (>5%)"
+        },
+        {
+          "date": "2026-11-16",
+          "kind": "art69",
+          "delta": 0.5,
+          "label": "🟢 ZWIĘKSZENIE (>5%)"
+        }
+      ],
       "p1_vet": null,
       "p1_core": null,
       "v3_score_vet": null,
       "v3_score_core": null,
-      "v3_score_hard_only": 80.32,
+      "v3_score_hard_only": 83.32,
       "dual_veto": {
         "vetoed": false,
         "source": "none",
@@ -736,16 +749,16 @@
         "vetoed": false,
         "source": "forum_ollama",
         "status": "rejected",
-        "reason": "nie ma żadnego realnego ryzyka w tym fragmencie",
+        "reason": "nie ma żadnych realnych ryzyk w tym fragmencie",
         "detail": {
           "model": "llama3.1:8b",
           "prompt_sha256": "3451342720ca45f0e6d4c7132f2f50cef9308725f8276f5bf94e4700e4056172",
-          "created_at": "2026-11-27T20:44:54Z",
+          "created_at": "2026-11-28T20:36:16Z",
           "rf_hits_count": 6,
           "status": "rejected",
           "is_genuine_red_flag": false,
-          "reason": "nie ma żadnego realnego ryzyka w tym fragmencie",
-          "raw_response": "{\"is_genuine_red_flag\": false, \"reason\": \"nie ma żadnego realnego ryzyka w tym fragmencie\"}"
+          "reason": "nie ma żadnych realnych ryzyk w tym fragmencie",
+          "raw_response": "{\"is_genuine_red_flag\": false, \"reason\": \"nie ma żadnych realnych ryzyk w tym fragmencie\"}"
         }
       }
     },
@@ -947,7 +960,7 @@
         "detail": {
           "model": "llama3.1:8b",
           "prompt_sha256": "38d8bebdb70ad72ac0b4af9b10f2d42d0428bb867a12b022917c2ff8fcfe28ab",
-          "created_at": "2026-11-27T20:44:51Z",
+          "created_at": "2026-11-28T20:36:04Z",
           "rf_hits_count": 1,
           "status": "rejected",
           "is_genuine_red_flag": false,
