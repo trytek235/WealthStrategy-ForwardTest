@@ -1,0 +1,116 @@
+{
+ "schema": "nowe_strategie_shadow_v1",
+ "variants": {
+  "NS1_MOM3_WIG_SMA200": {
+   "name": "Momentum mWIG40 TOP3 + filtr trendu WIG<SMA200 (kontrola miesieczna)",
+   "registration_type": "EX_ANTE",
+   "anchor_signal": "2026-11-27",
+   "units": {},
+   "cash_units": 100.0,
+   "units_gross": {},
+   "cash_units_gross": 100.0,
+   "pending": {
+    "signal_date": "2026-11-27",
+    "target": {
+     "ASB": 0.333333,
+     "BFT": 0.333333,
+     "BNP": 0.333333
+    },
+    "reason": "rebalans/powrot"
+   },
+   "rebalance_history": [],
+   "last_signal_date": "2026-11-27",
+   "equity_curve": [],
+   "last_rebal_n": 0
+  },
+  "NS2_MOM10_M40S80_CAP15": {
+   "name": "Momentum TOP10 mWIG40+sWIG80, obrot>=500 tys., limit 15%/spolke",
+   "registration_type": "EX_ANTE",
+   "anchor_signal": "2026-11-27",
+   "units": {},
+   "cash_units": 100.0,
+   "units_gross": {},
+   "cash_units_gross": 100.0,
+   "pending": {
+    "signal_date": "2026-11-27",
+    "target": {
+     "TOA": 0.1,
+     "ASB": 0.1,
+     "KGN": 0.1,
+     "SGN": 0.1,
+     "BFT": 0.1,
+     "BNP": 0.1,
+     "MAB": 0.1,
+     "VOX": 0.1,
+     "ACP": 0.1,
+     "STX": 0.1
+    },
+    "reason": "rebalans"
+   },
+   "rebalance_history": [],
+   "last_signal_date": "2026-11-27",
+   "equity_curve": [],
+   "last_rebal_n": 0
+  },
+  "NS3_DUAL_MOM_12M": {
+   "name": "Dual momentum 12 mies.: mWIG40TR / S&P500 PLN / obligacje TBSP",
+   "registration_type": "EX_ANTE",
+   "anchor_signal": "2026-11-27",
+   "units": {},
+   "cash_units": 100.0,
+   "units_gross": {},
+   "cash_units_gross": 100.0,
+   "pending": {
+    "signal_date": "2026-11-27",
+    "target": {
+     "mWIG40TR": 1.0
+    },
+    "reason": "12m: mWIG40TR 35.8%, S&P PLN 21.9%, gotowka 3.9% -> mWIG40TR"
+   },
+   "rebalance_history": [],
+   "last_signal_date": "2026-11-27",
+   "equity_curve": [],
+   "last_rebal_n": 0
+  },
+  "NS4_MOM_ROE_TOP3": {
+   "name": "mWIG40 TOP3: 50% momentum 90d + 50% ROE",
+   "registration_type": "EX_ANTE",
+   "anchor_signal": "2026-11-27",
+   "units": {},
+   "cash_units": 100.0,
+   "units_gross": {},
+   "cash_units_gross": 100.0,
+   "pending": {
+    "signal_date": "2026-11-27",
+    "target": {
+     "HUG": 0.333333,
+     "BFT": 0.333333,
+     "ASB": 0.333333
+    },
+    "reason": "rebalans"
+   },
+   "rebalance_history": [],
+   "last_signal_date": "2026-11-27",
+   "equity_curve": [],
+   "last_rebal_n": 0
+  }
+ },
+ "as_of": "2026-11-27",
+ "data_freshness": {
+  "USDPLN": "2026-11-29",
+  "SPX": "2026-11-27",
+  "TBSP_ETF": "2026-11-27",
+  "CASH_ETF": "2026-11-27",
+  "WIG": "2026-11-27",
+  "mWIG40TR": "2026-11-27"
+ },
+ "stooq_indicators_last_date": "2026-09-10",
+ "cost_one_way_pct": 0.15,
+ "spec": {
+  "NS1_MOM3_WIG_SMA200": "Momentum mWIG40 TOP3 + filtr trendu WIG<SMA200 (kontrola miesieczna)",
+  "NS2_MOM10_M40S80_CAP15": "Momentum TOP10 mWIG40+sWIG80, obrot>=500 tys., limit 15%/spolke",
+  "NS3_DUAL_MOM_12M": "Dual momentum 12 mies.: mWIG40TR / S&P500 PLN / obligacje TBSP",
+  "NS4_MOM_ROE_TOP3": "mWIG40 TOP3: 50% momentum 90d + 50% ROE"
+ },
+ "note": "Shadow forward-test, papierowy portfel 100 zl na wariant. Sygnal po zamknieciu sesji t, wykonanie po zamknieciu sesji t+1."
+}

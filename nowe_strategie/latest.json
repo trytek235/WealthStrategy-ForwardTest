@@ -1,0 +1,70 @@
+{
+ "as_of": "2026-11-27",
+ "variants": {
+  "NS1_MOM3_WIG_SMA200": {
+   "cumulative_net_return_pct": null,
+   "excess_net_pp": null,
+   "max_drawdown_pct": null,
+   "current_holdings": null,
+   "pending": {
+    "signal_date": "2026-11-27",
+    "target": {
+     "ASB": 0.333333,
+     "BFT": 0.333333,
+     "BNP": 0.333333
+    },
+    "reason": "rebalans/powrot"
+   }
+  },
+  "NS2_MOM10_M40S80_CAP15": {
+   "cumulative_net_return_pct": null,
+   "excess_net_pp": null,
+   "max_drawdown_pct": null,
+   "current_holdings": null,
+   "pending": {
+    "signal_date": "2026-11-27",
+    "target": {
+     "TOA": 0.1,
+     "ASB": 0.1,
+     "KGN": 0.1,
+     "SGN": 0.1,
+     "BFT": 0.1,
+     "BNP": 0.1,
+     "MAB": 0.1,
+     "VOX": 0.1,
+     "ACP": 0.1,
+     "STX": 0.1
+    },
+    "reason": "rebalans"
+   }
+  },
+  "NS3_DUAL_MOM_12M": {
+   "cumulative_net_return_pct": null,
+   "excess_net_pp": null,
+   "max_drawdown_pct": null,
+   "current_holdings": null,
+   "pending": {
+    "signal_date": "2026-11-27",
+    "target": {
+     "mWIG40TR": 1.0
+    },
+    "reason": "12m: mWIG40TR 35.8%, S&P PLN 21.9%, gotowka 3.9% -> mWIG40TR"
+   }
+  },
+  "NS4_MOM_ROE_TOP3": {
+   "cumulative_net_return_pct": null,
+   "excess_net_pp": null,
+   "max_drawdown_pct": null,
+   "current_holdings": null,
+   "pending": {
+    "signal_date": "2026-11-27",
+    "target": {
+     "HUG": 0.333333,
+     "BFT": 0.333333,
+     "ASB": 0.333333
+    },
+    "reason": "rebalans"
+   }
+  }
+ }
+}
