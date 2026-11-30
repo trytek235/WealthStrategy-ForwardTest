@@ -11,13 +11,13 @@
     "6_V1_VET_WEEKLY_BUF5",
     "7_V1_VET_MONTHLY_BUF5_RFVETO"
   ],
-  "updated": "20261127",
+  "updated": "20261130",
   "cost_levels_reported_pct": {
     "c015": 0.15,
     "c050": 0.5
   },
   "next_semi_rebalance_signal_date": "20270201",
-  "next_monthly_rebalance_signal_date": "20261130",
+  "next_monthly_rebalance_signal_date": "20261230",
   "next_biweekly_rebalance_signal_date": "20261211",
   "next_weekly_rebalance_signal_date": "20261204",
   "semi_annual_cycle_2026_09_24": {
@@ -35,49 +35,49 @@
           "DIG"
         ],
         "entry_date": "20260925",
-        "as_of": "20261127",
+        "as_of": "20261130",
         "entry_prices": {
           "DAD": 97.4,
           "LPP": 24900.0,
           "DIG": 385.0
         },
         "current_prices": {
-          "DAD": 75.6,
+          "DAD": 77.7,
           "LPP": 28120.0,
-          "DIG": 283.4
+          "DIG": 291.0
         },
         "ticker_returns_pct": {
-          "DAD": -22.38,
+          "DAD": -20.23,
           "LPP": 12.93,
-          "DIG": -26.39
+          "DIG": -24.42
         },
         "priced_tickers_count": 3,
-        "portfolio_gross_return_pct": -11.95,
-        "portfolio_net_return_pct": -12.39,
+        "portfolio_gross_return_pct": -10.57,
+        "portfolio_net_return_pct": -11.02,
         "costs": {
           "gross": {
             "one_way_cost_pct": 0.0,
-            "net_after_entry_pct": -11.95,
-            "liquidation_net_pct": -11.95
+            "net_after_entry_pct": -10.57,
+            "liquidation_net_pct": -10.57
           },
           "c015": {
             "one_way_cost_pct": 0.15,
-            "net_after_entry_pct": -12.08,
-            "liquidation_net_pct": -12.21
+            "net_after_entry_pct": -10.7,
+            "liquidation_net_pct": -10.84
           },
           "c050": {
             "one_way_cost_pct": 0.5,
-            "net_after_entry_pct": -12.39,
-            "liquidation_net_pct": -12.82
+            "net_after_entry_pct": -11.02,
+            "liquidation_net_pct": -11.46
           },
           "spec": {
             "one_way_cost_pct": 0.5,
-            "net_after_entry_pct": -12.39,
-            "liquidation_net_pct": -12.82
+            "net_after_entry_pct": -11.02,
+            "liquidation_net_pct": -11.46
           }
         },
-        "wig_return_pct": -1.62,
-        "excess_net_vs_wig_pp": -10.77,
+        "wig_return_pct": -1.12,
+        "excess_net_vs_wig_pp": -9.9,
         "data_quality_flags": {
           "tickers": {},
           "wig": [
@@ -92,49 +92,49 @@
           "ASB"
         ],
         "entry_date": "20260925",
-        "as_of": "20261127",
+        "as_of": "20261130",
         "entry_prices": {
           "DAD": 97.4,
           "APR": 30.0,
           "ASB": 173.7
         },
         "current_prices": {
-          "DAD": 75.6,
-          "APR": 27.4,
-          "ASB": 148.5
+          "DAD": 77.7,
+          "APR": 28.05,
+          "ASB": 154.7
         },
         "ticker_returns_pct": {
-          "DAD": -22.38,
-          "APR": -8.67,
-          "ASB": -14.51
+          "DAD": -20.23,
+          "APR": -6.5,
+          "ASB": -10.94
         },
         "priced_tickers_count": 3,
-        "portfolio_gross_return_pct": -15.19,
-        "portfolio_net_return_pct": -15.61,
+        "portfolio_gross_return_pct": -12.55,
+        "portfolio_net_return_pct": -12.99,
         "costs": {
           "gross": {
             "one_way_cost_pct": 0.0,
-            "net_after_entry_pct": -15.19,
-            "liquidation_net_pct": -15.19
+            "net_after_entry_pct": -12.55,
+            "liquidation_net_pct": -12.55
           },
           "c015": {
             "one_way_cost_pct": 0.15,
-            "net_after_entry_pct": -15.31,
-            "liquidation_net_pct": -15.44
+            "net_after_entry_pct": -12.69,
+            "liquidation_net_pct": -12.82
           },
           "c050": {
             "one_way_cost_pct": 0.5,
-            "net_after_entry_pct": -15.61,
-            "liquidation_net_pct": -16.03
+            "net_after_entry_pct": -12.99,
+            "liquidation_net_pct": -13.43
           },
           "spec": {
             "one_way_cost_pct": 0.5,
-            "net_after_entry_pct": -15.61,
-            "liquidation_net_pct": -16.03
+            "net_after_entry_pct": -12.99,
+            "liquidation_net_pct": -13.43
           }
         },
-        "wig_return_pct": -1.62,
-        "excess_net_vs_wig_pp": -13.99,
+        "wig_return_pct": -1.12,
+        "excess_net_vs_wig_pp": -11.87,
         "data_quality_flags": {
           "tickers": {},
           "wig": [
@@ -149,49 +149,49 @@
           "ENG"
         ],
         "entry_date": "20260925",
-        "as_of": "20261127",
+        "as_of": "20261130",
         "entry_prices": {
           "ASB": 173.7,
           "S2B": 68.8,
           "ENG": 27.35
         },
         "current_prices": {
-          "ASB": 148.5,
-          "S2B": 51.4,
+          "ASB": 154.7,
+          "S2B": 51.66,
           "ENG": 27.45
         },
         "ticker_returns_pct": {
-          "ASB": -14.51,
-          "S2B": -25.29,
+          "ASB": -10.94,
+          "S2B": -24.91,
           "ENG": 0.37
         },
         "priced_tickers_count": 3,
-        "portfolio_gross_return_pct": -13.14,
-        "portfolio_net_return_pct": -13.58,
+        "portfolio_gross_return_pct": -11.83,
+        "portfolio_net_return_pct": -12.27,
         "costs": {
           "gross": {
             "one_way_cost_pct": 0.0,
-            "net_after_entry_pct": -13.14,
-            "liquidation_net_pct": -13.14
+            "net_after_entry_pct": -11.83,
+            "liquidation_net_pct": -11.83
           },
           "c015": {
             "one_way_cost_pct": 0.15,
-            "net_after_entry_pct": -13.27,
-            "liquidation_net_pct": -13.4
+            "net_after_entry_pct": -11.96,
+            "liquidation_net_pct": -12.09
           },
           "c050": {
             "one_way_cost_pct": 0.5,
-            "net_after_entry_pct": -13.58,
-            "liquidation_net_pct": -14.01
+            "net_after_entry_pct": -12.27,
+            "liquidation_net_pct": -12.71
           },
           "spec": {
             "one_way_cost_pct": 0.5,
-            "net_after_entry_pct": -13.58,
-            "liquidation_net_pct": -14.01
+            "net_after_entry_pct": -12.27,
+            "liquidation_net_pct": -12.71
           }
         },
-        "wig_return_pct": -1.62,
-        "excess_net_vs_wig_pp": -11.96,
+        "wig_return_pct": -1.12,
+        "excess_net_vs_wig_pp": -11.15,
         "data_quality_flags": {
           "tickers": {},
           "wig": [
@@ -206,49 +206,49 @@
           "ENG"
         ],
         "entry_date": "20260925",
-        "as_of": "20261127",
+        "as_of": "20261130",
         "entry_prices": {
           "ASB": 173.7,
           "S2B": 68.8,
           "ENG": 27.35
         },
         "current_prices": {
-          "ASB": 148.5,
-          "S2B": 51.4,
+          "ASB": 154.7,
+          "S2B": 51.66,
           "ENG": 27.45
         },
         "ticker_returns_pct": {
-          "ASB": -14.51,
-          "S2B": -25.29,
+          "ASB": -10.94,
+          "S2B": -24.91,
           "ENG": 0.37
         },
         "priced_tickers_count": 3,
-        "portfolio_gross_return_pct": -13.14,
-        "portfolio_net_return_pct": -13.58,
+        "portfolio_gross_return_pct": -11.83,
+        "portfolio_net_return_pct": -12.27,
         "costs": {
           "gross": {
             "one_way_cost_pct": 0.0,
-            "net_after_entry_pct": -13.14,
-            "liquidation_net_pct": -13.14
+            "net_after_entry_pct": -11.83,
+            "liquidation_net_pct": -11.83
           },
           "c015": {
             "one_way_cost_pct": 0.15,
-            "net_after_entry_pct": -13.27,
-            "liquidation_net_pct": -13.4
+            "net_after_entry_pct": -11.96,
+            "liquidation_net_pct": -12.09
           },
           "c050": {
             "one_way_cost_pct": 0.5,
-            "net_after_entry_pct": -13.58,
-            "liquidation_net_pct": -14.01
+            "net_after_entry_pct": -12.27,
+            "liquidation_net_pct": -12.71
           },
           "spec": {
             "one_way_cost_pct": 0.5,
-            "net_after_entry_pct": -13.58,
-            "liquidation_net_pct": -14.01
+            "net_after_entry_pct": -12.27,
+            "liquidation_net_pct": -12.71
           }
         },
-        "wig_return_pct": -1.62,
-        "excess_net_vs_wig_pp": -11.96,
+        "wig_return_pct": -1.12,
+        "excess_net_vs_wig_pp": -11.15,
         "data_quality_flags": {
           "tickers": {},
           "wig": [
@@ -272,49 +272,49 @@
         "CLD"
       ],
       "entry_date": "20261102",
-      "as_of": "20261127",
+      "as_of": "20261130",
       "entry_prices": {
         "ASB": 157.2,
         "ANR": 23.5,
         "CLD": 110.0
       },
       "current_prices": {
-        "ASB": 148.5,
-        "ANR": 22.9,
-        "CLD": 110.5
+        "ASB": 154.7,
+        "ANR": 23.5,
+        "CLD": 115.5
       },
       "ticker_returns_pct": {
-        "ASB": -5.53,
-        "ANR": -2.55,
-        "CLD": 0.45
+        "ASB": -1.59,
+        "ANR": 0.0,
+        "CLD": 5.0
       },
       "priced_tickers_count": 3,
-      "portfolio_gross_return_pct": -2.54,
-      "portfolio_net_return_pct": -3.03,
+      "portfolio_gross_return_pct": 1.14,
+      "portfolio_net_return_pct": 0.63,
       "costs": {
         "gross": {
           "one_way_cost_pct": 0.0,
-          "net_after_entry_pct": -2.54,
-          "liquidation_net_pct": -2.54
+          "net_after_entry_pct": 1.14,
+          "liquidation_net_pct": 1.14
         },
         "c015": {
           "one_way_cost_pct": 0.15,
-          "net_after_entry_pct": -2.69,
-          "liquidation_net_pct": -2.84
+          "net_after_entry_pct": 0.98,
+          "liquidation_net_pct": 0.83
         },
         "c050": {
           "one_way_cost_pct": 0.5,
-          "net_after_entry_pct": -3.03,
-          "liquidation_net_pct": -3.52
+          "net_after_entry_pct": 0.63,
+          "liquidation_net_pct": 0.13
         },
         "spec": {
           "one_way_cost_pct": 0.5,
-          "net_after_entry_pct": -3.03,
-          "liquidation_net_pct": -3.52
+          "net_after_entry_pct": 0.63,
+          "liquidation_net_pct": 0.13
         }
       },
-      "wig_return_pct": -1.12,
-      "excess_net_vs_wig_pp": -1.91,
+      "wig_return_pct": -0.62,
+      "excess_net_vs_wig_pp": 1.25,
       "data_quality_flags": {
         "tickers": {},
         "wig": []
@@ -323,7 +323,7 @@
   },
   "v1_veterans_fast_rotation_live_since_2026_10_16": {
     "note": "Weterani v1 (ANALYSTS) + obrot >= progu spec (mediana 20 sesji, dni bez obrotu = 0) + bufor TOP 5. Przeglady wg kalendarza sesji (ostatnia sesja tygodnia / co drugiego tygodnia / miesiaca), wykonanie T+1 Close, buy-and-hold miedzy rebalansami. Stan zamrozony w ledger.jsonl. Odcinek do daty bootstrapu = RETROACTIVE_BOOTSTRAP (warianty 4-7 zaprojektowano 2026-11-20 po obejrzeniu tego okresu).",
-    "state_source": "frozen_entry",
+    "state_source": "incremental",
     "4_V1_VET_MONTHLY_BUF5": {
       "registration_type": "RETROACTIVE_BOOTSTRAP",
       "bootstrap_as_of": "20261123",
@@ -331,30 +331,30 @@
       "rf_veto": false,
       "live_track_start_signal": "20261016",
       "live_track_start_exec": "20261019",
-      "as_of": "20261127",
+      "as_of": "20261130",
       "current_holdings": [
         "ASB",
         "WAS",
         "TOA"
       ],
       "pending_order": null,
-      "next_review_signal_date": "20261130",
-      "cumulative_gross_return_pct": 15.05,
-      "cumulative_net_return_pct": 13.65,
+      "next_review_signal_date": "20261230",
+      "cumulative_gross_return_pct": 16.66,
+      "cumulative_net_return_pct": 15.25,
       "net_return_pct_by_cost": {
         "c015": {
-          "mtm": 14.62,
-          "liquidation": 14.45
+          "mtm": 16.23,
+          "liquidation": 16.06
         },
         "c050": {
-          "mtm": 13.65,
-          "liquidation": 13.08
+          "mtm": 15.25,
+          "liquidation": 14.67
         }
       },
-      "wig_return_pct": -2.59,
-      "excess_net_vs_wig_pp": 16.24,
+      "wig_return_pct": -2.1,
+      "excess_net_vs_wig_pp": 17.35,
       "total_trades": 7,
-      "reviews": 2,
+      "reviews": 3,
       "rebalance_history": [
         {
           "signal_date": "20261016",
@@ -454,7 +454,7 @@
       "rf_veto": false,
       "live_track_start_signal": "20261016",
       "live_track_start_exec": "20261019",
-      "as_of": "20261127",
+      "as_of": "20261130",
       "current_holdings": [
         "ASB",
         "WAS",
@@ -462,20 +462,20 @@
       ],
       "pending_order": null,
       "next_review_signal_date": "20261211",
-      "cumulative_gross_return_pct": 15.05,
-      "cumulative_net_return_pct": 13.65,
+      "cumulative_gross_return_pct": 16.66,
+      "cumulative_net_return_pct": 15.25,
       "net_return_pct_by_cost": {
         "c015": {
-          "mtm": 14.62,
-          "liquidation": 14.45
+          "mtm": 16.23,
+          "liquidation": 16.06
         },
         "c050": {
-          "mtm": 13.65,
-          "liquidation": 13.08
+          "mtm": 15.25,
+          "liquidation": 14.67
         }
       },
-      "wig_return_pct": -2.59,
-      "excess_net_vs_wig_pp": 16.24,
+      "wig_return_pct": -2.1,
+      "excess_net_vs_wig_pp": 17.35,
       "total_trades": 7,
       "reviews": 4,
       "rebalance_history": [
@@ -577,7 +577,7 @@
       "rf_veto": false,
       "live_track_start_signal": "20261016",
       "live_track_start_exec": "20261019",
-      "as_of": "20261127",
+      "as_of": "20261130",
       "current_holdings": [
         "ASB",
         "TOA",
@@ -585,20 +585,20 @@
       ],
       "pending_order": null,
       "next_review_signal_date": "20261204",
-      "cumulative_gross_return_pct": 5.19,
-      "cumulative_net_return_pct": 3.27,
+      "cumulative_gross_return_pct": 6.68,
+      "cumulative_net_return_pct": 4.75,
       "net_return_pct_by_cost": {
         "c015": {
-          "mtm": 4.61,
-          "liquidation": 4.45
+          "mtm": 6.09,
+          "liquidation": 5.93
         },
         "c050": {
-          "mtm": 3.27,
-          "liquidation": 2.76
+          "mtm": 4.75,
+          "liquidation": 4.22
         }
       },
-      "wig_return_pct": -2.59,
-      "excess_net_vs_wig_pp": 5.86,
+      "wig_return_pct": -2.1,
+      "excess_net_vs_wig_pp": 6.85,
       "total_trades": 11,
       "reviews": 7,
       "rebalance_history": [
@@ -788,30 +788,30 @@
       "rf_veto": true,
       "live_track_start_signal": "20261016",
       "live_track_start_exec": "20261019",
-      "as_of": "20261127",
+      "as_of": "20261130",
       "current_holdings": [
         "ASB",
         "WAS",
         "TOA"
       ],
       "pending_order": null,
-      "next_review_signal_date": "20261130",
-      "cumulative_gross_return_pct": 15.05,
-      "cumulative_net_return_pct": 13.65,
+      "next_review_signal_date": "20261230",
+      "cumulative_gross_return_pct": 16.66,
+      "cumulative_net_return_pct": 15.25,
       "net_return_pct_by_cost": {
         "c015": {
-          "mtm": 14.62,
-          "liquidation": 14.45
+          "mtm": 16.23,
+          "liquidation": 16.06
         },
         "c050": {
-          "mtm": 13.65,
-          "liquidation": 13.08
+          "mtm": 15.25,
+          "liquidation": 14.67
         }
       },
-      "wig_return_pct": -2.59,
-      "excess_net_vs_wig_pp": 16.24,
+      "wig_return_pct": -2.1,
+      "excess_net_vs_wig_pp": 17.35,
       "total_trades": 7,
-      "reviews": 2,
+      "reviews": 3,
       "rebalance_history": [
         {
           "signal_date": "20261016",
@@ -906,7 +906,7 @@
     }
   },
   "ex_ante_daily_candidates_as_of": {
-    "signal_date": "20261127",
+    "signal_date": "20261130",
     "registration_type": "EX_ANTE_SHADOW",
     "1_V2_ROLLING_AUTH_SEMI": [
       "CBF",
@@ -951,11 +951,11 @@
     "CONTROL_TOP3_QUAL_MOM": [
       "KGN",
       "LPP",
-      "TOA"
+      "BFT"
     ],
     "CONTROL_TOP3_PURE_MOM": [
-      "NTT",
       "WAS",
+      "NTT",
       "MDV"
     ]
   }

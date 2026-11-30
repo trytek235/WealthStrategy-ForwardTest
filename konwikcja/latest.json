@@ -1,6 +1,6 @@
 {
-  "signal_date": "20261127",
-  "recorded_at": "2026-11-27 21:36:21",
+  "signal_date": "20261130",
+  "recorded_at": "2026-11-30 21:34:13",
   "strategy_id": "gpw_top30mom60_top3conv",
   "params_sha256": "4083df6e6448f025d36e3fa921ff7d906bb2e80682ba384e3d7f614de97d4491",
   "forum_refresh": "ok=30 fail=0",
@@ -12,215 +12,207 @@
   "pool": [
     {
       "ticker": "BFT",
-      "momentum": 26.43,
+      "momentum": 29.76,
       "conviction": 99.0,
       "sentiment": 87.0,
       "posts": 62,
-      "close": 6625.0
+      "close": 6845.0
     },
     {
       "ticker": "ALL",
-      "momentum": 19.33,
+      "momentum": 16.43,
       "conviction": 99.0,
       "sentiment": 100.0,
       "posts": 22,
-      "close": 17.9
+      "close": 18.0
     },
     {
       "ticker": "ASB",
-      "momentum": 14.76,
-      "conviction": 97.1,
-      "sentiment": 77.9,
-      "posts": 227,
-      "close": 148.5
+      "momentum": 16.49,
+      "conviction": 96.6,
+      "sentiment": 76.9,
+      "posts": 229,
+      "close": 154.7
     },
     {
       "ticker": "WAS",
-      "momentum": 81.18,
+      "momentum": 81.03,
       "conviction": 95.8,
       "sentiment": 89.6,
       "posts": 11,
-      "close": 10.4
+      "close": 10.5
     },
     {
       "ticker": "TOA",
-      "momentum": 32.13,
-      "conviction": 93.2,
-      "sentiment": 85.1,
-      "posts": 39,
-      "close": 13.9
+      "momentum": 25.82,
+      "conviction": 92.7,
+      "sentiment": 82.4,
+      "posts": 41,
+      "close": 13.84
     },
     {
       "ticker": "LPP",
-      "momentum": 34.67,
-      "conviction": 88.6,
-      "sentiment": 64.2,
-      "posts": 74,
+      "momentum": 31.77,
+      "conviction": 88.7,
+      "sentiment": 64.3,
+      "posts": 73,
       "close": 28120.0
     },
     {
       "ticker": "IMS",
-      "momentum": 41.6,
+      "momentum": 33.76,
       "conviction": 86.5,
       "sentiment": 67.5,
       "posts": 26,
-      "close": 3.37
+      "close": 3.17
     },
     {
       "ticker": "YAN",
-      "momentum": 20.69,
+      "momentum": 20.45,
       "conviction": 79.1,
       "sentiment": 56.7,
       "posts": 11,
-      "close": 21.0
+      "close": 21.2
     },
     {
       "ticker": "KGN",
-      "momentum": 39.86,
+      "momentum": 45.89,
       "conviction": 77.1,
       "sentiment": 52.0,
       "posts": 157,
-      "close": 96.5
+      "close": 103.0
     },
     {
       "ticker": "CLD",
-      "momentum": 16.81,
+      "momentum": 24.46,
       "conviction": 76.1,
       "sentiment": 71.7,
       "posts": 12,
-      "close": 110.5
+      "close": 115.5
     },
     {
       "ticker": "CDR",
-      "momentum": 17.88,
+      "momentum": 19.91,
       "conviction": 75.6,
       "sentiment": 51.2,
       "posts": 133,
-      "close": 276.3
-    },
-    {
-      "ticker": "PAS",
-      "momentum": 14.52,
-      "conviction": 56.8,
-      "sentiment": 35.9,
-      "posts": 61,
-      "close": 153.0
+      "close": 278.2
     },
     {
       "ticker": "RMK",
-      "momentum": 87.63,
+      "momentum": 88.13,
       "conviction": 56.5,
       "sentiment": 50.0,
       "posts": 4,
-      "close": 18.65
+      "close": 18.7
     },
     {
       "ticker": "HRS",
-      "momentum": 27.34,
+      "momentum": 27.45,
       "conviction": 44.8,
       "sentiment": 42.0,
       "posts": 15,
-      "close": 1.63
+      "close": 1.625
     },
     {
       "ticker": "LBT",
-      "momentum": 45.42,
+      "momentum": 45.83,
       "conviction": 0.0,
       "sentiment": 50.0,
       "posts": 1,
-      "close": 1.745
-    },
-    {
-      "ticker": "PGE",
-      "momentum": 43.61,
-      "conviction": 0.0,
-      "sentiment": 50.0,
-      "posts": 1,
-      "close": 15.79
-    },
-    {
-      "ticker": "MAB",
-      "momentum": 14.17,
-      "conviction": 0.0,
-      "sentiment": 50.0,
-      "posts": 1,
-      "close": 8.78
+      "close": 1.75
     },
     {
       "ticker": "NTT",
-      "momentum": 133.01,
+      "momentum": 60.0,
       "conviction": 0.0,
       "sentiment": 50.0,
       "posts": 0,
-      "close": 36.0
+      "close": 24.8
     },
     {
       "ticker": "CPL",
-      "momentum": 62.07,
+      "momentum": 55.17,
       "conviction": 0.0,
       "sentiment": 50.0,
       "posts": 0,
-      "close": 9.4
+      "close": 9.0
     },
     {
       "ticker": "MDV",
-      "momentum": 56.87,
+      "momentum": 54.53,
       "conviction": 0.0,
       "sentiment": 50.0,
       "posts": 0,
-      "close": 134.5
-    },
-    {
-      "ticker": "ALE",
-      "momentum": 46.33,
-      "conviction": 0.0,
-      "sentiment": 50.0,
-      "posts": 0,
-      "close": 66.45
-    },
-    {
-      "ticker": "ZEP",
-      "momentum": 37.57,
-      "conviction": 0.0,
-      "sentiment": 50.0,
-      "posts": 0,
-      "close": 24.35
+      "close": 135.8
     },
     {
       "ticker": "ACT",
-      "momentum": 36.32,
+      "momentum": 51.16,
       "conviction": 0.0,
       "sentiment": 50.0,
       "posts": 0,
-      "close": 62.3
+      "close": 65.0
     },
     {
-      "ticker": "AGO",
-      "momentum": 34.23,
+      "ticker": "ALE",
+      "momentum": 48.67,
       "conviction": 0.0,
       "sentiment": 50.0,
       "posts": 0,
-      "close": 12.0
+      "close": 67.8
+    },
+    {
+      "ticker": "ZEP",
+      "momentum": 37.66,
+      "conviction": 0.0,
+      "sentiment": 50.0,
+      "posts": 0,
+      "close": 24.2
+    },
+    {
+      "ticker": "PGE",
+      "momentum": 29.57,
+      "conviction": 0.0,
+      "sentiment": 50.0,
+      "posts": 0,
+      "close": 16.255
     },
     {
       "ticker": "CSR",
-      "momentum": 25.68,
+      "momentum": 28.28,
       "conviction": 0.0,
       "sentiment": 50.0,
       "posts": 0,
       "close": 9.3
     },
     {
-      "ticker": "MBK",
-      "momentum": 20.14,
+      "ticker": "MOV",
+      "momentum": 26.02,
       "conviction": 0.0,
       "sentiment": 50.0,
       "posts": 0,
-      "close": 1616.5
+      "close": 6.78
+    },
+    {
+      "ticker": "AGO",
+      "momentum": 24.74,
+      "conviction": 0.0,
+      "sentiment": 50.0,
+      "posts": 0,
+      "close": 12.0
+    },
+    {
+      "ticker": "KMP",
+      "momentum": 19.61,
+      "conviction": 0.0,
+      "sentiment": 50.0,
+      "posts": 0,
+      "close": 24.4
     },
     {
       "ticker": "STX",
-      "momentum": 17.32,
+      "momentum": 19.32,
       "conviction": 0.0,
       "sentiment": 50.0,
       "posts": 0,
@@ -228,29 +220,37 @@
     },
     {
       "ticker": "KGL",
-      "momentum": 14.41,
+      "momentum": 18.87,
       "conviction": 0.0,
       "sentiment": 50.0,
       "posts": 0,
-      "close": 12.7
-    },
-    {
-      "ticker": "VGO",
-      "momentum": 13.85,
-      "conviction": 0.0,
-      "sentiment": 50.0,
-      "posts": 0,
-      "close": 518.0
+      "close": 12.6
     },
     {
       "ticker": "PCO",
-      "momentum": 13.48,
+      "momentum": 17.76,
       "conviction": 0.0,
       "sentiment": 50.0,
       "posts": 0,
-      "close": 50.0
+      "close": 49.26
+    },
+    {
+      "ticker": "LKD",
+      "momentum": 14.88,
+      "conviction": 0.0,
+      "sentiment": 50.0,
+      "posts": 0,
+      "close": 24.7
+    },
+    {
+      "ticker": "MBK",
+      "momentum": 14.13,
+      "conviction": 0.0,
+      "sentiment": 50.0,
+      "posts": 0,
+      "close": 1607.5
     }
   ],
-  "prev_hash": "d48beb64a5bc52285dd44964db5cec3aa944d73b2b55848ffebaec7139529480",
-  "entry_hash": "dbe3185a432be98f0100e93dde8665b80f6f6eada264d4854436111bb0ec5d33"
+  "prev_hash": "dbe3185a432be98f0100e93dde8665b80f6f6eada264d4854436111bb0ec5d33",
+  "entry_hash": "4a330715d234ad6563bf128f63aa4f11a6598bab4da5bf0e79d177d7460f7723"
 }

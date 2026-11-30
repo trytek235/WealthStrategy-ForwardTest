@@ -5,104 +5,384 @@
    "name": "Momentum mWIG40 TOP3 + filtr trendu WIG<SMA200 (kontrola miesieczna)",
    "registration_type": "EX_ANTE",
    "anchor_signal": "2026-11-27",
-   "units": {},
-   "cash_units": 100.0,
-   "units_gross": {},
-   "cash_units_gross": 100.0,
-   "pending": {
-    "signal_date": "2026-11-27",
-    "target": {
-     "ASB": 0.333333,
-     "BFT": 0.333333,
-     "BNP": 0.333333
-    },
-    "reason": "rebalans/powrot"
+   "units": {
+    "ASB": 0.21514738267614705,
+    "BFT": 0.004862425142439729,
+    "BNP": 0.193958625291375
    },
-   "rebalance_history": [],
-   "last_signal_date": "2026-11-27",
-   "equity_curve": [],
-   "last_rebal_n": 0
+   "cash_units": 9.985000015433343e-05,
+   "units_gross": {
+    "ASB": 0.21547058823529414,
+    "BFT": 0.0048697297297297295,
+    "BNP": 0.19425
+   },
+   "cash_units_gross": 0.00010000000000331966,
+   "pending": null,
+   "rebalance_history": [
+    {
+     "signal_date": "2026-11-27",
+     "exec_date": "2026-11-30",
+     "reason": "rebalans/powrot",
+     "target": {
+      "ASB": 0.333333,
+      "BFT": 0.333333,
+      "BNP": 0.333333
+     },
+     "before": {},
+     "exec_prices": {
+      "ASB": {
+       "price": 154.7,
+       "price_date": "2026-11-30"
+      },
+      "BFT": {
+       "price": 6845.0,
+       "price_date": "2026-11-30"
+      },
+      "BNP": {
+       "price": 171.6,
+       "price_date": "2026-11-30"
+      }
+     }
+    }
+   ],
+   "last_signal_date": "2026-11-30",
+   "equity_curve": [
+    [
+     "2026-11-30",
+     -0.15
+    ]
+   ],
+   "last_rebal_n": 0,
+   "turnover_total": 0.999999,
+   "live_track_start_exec": "2026-11-30",
+   "start_bench": {
+    "WIG": 155412.0625,
+    "mWIG40": 10589.8604,
+    "mWIG40TR": 17128.2402
+   },
+   "as_of": "2026-11-30",
+   "cumulative_net_return_pct": -0.15,
+   "cumulative_gross_return_pct": 0.0,
+   "benchmark_return_pct": {
+    "WIG": 0.0,
+    "mWIG40": 0.0,
+    "mWIG40TR": 0.0
+   },
+   "main_benchmark": "mWIG40",
+   "excess_net_pp": -0.15,
+   "current_holdings": {
+    "ASB": 0.3333,
+    "BFT": 0.3333,
+    "BNP": 0.3333
+   },
+   "current_prices": {
+    "ASB": 154.7,
+    "BFT": 6845.0,
+    "BNP": 171.6
+   },
+   "max_drawdown_pct": 0.0,
+   "total_trades": 1
   },
   "NS2_MOM10_M40S80_CAP15": {
    "name": "Momentum TOP10 mWIG40+sWIG80, obrot>=500 tys., limit 15%/spolke",
    "registration_type": "EX_ANTE",
    "anchor_signal": "2026-11-27",
-   "units": {},
-   "cash_units": 100.0,
-   "units_gross": {},
-   "cash_units_gross": 100.0,
-   "pending": {
-    "signal_date": "2026-11-27",
-    "target": {
-     "TOA": 0.1,
-     "ASB": 0.1,
-     "KGN": 0.1,
-     "SGN": 0.1,
-     "BFT": 0.1,
-     "BNP": 0.1,
-     "MAB": 0.1,
-     "VOX": 0.1,
-     "ACP": 0.1,
-     "STX": 0.1
-    },
-    "reason": "rebalans"
+   "units": {
+    "TOA": 0.7214595375722543,
+    "ASB": 0.06454427925016161,
+    "KGN": 0.09694174757281553,
+    "SGN": 0.10972527472527471,
+    "BFT": 0.0014587289992695398,
+    "BNP": 0.05818764568764569,
+    "MAB": 1.181656804733728,
+    "VOX": 0.06577733860342555,
+    "ACP": 0.0425618073316283,
+    "STX": 4.754761904761904
    },
-   "rebalance_history": [],
-   "last_signal_date": "2026-11-27",
-   "equity_curve": [],
-   "last_rebal_n": 0
+   "cash_units": 0.0,
+   "units_gross": {
+    "TOA": 0.7225433526011561,
+    "ASB": 0.06464124111182935,
+    "KGN": 0.0970873786407767,
+    "SGN": 0.10989010989010989,
+    "BFT": 0.0014609203798392988,
+    "BNP": 0.05827505827505828,
+    "MAB": 1.183431952662722,
+    "VOX": 0.06587615283267456,
+    "ACP": 0.042625745950554135,
+    "STX": 4.761904761904762
+   },
+   "cash_units_gross": 0.0,
+   "pending": null,
+   "rebalance_history": [
+    {
+     "signal_date": "2026-11-27",
+     "exec_date": "2026-11-30",
+     "reason": "rebalans",
+     "target": {
+      "TOA": 0.1,
+      "ASB": 0.1,
+      "KGN": 0.1,
+      "SGN": 0.1,
+      "BFT": 0.1,
+      "BNP": 0.1,
+      "MAB": 0.1,
+      "VOX": 0.1,
+      "ACP": 0.1,
+      "STX": 0.1
+     },
+     "before": {},
+     "exec_prices": {
+      "TOA": {
+       "price": 13.84,
+       "price_date": "2026-11-30"
+      },
+      "ASB": {
+       "price": 154.7,
+       "price_date": "2026-11-30"
+      },
+      "KGN": {
+       "price": 103.0,
+       "price_date": "2026-11-30"
+      },
+      "SGN": {
+       "price": 91.0,
+       "price_date": "2026-11-30"
+      },
+      "BFT": {
+       "price": 6845.0,
+       "price_date": "2026-11-30"
+      },
+      "BNP": {
+       "price": 171.6,
+       "price_date": "2026-11-30"
+      },
+      "MAB": {
+       "price": 8.45,
+       "price_date": "2026-11-30"
+      },
+      "VOX": {
+       "price": 151.8,
+       "price_date": "2026-11-30"
+      },
+      "ACP": {
+       "price": 234.6,
+       "price_date": "2026-11-30"
+      },
+      "STX": {
+       "price": 2.1,
+       "price_date": "2026-11-30"
+      }
+     }
+    }
+   ],
+   "last_signal_date": "2026-11-30",
+   "equity_curve": [
+    [
+     "2026-11-30",
+     -0.15
+    ]
+   ],
+   "last_rebal_n": 0,
+   "turnover_total": 0.9999999999999999,
+   "live_track_start_exec": "2026-11-30",
+   "start_bench": {
+    "WIG": 155412.0625,
+    "mWIG40": 10589.8604,
+    "mWIG40TR": 17128.2402
+   },
+   "as_of": "2026-11-30",
+   "cumulative_net_return_pct": -0.15,
+   "cumulative_gross_return_pct": 0.0,
+   "benchmark_return_pct": {
+    "WIG": 0.0,
+    "mWIG40": 0.0,
+    "mWIG40TR": 0.0
+   },
+   "main_benchmark": "WIG",
+   "excess_net_pp": -0.15,
+   "current_holdings": {
+    "TOA": 0.1,
+    "ASB": 0.1,
+    "KGN": 0.1,
+    "SGN": 0.1,
+    "BFT": 0.1,
+    "BNP": 0.1,
+    "MAB": 0.1,
+    "VOX": 0.1,
+    "ACP": 0.1,
+    "STX": 0.1
+   },
+   "current_prices": {
+    "TOA": 13.84,
+    "ASB": 154.7,
+    "KGN": 103.0,
+    "SGN": 91.0,
+    "BFT": 6845.0,
+    "BNP": 171.6,
+    "MAB": 8.45,
+    "VOX": 151.8,
+    "ACP": 234.6,
+    "STX": 2.1
+   },
+   "max_drawdown_pct": 0.0,
+   "total_trades": 1
   },
   "NS3_DUAL_MOM_12M": {
    "name": "Dual momentum 12 mies.: mWIG40TR / S&P500 PLN / obligacje TBSP",
    "registration_type": "EX_ANTE",
    "anchor_signal": "2026-11-27",
-   "units": {},
-   "cash_units": 100.0,
-   "units_gross": {},
-   "cash_units_gross": 100.0,
-   "pending": {
-    "signal_date": "2026-11-27",
-    "target": {
-     "mWIG40TR": 1.0
-    },
-    "reason": "12m: mWIG40TR 35.8%, S&P PLN 21.9%, gotowka 3.9% -> mWIG40TR"
+   "units": {
+    "mWIG40TR": 0.005829553931640916
    },
-   "rebalance_history": [],
-   "last_signal_date": "2026-11-27",
-   "equity_curve": [],
-   "last_rebal_n": 0
+   "cash_units": 1.4210854715202004e-14,
+   "units_gross": {
+    "mWIG40TR": 0.005838311398739025
+   },
+   "cash_units_gross": 0.0,
+   "pending": null,
+   "rebalance_history": [
+    {
+     "signal_date": "2026-11-27",
+     "exec_date": "2026-11-30",
+     "reason": "12m: mWIG40TR 35.8%, S&P PLN 21.9%, gotowka 3.9% -> mWIG40TR",
+     "target": {
+      "mWIG40TR": 1.0
+     },
+     "before": {},
+     "exec_prices": {
+      "mWIG40TR": {
+       "price": 17128.2402,
+       "price_date": "2026-11-30"
+      }
+     }
+    }
+   ],
+   "last_signal_date": "2026-11-30",
+   "equity_curve": [
+    [
+     "2026-11-30",
+     -0.15
+    ]
+   ],
+   "last_rebal_n": 0,
+   "turnover_total": 1.0,
+   "live_track_start_exec": "2026-11-30",
+   "start_bench": {
+    "WIG": 155412.0625,
+    "mWIG40": 10589.8604,
+    "mWIG40TR": 17128.2402
+   },
+   "as_of": "2026-11-30",
+   "cumulative_net_return_pct": -0.15,
+   "cumulative_gross_return_pct": 0.0,
+   "benchmark_return_pct": {
+    "WIG": 0.0,
+    "mWIG40": 0.0,
+    "mWIG40TR": 0.0
+   },
+   "main_benchmark": "mWIG40TR",
+   "excess_net_pp": -0.15,
+   "current_holdings": {
+    "mWIG40TR": 1.0
+   },
+   "current_prices": {
+    "mWIG40TR": 17128.2402
+   },
+   "max_drawdown_pct": 0.0,
+   "total_trades": 1
   },
   "NS4_MOM_ROE_TOP3": {
    "name": "mWIG40 TOP3: 50% momentum 90d + 50% ROE",
    "registration_type": "EX_ANTE",
    "anchor_signal": "2026-11-27",
-   "units": {},
-   "cash_units": 100.0,
-   "units_gross": {},
-   "cash_units_gross": 100.0,
-   "pending": {
-    "signal_date": "2026-11-27",
-    "target": {
-     "HUG": 0.333333,
-     "BFT": 0.333333,
-     "ASB": 0.333333
-    },
-    "reason": "rebalans"
+   "units": {
+    "HUG": 1.3393682132796758,
+    "BFT": 0.004862425142439729,
+    "ASB": 0.21514738267614705
    },
-   "rebalance_history": [],
-   "last_signal_date": "2026-11-27",
-   "equity_curve": [],
-   "last_rebal_n": 0
+   "cash_units": 9.985000015433343e-05,
+   "units_gross": {
+    "HUG": 1.3413802816901408,
+    "BFT": 0.0048697297297297295,
+    "ASB": 0.21547058823529414
+   },
+   "cash_units_gross": 0.00010000000000331966,
+   "pending": null,
+   "rebalance_history": [
+    {
+     "signal_date": "2026-11-27",
+     "exec_date": "2026-11-30",
+     "reason": "rebalans",
+     "target": {
+      "HUG": 0.333333,
+      "BFT": 0.333333,
+      "ASB": 0.333333
+     },
+     "before": {},
+     "exec_prices": {
+      "HUG": {
+       "price": 24.85,
+       "price_date": "2026-11-30"
+      },
+      "BFT": {
+       "price": 6845.0,
+       "price_date": "2026-11-30"
+      },
+      "ASB": {
+       "price": 154.7,
+       "price_date": "2026-11-30"
+      }
+     }
+    }
+   ],
+   "last_signal_date": "2026-11-30",
+   "equity_curve": [
+    [
+     "2026-11-30",
+     -0.15
+    ]
+   ],
+   "last_rebal_n": 0,
+   "turnover_total": 0.999999,
+   "live_track_start_exec": "2026-11-30",
+   "start_bench": {
+    "WIG": 155412.0625,
+    "mWIG40": 10589.8604,
+    "mWIG40TR": 17128.2402
+   },
+   "as_of": "2026-11-30",
+   "cumulative_net_return_pct": -0.15,
+   "cumulative_gross_return_pct": 0.0,
+   "benchmark_return_pct": {
+    "WIG": 0.0,
+    "mWIG40": 0.0,
+    "mWIG40TR": 0.0
+   },
+   "main_benchmark": "mWIG40",
+   "excess_net_pp": -0.15,
+   "current_holdings": {
+    "HUG": 0.3333,
+    "BFT": 0.3333,
+    "ASB": 0.3333
+   },
+   "current_prices": {
+    "HUG": 24.85,
+    "BFT": 6845.0,
+    "ASB": 154.7
+   },
+   "max_drawdown_pct": 0.0,
+   "total_trades": 1
   }
  },
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "data_freshness": {
-  "USDPLN": "2026-11-29",
-  "SPX": "2026-11-27",
-  "TBSP_ETF": "2026-11-27",
-  "CASH_ETF": "2026-11-27",
-  "WIG": "2026-11-27",
-  "mWIG40TR": "2026-11-27"
+  "USDPLN": "2026-11-30",
+  "SPX": "2026-11-30",
+  "TBSP_ETF": "2026-11-30",
+  "CASH_ETF": "2026-11-30",
+  "WIG": "2026-11-30",
+  "mWIG40TR": "2026-11-30"
  },
  "stooq_indicators_last_date": "2026-09-10",
  "cost_one_way_pct": 0.15,
