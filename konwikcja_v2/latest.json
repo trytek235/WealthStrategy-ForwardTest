@@ -1,7 +1,7 @@
 {
-  "signal_date": "20261130",
+  "signal_date": "20261201",
   "liquid_top30_count": 30,
-  "qualifying_forum_pool_count": 13,
+  "qualifying_forum_pool_count": 12,
   "qualified_rolling_authors_count": 51,
   "top3_v2_core": [
     {
@@ -11,9 +11,9 @@
       "sent2": 88.2,
       "uniq90": 4,
       "posts365": 22,
-      "momentum": 16.43,
+      "momentum": 20.57,
       "median_turnover_20d_pln": 271299.0,
-      "close": 18.0,
+      "close": 18.64,
       "red_flags_14d": []
     },
     {
@@ -23,9 +23,9 @@
       "sent2": 79.4,
       "uniq90": 5,
       "posts365": 12,
-      "momentum": 24.46,
+      "momentum": 32.54,
       "median_turnover_20d_pln": 300332.0,
-      "close": 115.5,
+      "close": 123.0,
       "red_flags_14d": []
     },
     {
@@ -35,9 +35,9 @@
       "sent2": 70.8,
       "uniq90": 6,
       "posts365": 19,
-      "momentum": 10.85,
-      "median_turnover_20d_pln": 237190.0,
-      "close": 23.5,
+      "momentum": 9.67,
+      "median_turnover_20d_pln": 267857.0,
+      "close": 23.25,
       "red_flags_14d": []
     }
   ],
@@ -47,22 +47,22 @@
       "name": "CBF",
       "conv_r": 88.4,
       "sent_r": 65.5,
-      "uniq90": 25,
+      "uniq90": 24,
       "posts365": 122,
-      "momentum": 13.8,
+      "momentum": 13.69,
       "median_turnover_20d_pln": 4575470.0,
-      "close": 214.4
+      "close": 214.2
     },
     {
       "ticker": "ALL",
       "name": "ALL",
-      "conv_r": 87.3,
+      "conv_r": 87.2,
       "sent_r": 88.0,
       "uniq90": 4,
       "posts365": 22,
-      "momentum": 16.43,
+      "momentum": 20.57,
       "median_turnover_20d_pln": 271299.0,
-      "close": 18.0
+      "close": 18.64
     },
     {
       "ticker": "ASB",
@@ -71,22 +71,22 @@
       "sent_r": 61.0,
       "uniq90": 34,
       "posts365": 229,
-      "momentum": 16.49,
-      "median_turnover_20d_pln": 46283206.0,
-      "close": 154.7
+      "momentum": 22.29,
+      "median_turnover_20d_pln": 49230481.0,
+      "close": 162.4
     }
   ],
   "top3_v2_monthly_buf10_rfveto": [
     {
       "ticker": "ASB",
       "name": "ASB",
-      "conv2": 71.2,
+      "conv2": 71.1,
       "sent2": 60.7,
       "uniq90": 34,
       "posts365": 229,
-      "momentum": 16.49,
-      "median_turnover_20d_pln": 46283206.0,
-      "close": 154.7,
+      "momentum": 22.29,
+      "median_turnover_20d_pln": 49230481.0,
+      "close": 162.4,
       "red_flags_14d": [],
       "buffer_kept": true,
       "rank_in_v2": 5
@@ -98,9 +98,9 @@
       "sent2": 70.8,
       "uniq90": 6,
       "posts365": 19,
-      "momentum": 10.85,
-      "median_turnover_20d_pln": 237190.0,
-      "close": 23.5,
+      "momentum": 9.67,
+      "median_turnover_20d_pln": 267857.0,
+      "close": 23.25,
       "red_flags_14d": [],
       "buffer_kept": true,
       "rank_in_v2": 3
@@ -112,9 +112,9 @@
       "sent2": 79.4,
       "uniq90": 5,
       "posts365": 12,
-      "momentum": 24.46,
+      "momentum": 32.54,
       "median_turnover_20d_pln": 300332.0,
-      "close": 115.5,
+      "close": 123.0,
       "red_flags_14d": [],
       "buffer_kept": true,
       "rank_in_v2": 2
@@ -127,9 +127,9 @@
       "conv1": 99.0,
       "sent1": 87.0,
       "posts365": 62,
-      "momentum": 29.76,
-      "median_turnover_20d_pln": 44254202.0,
-      "close": 6845.0,
+      "momentum": 32.23,
+      "median_turnover_20d_pln": 44814220.0,
+      "close": 6975.0,
       "red_flags_14d": []
     },
     {
@@ -138,9 +138,9 @@
       "conv1": 99.0,
       "sent1": 100.0,
       "posts365": 22,
-      "momentum": 16.43,
+      "momentum": 20.57,
       "median_turnover_20d_pln": 271299.0,
-      "close": 18.0,
+      "close": 18.64,
       "red_flags_14d": []
     },
     {
@@ -149,9 +149,9 @@
       "conv1": 96.6,
       "sent1": 76.9,
       "posts365": 229,
-      "momentum": 16.49,
-      "median_turnover_20d_pln": 46283206.0,
-      "close": 154.7,
+      "momentum": 22.29,
+      "median_turnover_20d_pln": 49230481.0,
+      "close": 162.4,
       "red_flags_14d": []
     }
   ],
@@ -162,9 +162,9 @@
       "conv1": 96.6,
       "sent1": 76.9,
       "posts365": 229,
-      "momentum": 16.49,
-      "median_turnover_20d_pln": 46283206.0,
-      "close": 154.7,
+      "momentum": 22.29,
+      "median_turnover_20d_pln": 49230481.0,
+      "close": 162.4,
       "red_flags_14d": [],
       "buffer_kept": true,
       "rank_in_v1_liq": 3
@@ -175,9 +175,9 @@
       "conv1": 95.8,
       "sent1": 89.6,
       "posts365": 11,
-      "momentum": 81.03,
-      "median_turnover_20d_pln": 2293445.0,
-      "close": 10.5,
+      "momentum": 93.1,
+      "median_turnover_20d_pln": 2448443.0,
+      "close": 11.2,
       "red_flags_14d": [],
       "buffer_kept": true,
       "rank_in_v1_liq": 4
@@ -188,9 +188,9 @@
       "conv1": 99.0,
       "sent1": 87.0,
       "posts365": 62,
-      "momentum": 29.76,
-      "median_turnover_20d_pln": 44254202.0,
-      "close": 6845.0,
+      "momentum": 32.23,
+      "median_turnover_20d_pln": 44814220.0,
+      "close": 6975.0,
       "red_flags_14d": [],
       "buffer_kept": false,
       "rank_in_v1_liq": 1
@@ -203,9 +203,9 @@
       "conv1": 99.0,
       "sent1": 87.0,
       "posts365": 62,
-      "momentum": 29.76,
-      "median_turnover_20d_pln": 44254202.0,
-      "close": 6845.0,
+      "momentum": 32.23,
+      "median_turnover_20d_pln": 44814220.0,
+      "close": 6975.0,
       "red_flags_14d": []
     },
     {
@@ -214,9 +214,9 @@
       "conv1": 99.0,
       "sent1": 100.0,
       "posts365": 22,
-      "momentum": 16.43,
+      "momentum": 20.57,
       "median_turnover_20d_pln": 271299.0,
-      "close": 18.0,
+      "close": 18.64,
       "red_flags_14d": []
     },
     {
@@ -225,9 +225,9 @@
       "conv1": 96.6,
       "sent1": 76.9,
       "posts365": 229,
-      "momentum": 16.49,
-      "median_turnover_20d_pln": 46283206.0,
-      "close": 154.7,
+      "momentum": 22.29,
+      "median_turnover_20d_pln": 49230481.0,
+      "close": 162.4,
       "red_flags_14d": []
     },
     {
@@ -236,9 +236,9 @@
       "conv1": 95.8,
       "sent1": 89.6,
       "posts365": 11,
-      "momentum": 81.03,
-      "median_turnover_20d_pln": 2293445.0,
-      "close": 10.5,
+      "momentum": 93.1,
+      "median_turnover_20d_pln": 2448443.0,
+      "close": 11.2,
       "red_flags_14d": []
     },
     {
@@ -247,24 +247,10 @@
       "conv1": 92.7,
       "sent1": 69.9,
       "posts365": 122,
-      "momentum": 13.8,
+      "momentum": 13.69,
       "median_turnover_20d_pln": 4575470.0,
-      "close": 214.4,
+      "close": 214.2,
       "red_flags_14d": [
-        {
-          "date": "20261116",
-          "patterns": [
-            "restrukturyzac"
-          ],
-          "snippet": "Jak dla mnie mocny raport. Przychody i skorygowana EBITDA po +30%, marża utrzymana w okolicach 35%. Zysk dla akcjonariuszy +85%, operacyjny +38%. Jest z czego b"
-        },
-        {
-          "date": "20261116",
-          "patterns": [
-            "restrukturyzac"
-          ],
-          "snippet": "zajete  pisze:  ↑ 16 lis 2026 17:35   Seba_RSI  pisze:  ↑ 16 lis 2026 16:40  Czyli wzrost zn o 60%, licząc wyemitowane akcje, jesli dobrze liczę.    A ja bym ra"
-        },
         {
           "date": "20261117",
           "patterns": [
@@ -301,9 +287,9 @@
       "conv1": 92.7,
       "sent1": 82.4,
       "posts365": 41,
-      "momentum": 25.82,
-      "median_turnover_20d_pln": 1172499.0,
-      "close": 13.84,
+      "momentum": 26.73,
+      "median_turnover_20d_pln": 1351438.0,
+      "close": 13.94,
       "red_flags_14d": [
         {
           "date": "20261124",
@@ -319,10 +305,10 @@
       "name": "LPP",
       "conv1": 88.7,
       "sent1": 64.3,
-      "posts365": 73,
-      "momentum": 31.77,
-      "median_turnover_20d_pln": 105908550.0,
-      "close": 28120.0,
+      "posts365": 74,
+      "momentum": 32.33,
+      "median_turnover_20d_pln": 105623780.0,
+      "close": 28240.0,
       "red_flags_14d": []
     },
     {
@@ -331,9 +317,9 @@
       "conv1": 79.3,
       "sent1": 53.6,
       "posts365": 88,
-      "momentum": 7.92,
+      "momentum": 12.62,
       "median_turnover_20d_pln": 1711177.0,
-      "close": 436.0,
+      "close": 455.0,
       "red_flags_14d": []
     },
     {
@@ -341,10 +327,10 @@
       "name": "KGN",
       "conv1": 77.1,
       "sent1": 52.0,
-      "posts365": 157,
-      "momentum": 45.89,
+      "posts365": 156,
+      "momentum": 46.74,
       "median_turnover_20d_pln": 691610.0,
-      "close": 103.0,
+      "close": 103.6,
       "red_flags_14d": []
     },
     {
@@ -353,9 +339,9 @@
       "conv1": 76.1,
       "sent1": 71.7,
       "posts365": 12,
-      "momentum": 24.46,
+      "momentum": 32.54,
       "median_turnover_20d_pln": 300332.0,
-      "close": 115.5,
+      "close": 123.0,
       "red_flags_14d": []
     }
   ],
@@ -368,34 +354,34 @@
       "conv2": 42.6,
       "sent2": 37.7,
       "uniq90": 12,
-      "posts365": 157,
-      "momentum": 45.89,
+      "posts365": 156,
+      "momentum": 46.74,
       "median_turnover_20d_pln": 691610.0,
-      "close": 103.0,
+      "close": 103.6,
+      "red_flags_14d": []
+    },
+    {
+      "ticker": "CLD",
+      "name": "CLD",
+      "conv2": 79.0,
+      "sent2": 79.4,
+      "uniq90": 5,
+      "posts365": 12,
+      "momentum": 32.54,
+      "median_turnover_20d_pln": 300332.0,
+      "close": 123.0,
       "red_flags_14d": []
     },
     {
       "ticker": "LPP",
       "name": "LPP",
-      "conv2": 64.6,
-      "sent2": 55.6,
+      "conv2": 64.1,
+      "sent2": 55.0,
       "uniq90": 12,
-      "posts365": 73,
-      "momentum": 31.77,
-      "median_turnover_20d_pln": 105908550.0,
-      "close": 28120.0,
-      "red_flags_14d": []
-    },
-    {
-      "ticker": "BFT",
-      "name": "BFT",
-      "conv2": 70.5,
-      "sent2": 62.0,
-      "uniq90": 21,
-      "posts365": 62,
-      "momentum": 29.76,
-      "median_turnover_20d_pln": 44254202.0,
-      "close": 6845.0,
+      "posts365": 74,
+      "momentum": 32.33,
+      "median_turnover_20d_pln": 105623780.0,
+      "close": 28240.0,
       "red_flags_14d": []
     }
   ],
@@ -403,23 +389,23 @@
     {
       "ticker": "WAS",
       "name": "WAS",
-      "momentum": 81.03,
-      "median_turnover_20d_pln": 2293445.0,
-      "close": 10.5
+      "momentum": 93.1,
+      "median_turnover_20d_pln": 2448443.0,
+      "close": 11.2
     },
     {
-      "ticker": "NTT",
-      "name": "NTT",
-      "momentum": 60.0,
-      "median_turnover_20d_pln": 4101084.0,
-      "close": 24.8
+      "ticker": "ACT",
+      "name": "ACT",
+      "momentum": 57.44,
+      "median_turnover_20d_pln": 1366582.0,
+      "close": 67.7
     },
     {
       "ticker": "MDV",
       "name": "MDV",
-      "momentum": 54.53,
-      "median_turnover_20d_pln": 51909197.0,
-      "close": 135.8
+      "momentum": 56.69,
+      "median_turnover_20d_pln": 56056669.0,
+      "close": 137.7
     }
   ],
   "full_qualifying_ranking_v2_core": [
@@ -430,9 +416,9 @@
       "sent2": 88.2,
       "uniq90": 4,
       "posts365": 22,
-      "momentum": 16.43,
+      "momentum": 20.57,
       "median_turnover_20d_pln": 271299.0,
-      "close": 18.0,
+      "close": 18.64,
       "red_flags_14d": []
     },
     {
@@ -442,9 +428,9 @@
       "sent2": 79.4,
       "uniq90": 5,
       "posts365": 12,
-      "momentum": 24.46,
+      "momentum": 32.54,
       "median_turnover_20d_pln": 300332.0,
-      "close": 115.5,
+      "close": 123.0,
       "red_flags_14d": []
     },
     {
@@ -454,36 +440,22 @@
       "sent2": 70.8,
       "uniq90": 6,
       "posts365": 19,
-      "momentum": 10.85,
-      "median_turnover_20d_pln": 237190.0,
-      "close": 23.5,
+      "momentum": 9.67,
+      "median_turnover_20d_pln": 267857.0,
+      "close": 23.25,
       "red_flags_14d": []
     },
     {
       "ticker": "CBF",
       "name": "CBF",
-      "conv2": 72.9,
+      "conv2": 72.8,
       "sent2": 64.7,
-      "uniq90": 25,
+      "uniq90": 24,
       "posts365": 122,
-      "momentum": 13.8,
+      "momentum": 13.69,
       "median_turnover_20d_pln": 4575470.0,
-      "close": 214.4,
+      "close": 214.2,
       "red_flags_14d": [
-        {
-          "date": "20261116",
-          "patterns": [
-            "restrukturyzac"
-          ],
-          "snippet": "Jak dla mnie mocny raport. Przychody i skorygowana EBITDA po +30%, marża utrzymana w okolicach 35%. Zysk dla akcjonariuszy +85%, operacyjny +38%. Jest z czego b"
-        },
-        {
-          "date": "20261116",
-          "patterns": [
-            "restrukturyzac"
-          ],
-          "snippet": "zajete  pisze:  ↑ 16 lis 2026 17:35   Seba_RSI  pisze:  ↑ 16 lis 2026 16:40  Czyli wzrost zn o 60%, licząc wyemitowane akcje, jesli dobrze liczę.    A ja bym ra"
-        },
         {
           "date": "20261117",
           "patterns": [
@@ -517,13 +489,13 @@
     {
       "ticker": "ASB",
       "name": "ASB",
-      "conv2": 71.2,
+      "conv2": 71.1,
       "sent2": 60.7,
       "uniq90": 34,
       "posts365": 229,
-      "momentum": 16.49,
-      "median_turnover_20d_pln": 46283206.0,
-      "close": 154.7,
+      "momentum": 22.29,
+      "median_turnover_20d_pln": 49230481.0,
+      "close": 162.4,
       "red_flags_14d": []
     },
     {
@@ -533,9 +505,9 @@
       "sent2": 62.0,
       "uniq90": 21,
       "posts365": 62,
-      "momentum": 29.76,
-      "median_turnover_20d_pln": 44254202.0,
-      "close": 6845.0,
+      "momentum": 32.23,
+      "median_turnover_20d_pln": 44814220.0,
+      "close": 6975.0,
       "red_flags_14d": []
     },
     {
@@ -545,9 +517,9 @@
       "sent2": 59.0,
       "uniq90": 7,
       "posts365": 41,
-      "momentum": 25.82,
-      "median_turnover_20d_pln": 1172499.0,
-      "close": 13.84,
+      "momentum": 26.73,
+      "median_turnover_20d_pln": 1351438.0,
+      "close": 13.94,
       "red_flags_14d": [
         {
           "date": "20261124",
@@ -561,13 +533,13 @@
     {
       "ticker": "LPP",
       "name": "LPP",
-      "conv2": 64.6,
-      "sent2": 55.6,
+      "conv2": 64.1,
+      "sent2": 55.0,
       "uniq90": 12,
-      "posts365": 73,
-      "momentum": 31.77,
-      "median_turnover_20d_pln": 105908550.0,
-      "close": 28120.0,
+      "posts365": 74,
+      "momentum": 32.33,
+      "median_turnover_20d_pln": 105623780.0,
+      "close": 28240.0,
       "red_flags_14d": []
     },
     {
@@ -577,9 +549,9 @@
       "sent2": 52.4,
       "uniq90": 19,
       "posts365": 133,
-      "momentum": 19.91,
-      "median_turnover_20d_pln": 76458037.0,
-      "close": 278.2,
+      "momentum": 22.33,
+      "median_turnover_20d_pln": 73039337.0,
+      "close": 283.8,
       "red_flags_14d": []
     },
     {
@@ -587,11 +559,11 @@
       "name": "MBR",
       "conv2": 60.7,
       "sent2": 52.0,
-      "uniq90": 20,
+      "uniq90": 19,
       "posts365": 88,
-      "momentum": 7.92,
+      "momentum": 12.62,
       "median_turnover_20d_pln": 1711177.0,
-      "close": 436.0,
+      "close": 455.0,
       "red_flags_14d": []
     },
     {
@@ -600,34 +572,22 @@
       "conv2": 42.6,
       "sent2": 37.7,
       "uniq90": 12,
-      "posts365": 157,
-      "momentum": 45.89,
+      "posts365": 156,
+      "momentum": 46.74,
       "median_turnover_20d_pln": 691610.0,
-      "close": 103.0,
-      "red_flags_14d": []
-    },
-    {
-      "ticker": "MRB",
-      "name": "MRB",
-      "conv2": 40.6,
-      "sent2": 37.1,
-      "uniq90": 11,
-      "posts365": 46,
-      "momentum": 7.67,
-      "median_turnover_20d_pln": 1100724.0,
-      "close": 13.05,
+      "close": 103.6,
       "red_flags_14d": []
     },
     {
       "ticker": "PAS",
       "name": "PAS",
-      "conv2": 32.4,
-      "sent2": 23.9,
+      "conv2": 34.1,
+      "sent2": 26.5,
       "uniq90": 15,
-      "posts365": 61,
-      "momentum": 12.91,
+      "posts365": 63,
+      "momentum": 17.51,
       "median_turnover_20d_pln": 733244.0,
-      "close": 152.2,
+      "close": 158.4,
       "red_flags_14d": []
     }
   ],
@@ -643,6 +603,6 @@
     "6_V1_VET_WEEKLY_BUF5",
     "7_V1_VET_MONTHLY_BUF5_RFVETO"
   ],
-  "wig_close": 155412.0625,
-  "last_entry_hash": "2ad9fc3830c25885d8cd18149a5cacc3ee98d8001f1e5157e33aab6bd62eac13"
+  "wig_close": 158423.8906,
+  "last_entry_hash": "d3f2ebe82473b6d5114254c54021d36860b8afdf882669447349ec5d9af0c08a"
 }
