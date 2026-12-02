@@ -20,11 +20,11 @@ Rejestr równoległych portfeli papierowych (**Shadow v2 / v1+ Fast Rotation**),
 3. **`3_V2_MONTHLY_BUF10_RFVETO`:** Comiesięczny przegląd na koniec miesiąca z buforem utrzymania `TOP 10` oraz dwustopniowym **Red-Flag Veto 14d** (regex słownikowy 14d weryfikowany semantycznie przez lokalny model Ollama `llama3.1:8b`).
 
 ### Grupa B — Warianty Szybkiej Rotacji Weteranów v1+ (`ANALYSTS` z v1 + Płynność `>= 100k PLN` + Bufor Utrzymania `TOP 5`)
-Zachowują oryginalną formułę konwikcji **v1** z wysokimi wagami 14 weteranów (`obs`, `Prezes`, `elendix`, `Savo` itd., bez wymogu `u90 >= 3`), dodają twardy filtr płynności **`obrót 20d >= 100k PLN`** oraz **bufor utrzymania `TOP 5`** (spółka znajdująca się w portfelu zostaje w nim tak długo, jak utrzymuje się w `TOP 5` płynnego rankingu konwikcji v1; wymieniana jest na nową spółkę z `TOP 3` dopiero po wypadnięciu poza `TOP 5`):
+Zachowują oryginalną formułę konwikcji **v1** z zamrożonymi wagami 14 weteranów (lista wag analitycznych v1, bez wymogu `u90 >= 3`), dodają twardy filtr płynności **`obrót 20d >= 100k PLN`** oraz **bufor utrzymania `TOP 5`** (spółka znajdująca się w portfelu zostaje w nim tak długo, jak utrzymuje się w `TOP 5` płynnego rankingu konwikcji v1; wymieniana jest na nową spółkę z `TOP 3` dopiero po wypadnięciu poza `TOP 5`):
 4. **`4_V1_VET_MONTHLY_BUF5` (Rotacja Miesięczna z buforem `TOP 5`):** Przegląd na ostatniej sesji każdego miesiąca (w backteście 2019–2026: `+6761.6%` netto, `Sharpe 1.50`; w Hold-Out 2024–2025: `+180.9%` netto, `Sharpe 1.72`; w Hold-Out 2024–2026: `+457.6%` netto, `Sharpe 1.96`).
 5. **`5_V1_VET_BIWEEKLY_BUF5` (Rotacja Dwutygodniowa — co 10 sesji / co 2. piątek z buforem `TOP 5`):** Przegląd co 2 tygodnie (w `TRAIN_EX2020`: `+114.6%` netto, `MaxDD -22.7%`, `Sharpe 0.83`; w 1M live `16.10–20.11.2026`: `+3.91%` netto vs WIG `-4.41%`).
 6. **`6_V1_VET_WEEKLY_BUF5` (Rotacja Tygodniowa — w każdy piątek z buforem `TOP 5`):** Przegląd co tydzień na zamknięciu piątku, wejście `T+1` w poniedziałek (w 1M live `16.10–20.11.2026`: **`+8.89%` brutto / `+7.26%` netto** vs WIG `-4.41%`, nadwyżka netto **`+11.67 pp`**).
 
 ### Grupa C — Portfele Kontrolne (Czyste Momentum TOP 3)
-7. **`CONTROL_TOP3_QUAL_MOM_SEMI`:** TOP 3 najwyższego Momentum spośród spółek spełniających sito aktywności forum `>= 3` autorów/90d.
-8. **`CONTROL_TOP3_PURE_MOM_SEMI`:** TOP 3 najwyższego Momentum z płynnego TOP 30 GPW bez sita forum.
+7. **`CONTROL_TOP3_QUAL_MOM_SEMI`:** TOP 3 najwyższego Momentum spośród spółek spełniających sito aktywności analitycznej `>= 3` aktywnych źródeł/90d.
+8. **`CONTROL_TOP3_PURE_MOM_SEMI`:** TOP 3 najwyższego Momentum z płynnego TOP 30 GPW bez sita aktywności.

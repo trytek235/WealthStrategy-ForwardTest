@@ -13,11 +13,11 @@ Wszystkie sygnały i stany portfeli v3 są rejestrowane **wyłącznie EX_ANTE** 
 
 ## 3. Trzy Filary Punktacji (skala 0–100)
 
-### Filar P1 — Konwikcja Forum PortalAnaliz (waga `55%`)
+### Filar P1 — Autorski Sygnał Konwikcji i Sentymentu (waga `55%`)
 - Normalizacja rangi percentylowej `0–100` wewnątrz kwalifikującej się puli TOP 30:
   - warianty `V3_VET_*`: punktacja weteranów `conv1` (`cnt1 >= 1`, `sent1 > 50%`),
   - wariant `V3_CORE_*`: punktacja demokratyczna v2 `conv2` (półtrwanie `60d`, `>= 3` unikalnych autorów w `90d`).
-- Spółki niespełniające kryterium forum otrzymują w wariantach `V3_VET_*` / `V3_CORE_*` `P1 = 0` i nie kwalifikują się do portfela (poza ablacją `4_V3_HARD_SIGNALS_ONLY`).
+- Spółki niespełniające kryterium minimalnej aktywności P1 otrzymują w wariantach `V3_VET_*` / `V3_CORE_*` `P1 = 0` i nie kwalifikują się do portfela (poza ablacją `4_V3_HARD_SIGNALS_ONLY`).
 
 ### Filar P2 — Twarde Sygnały Zewnętrzne (waga `35%`)
 Neutralna baza `50.0` modyfikowana przez trzy niezależne strumienie:
@@ -37,7 +37,7 @@ Baza `90.0` korygowana w dół/górę:
 ### Wynik Złożony i Dwustronne Red-Flag Veto
 - `v3_score = 0.55 * P1 + 0.35 * P2 + 0.10 * P3`
 - **Dual-Source Red-Flag Veto:** wyklucza spółkę, jeśli lokalny model `llama3.1:8b` (`temperature=0`) potwierdzi realne ryzyko (ABB po dyskoncie, rozwodniająca emisja akcji, kara/dochodzenie KNF lub UOKiK, śledztwo prokuratury/CBŚP, duży odpis, restrukturyzacja/niewypłacalność) w:
-  - postach forum z ostatnich 14 dni, **LUB**
+  - bieżących sygnałach sentymentu z ostatnich 14 dni, **LUB**
   - komunikatach ESPI z ostatnich 45 dni.
 - Błąd lub timeout Ollamy (`rf_unverified`) **NIGDY** nie uruchamia cichego weta.
 
@@ -46,4 +46,4 @@ Wszystkie warianty raportują koszty jednostronne `0.15%` i `0.50%` oraz wartoś
 1. **`1_V3_VET_MONTHLY_BUF5_FULL`** — główny wariant v3 (weterani + twarde sygnały, przegląd w ostatnią sesję miesiąca).
 2. **`2_V3_VET_BIWEEKLY_BUF5_FULL`** — wariant szybki v3 (przegląd w ostatnią sesję co drugiego tygodnia).
 3. **`3_V3_CORE_MONTHLY_BUF5_FULL`** — demokratyczna konwikcja v2 + twarde sygnały (przegląd miesięczny).
-4. **`4_V3_HARD_SIGNALS_ONLY_MONTHLY_BUF5`** — kontrolna ablacja bez forum (`0.00 * P1 + 0.75 * P2 + 0.25 * P3`, remisy rozstrzygane momentum 90d), weryfikująca czysty wkład ESPI / rekomendacji / insiderów / KNF.
+4. **`4_V3_HARD_SIGNALS_ONLY_MONTHLY_BUF5`** — kontrolna ablacja bez filaru P1 (`0.00 * P1 + 0.75 * P2 + 0.25 * P3`, remisy rozstrzygane momentum 90d), weryfikująca czysty wkład ESPI / rekomendacji / insiderów / KNF.
