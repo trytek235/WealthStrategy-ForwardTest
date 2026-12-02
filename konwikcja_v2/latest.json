@@ -1,8 +1,8 @@
 {
-  "signal_date": "20261201",
+  "signal_date": "20261202",
   "liquid_top30_count": 30,
-  "qualifying_forum_pool_count": 12,
-  "qualified_rolling_authors_count": 51,
+  "qualifying_forum_pool_count": 13,
+  "qualified_rolling_authors_count": 52,
   "top3_v2_core": [
     {
       "ticker": "ALL",
@@ -11,9 +11,9 @@
       "sent2": 88.2,
       "uniq90": 4,
       "posts365": 22,
-      "momentum": 20.57,
-      "median_turnover_20d_pln": 271299.0,
-      "close": 18.64,
+      "momentum": 18.37,
+      "median_turnover_20d_pln": 277562.0,
+      "close": 18.3,
       "red_flags_14d": []
     },
     {
@@ -23,9 +23,9 @@
       "sent2": 79.4,
       "uniq90": 5,
       "posts365": 12,
-      "momentum": 32.54,
+      "momentum": 33.08,
       "median_turnover_20d_pln": 300332.0,
-      "close": 123.0,
+      "close": 123.5,
       "red_flags_14d": []
     },
     {
@@ -35,9 +35,9 @@
       "sent2": 70.8,
       "uniq90": 6,
       "posts365": 19,
-      "momentum": 9.67,
-      "median_turnover_20d_pln": 267857.0,
-      "close": 23.25,
+      "momentum": 10.61,
+      "median_turnover_20d_pln": 270304.0,
+      "close": 23.45,
       "red_flags_14d": []
     }
   ],
@@ -45,13 +45,13 @@
     {
       "ticker": "CBF",
       "name": "CBF",
-      "conv_r": 88.4,
-      "sent_r": 65.5,
-      "uniq90": 24,
-      "posts365": 122,
-      "momentum": 13.69,
+      "conv_r": 88.2,
+      "sent_r": 65.2,
+      "uniq90": 23,
+      "posts365": 121,
+      "momentum": 16.56,
       "median_turnover_20d_pln": 4575470.0,
-      "close": 214.2
+      "close": 219.6
     },
     {
       "ticker": "ALL",
@@ -60,9 +60,9 @@
       "sent_r": 88.0,
       "uniq90": 4,
       "posts365": 22,
-      "momentum": 20.57,
-      "median_turnover_20d_pln": 271299.0,
-      "close": 18.64
+      "momentum": 18.37,
+      "median_turnover_20d_pln": 277562.0,
+      "close": 18.3
     },
     {
       "ticker": "ASB",
@@ -70,10 +70,10 @@
       "conv_r": 86.4,
       "sent_r": 61.0,
       "uniq90": 34,
-      "posts365": 229,
-      "momentum": 22.29,
+      "posts365": 228,
+      "momentum": 18.67,
       "median_turnover_20d_pln": 49230481.0,
-      "close": 162.4
+      "close": 157.6
     }
   ],
   "top3_v2_monthly_buf10_rfveto": [
@@ -83,10 +83,10 @@
       "conv2": 71.1,
       "sent2": 60.7,
       "uniq90": 34,
-      "posts365": 229,
-      "momentum": 22.29,
+      "posts365": 228,
+      "momentum": 18.67,
       "median_turnover_20d_pln": 49230481.0,
-      "close": 162.4,
+      "close": 157.6,
       "red_flags_14d": [],
       "buffer_kept": true,
       "rank_in_v2": 5
@@ -98,9 +98,9 @@
       "sent2": 70.8,
       "uniq90": 6,
       "posts365": 19,
-      "momentum": 9.67,
-      "median_turnover_20d_pln": 267857.0,
-      "close": 23.25,
+      "momentum": 10.61,
+      "median_turnover_20d_pln": 270304.0,
+      "close": 23.45,
       "red_flags_14d": [],
       "buffer_kept": true,
       "rank_in_v2": 3
@@ -112,9 +112,9 @@
       "sent2": 79.4,
       "uniq90": 5,
       "posts365": 12,
-      "momentum": 32.54,
+      "momentum": 33.08,
       "median_turnover_20d_pln": 300332.0,
-      "close": 123.0,
+      "close": 123.5,
       "red_flags_14d": [],
       "buffer_kept": true,
       "rank_in_v2": 2
@@ -127,9 +127,9 @@
       "conv1": 99.0,
       "sent1": 87.0,
       "posts365": 62,
-      "momentum": 32.23,
-      "median_turnover_20d_pln": 44814220.0,
-      "close": 6975.0,
+      "momentum": 33.84,
+      "median_turnover_20d_pln": 45323730.0,
+      "close": 7060.0,
       "red_flags_14d": []
     },
     {
@@ -138,9 +138,9 @@
       "conv1": 99.0,
       "sent1": 100.0,
       "posts365": 22,
-      "momentum": 20.57,
-      "median_turnover_20d_pln": 271299.0,
-      "close": 18.64,
+      "momentum": 18.37,
+      "median_turnover_20d_pln": 277562.0,
+      "close": 18.3,
       "red_flags_14d": []
     },
     {
@@ -148,10 +148,10 @@
       "name": "ASB",
       "conv1": 96.6,
       "sent1": 76.9,
-      "posts365": 229,
-      "momentum": 22.29,
+      "posts365": 228,
+      "momentum": 18.67,
       "median_turnover_20d_pln": 49230481.0,
-      "close": 162.4,
+      "close": 157.6,
       "red_flags_14d": []
     }
   ],
@@ -161,13 +161,34 @@
       "name": "ASB",
       "conv1": 96.6,
       "sent1": 76.9,
-      "posts365": 229,
-      "momentum": 22.29,
+      "posts365": 228,
+      "momentum": 18.67,
       "median_turnover_20d_pln": 49230481.0,
-      "close": 162.4,
+      "close": 157.6,
       "red_flags_14d": [],
       "buffer_kept": true,
       "rank_in_v1_liq": 3
+    },
+    {
+      "ticker": "TOA",
+      "name": "TOA",
+      "conv1": 92.8,
+      "sent1": 82.3,
+      "posts365": 44,
+      "momentum": 28.91,
+      "median_turnover_20d_pln": 1428366.0,
+      "close": 14.18,
+      "red_flags_14d": [
+        {
+          "date": "20261124",
+          "patterns": [
+            "rozwodnien"
+          ],
+          "snippet": "Trigon DM podniósł cenę docelową akcji Toya do 17,5 zł  PAP - Biznes  24 lis 2026, 13:46      24.11.2026, Warszawa (PAP) - Analitycy Trigon DM, w raporcie z 18 "
+        }
+      ],
+      "buffer_kept": true,
+      "rank_in_v1_liq": 5
     },
     {
       "ticker": "WAS",
@@ -175,25 +196,12 @@
       "conv1": 95.8,
       "sent1": 89.6,
       "posts365": 11,
-      "momentum": 93.1,
+      "momentum": 88.79,
       "median_turnover_20d_pln": 2448443.0,
-      "close": 11.2,
+      "close": 10.95,
       "red_flags_14d": [],
       "buffer_kept": true,
       "rank_in_v1_liq": 4
-    },
-    {
-      "ticker": "BFT",
-      "name": "BFT",
-      "conv1": 99.0,
-      "sent1": 87.0,
-      "posts365": 62,
-      "momentum": 32.23,
-      "median_turnover_20d_pln": 44814220.0,
-      "close": 6975.0,
-      "red_flags_14d": [],
-      "buffer_kept": false,
-      "rank_in_v1_liq": 1
     }
   ],
   "top10_v1_vet_liq": [
@@ -203,9 +211,9 @@
       "conv1": 99.0,
       "sent1": 87.0,
       "posts365": 62,
-      "momentum": 32.23,
-      "median_turnover_20d_pln": 44814220.0,
-      "close": 6975.0,
+      "momentum": 33.84,
+      "median_turnover_20d_pln": 45323730.0,
+      "close": 7060.0,
       "red_flags_14d": []
     },
     {
@@ -214,9 +222,9 @@
       "conv1": 99.0,
       "sent1": 100.0,
       "posts365": 22,
-      "momentum": 20.57,
-      "median_turnover_20d_pln": 271299.0,
-      "close": 18.64,
+      "momentum": 18.37,
+      "median_turnover_20d_pln": 277562.0,
+      "close": 18.3,
       "red_flags_14d": []
     },
     {
@@ -224,10 +232,10 @@
       "name": "ASB",
       "conv1": 96.6,
       "sent1": 76.9,
-      "posts365": 229,
-      "momentum": 22.29,
+      "posts365": 228,
+      "momentum": 18.67,
       "median_turnover_20d_pln": 49230481.0,
-      "close": 162.4,
+      "close": 157.6,
       "red_flags_14d": []
     },
     {
@@ -236,60 +244,20 @@
       "conv1": 95.8,
       "sent1": 89.6,
       "posts365": 11,
-      "momentum": 93.1,
+      "momentum": 88.79,
       "median_turnover_20d_pln": 2448443.0,
-      "close": 11.2,
+      "close": 10.95,
       "red_flags_14d": []
-    },
-    {
-      "ticker": "CBF",
-      "name": "CBF",
-      "conv1": 92.7,
-      "sent1": 69.9,
-      "posts365": 122,
-      "momentum": 13.69,
-      "median_turnover_20d_pln": 4575470.0,
-      "close": 214.2,
-      "red_flags_14d": [
-        {
-          "date": "20261117",
-          "patterns": [
-            "restrukturyzac"
-          ],
-          "snippet": "Pojawił się komentarz biura maklerskiego mBanku:    Wyniki za 3Q'26 powyżej oczekiwań, pierwsze oszczędności  PrestaShop  Rekomendacja: kupuj | cena docelowa: 2"
-        },
-        {
-          "date": "20261117",
-          "patterns": [
-            "restrukturyzac"
-          ],
-          "snippet": "Seba_RSI  pisze:  ↑ 17 lis 2026 09:25   jacek663  pisze:  ↑ 17 lis 2026 09:08  Warto mieć z tyłu głowy że w Q3 '25 liczba akcji wynosiła 15,3mln a w Q3 '26 już "
-        },
-        {
-          "date": "20261117",
-          "patterns": [
-            "restrukturyzac"
-          ],
-          "snippet": "Konferencja    Obecni: Stasik, Dwernicki, Piecuch, Lewkowicz    - chcemy się rozwijać się mocniej w krajach Europy Zachodniej  - chcemy dbać o europejską suwere"
-        },
-        {
-          "date": "20261117",
-          "patterns": [
-            "restrukturyzac"
-          ],
-          "snippet": "Pozwolę sobie uzupełnić wpis Grzegorza o moje notatki z konferencji, pogłębiające kilka kwestii:    - dużo miejsca poświęcono tematowi  Agentic Commerce , spółk"
-        }
-      ]
     },
     {
       "ticker": "TOA",
       "name": "TOA",
-      "conv1": 92.7,
-      "sent1": 82.4,
-      "posts365": 41,
-      "momentum": 26.73,
-      "median_turnover_20d_pln": 1351438.0,
-      "close": 13.94,
+      "conv1": 92.8,
+      "sent1": 82.3,
+      "posts365": 44,
+      "momentum": 28.91,
+      "median_turnover_20d_pln": 1428366.0,
+      "close": 14.18,
       "red_flags_14d": [
         {
           "date": "20261124",
@@ -301,14 +269,25 @@
       ]
     },
     {
+      "ticker": "CBF",
+      "name": "CBF",
+      "conv1": 92.7,
+      "sent1": 70.0,
+      "posts365": 121,
+      "momentum": 16.56,
+      "median_turnover_20d_pln": 4575470.0,
+      "close": 219.6,
+      "red_flags_14d": []
+    },
+    {
       "ticker": "LPP",
       "name": "LPP",
       "conv1": 88.7,
       "sent1": 64.3,
       "posts365": 74,
-      "momentum": 32.33,
+      "momentum": 32.71,
       "median_turnover_20d_pln": 105623780.0,
-      "close": 28240.0,
+      "close": 28320.0,
       "red_flags_14d": []
     },
     {
@@ -317,9 +296,9 @@
       "conv1": 79.3,
       "sent1": 53.6,
       "posts365": 88,
-      "momentum": 12.62,
-      "median_turnover_20d_pln": 1711177.0,
-      "close": 455.0,
+      "momentum": 13.99,
+      "median_turnover_20d_pln": 1898206.0,
+      "close": 460.5,
       "red_flags_14d": []
     },
     {
@@ -328,9 +307,9 @@
       "conv1": 77.1,
       "sent1": 52.0,
       "posts365": 156,
-      "momentum": 46.74,
-      "median_turnover_20d_pln": 691610.0,
-      "close": 103.6,
+      "momentum": 51.56,
+      "median_turnover_20d_pln": 734988.0,
+      "close": 107.0,
       "red_flags_14d": []
     },
     {
@@ -339,9 +318,9 @@
       "conv1": 76.1,
       "sent1": 71.7,
       "posts365": 12,
-      "momentum": 32.54,
+      "momentum": 33.08,
       "median_turnover_20d_pln": 300332.0,
-      "close": 123.0,
+      "close": 123.5,
       "red_flags_14d": []
     }
   ],
@@ -351,13 +330,25 @@
     {
       "ticker": "KGN",
       "name": "KGN",
-      "conv2": 42.6,
-      "sent2": 37.7,
-      "uniq90": 12,
+      "conv2": 42.7,
+      "sent2": 37.8,
+      "uniq90": 13,
       "posts365": 156,
-      "momentum": 46.74,
-      "median_turnover_20d_pln": 691610.0,
-      "close": 103.6,
+      "momentum": 51.56,
+      "median_turnover_20d_pln": 734988.0,
+      "close": 107.0,
+      "red_flags_14d": []
+    },
+    {
+      "ticker": "BFT",
+      "name": "BFT",
+      "conv2": 70.5,
+      "sent2": 62.0,
+      "uniq90": 21,
+      "posts365": 62,
+      "momentum": 33.84,
+      "median_turnover_20d_pln": 45323730.0,
+      "close": 7060.0,
       "red_flags_14d": []
     },
     {
@@ -367,21 +358,9 @@
       "sent2": 79.4,
       "uniq90": 5,
       "posts365": 12,
-      "momentum": 32.54,
+      "momentum": 33.08,
       "median_turnover_20d_pln": 300332.0,
-      "close": 123.0,
-      "red_flags_14d": []
-    },
-    {
-      "ticker": "LPP",
-      "name": "LPP",
-      "conv2": 64.1,
-      "sent2": 55.0,
-      "uniq90": 12,
-      "posts365": 74,
-      "momentum": 32.33,
-      "median_turnover_20d_pln": 105623780.0,
-      "close": 28240.0,
+      "close": 123.5,
       "red_flags_14d": []
     }
   ],
@@ -389,23 +368,23 @@
     {
       "ticker": "WAS",
       "name": "WAS",
-      "momentum": 93.1,
+      "momentum": 88.79,
       "median_turnover_20d_pln": 2448443.0,
-      "close": 11.2
+      "close": 10.95
     },
     {
       "ticker": "ACT",
       "name": "ACT",
-      "momentum": 57.44,
+      "momentum": 59.77,
       "median_turnover_20d_pln": 1366582.0,
-      "close": 67.7
+      "close": 68.7
     },
     {
       "ticker": "MDV",
       "name": "MDV",
-      "momentum": 56.69,
-      "median_turnover_20d_pln": 56056669.0,
-      "close": 137.7
+      "momentum": 53.62,
+      "median_turnover_20d_pln": 59578335.0,
+      "close": 135.0
     }
   ],
   "full_qualifying_ranking_v2_core": [
@@ -416,9 +395,9 @@
       "sent2": 88.2,
       "uniq90": 4,
       "posts365": 22,
-      "momentum": 20.57,
-      "median_turnover_20d_pln": 271299.0,
-      "close": 18.64,
+      "momentum": 18.37,
+      "median_turnover_20d_pln": 277562.0,
+      "close": 18.3,
       "red_flags_14d": []
     },
     {
@@ -428,9 +407,9 @@
       "sent2": 79.4,
       "uniq90": 5,
       "posts365": 12,
-      "momentum": 32.54,
+      "momentum": 33.08,
       "median_turnover_20d_pln": 300332.0,
-      "close": 123.0,
+      "close": 123.5,
       "red_flags_14d": []
     },
     {
@@ -440,9 +419,9 @@
       "sent2": 70.8,
       "uniq90": 6,
       "posts365": 19,
-      "momentum": 9.67,
-      "median_turnover_20d_pln": 267857.0,
-      "close": 23.25,
+      "momentum": 10.61,
+      "median_turnover_20d_pln": 270304.0,
+      "close": 23.45,
       "red_flags_14d": []
     },
     {
@@ -450,41 +429,12 @@
       "name": "CBF",
       "conv2": 72.8,
       "sent2": 64.7,
-      "uniq90": 24,
-      "posts365": 122,
-      "momentum": 13.69,
+      "uniq90": 23,
+      "posts365": 121,
+      "momentum": 16.56,
       "median_turnover_20d_pln": 4575470.0,
-      "close": 214.2,
-      "red_flags_14d": [
-        {
-          "date": "20261117",
-          "patterns": [
-            "restrukturyzac"
-          ],
-          "snippet": "Pojawił się komentarz biura maklerskiego mBanku:    Wyniki za 3Q'26 powyżej oczekiwań, pierwsze oszczędności  PrestaShop  Rekomendacja: kupuj | cena docelowa: 2"
-        },
-        {
-          "date": "20261117",
-          "patterns": [
-            "restrukturyzac"
-          ],
-          "snippet": "Seba_RSI  pisze:  ↑ 17 lis 2026 09:25   jacek663  pisze:  ↑ 17 lis 2026 09:08  Warto mieć z tyłu głowy że w Q3 '25 liczba akcji wynosiła 15,3mln a w Q3 '26 już "
-        },
-        {
-          "date": "20261117",
-          "patterns": [
-            "restrukturyzac"
-          ],
-          "snippet": "Konferencja    Obecni: Stasik, Dwernicki, Piecuch, Lewkowicz    - chcemy się rozwijać się mocniej w krajach Europy Zachodniej  - chcemy dbać o europejską suwere"
-        },
-        {
-          "date": "20261117",
-          "patterns": [
-            "restrukturyzac"
-          ],
-          "snippet": "Pozwolę sobie uzupełnić wpis Grzegorza o moje notatki z konferencji, pogłębiające kilka kwestii:    - dużo miejsca poświęcono tematowi  Agentic Commerce , spółk"
-        }
-      ]
+      "close": 219.6,
+      "red_flags_14d": []
     },
     {
       "ticker": "ASB",
@@ -492,10 +442,10 @@
       "conv2": 71.1,
       "sent2": 60.7,
       "uniq90": 34,
-      "posts365": 229,
-      "momentum": 22.29,
+      "posts365": 228,
+      "momentum": 18.67,
       "median_turnover_20d_pln": 49230481.0,
-      "close": 162.4,
+      "close": 157.6,
       "red_flags_14d": []
     },
     {
@@ -505,21 +455,21 @@
       "sent2": 62.0,
       "uniq90": 21,
       "posts365": 62,
-      "momentum": 32.23,
-      "median_turnover_20d_pln": 44814220.0,
-      "close": 6975.0,
+      "momentum": 33.84,
+      "median_turnover_20d_pln": 45323730.0,
+      "close": 7060.0,
       "red_flags_14d": []
     },
     {
       "ticker": "TOA",
       "name": "TOA",
-      "conv2": 67.6,
-      "sent2": 59.0,
-      "uniq90": 7,
-      "posts365": 41,
-      "momentum": 26.73,
-      "median_turnover_20d_pln": 1351438.0,
-      "close": 13.94,
+      "conv2": 68.4,
+      "sent2": 59.7,
+      "uniq90": 9,
+      "posts365": 44,
+      "momentum": 28.91,
+      "median_turnover_20d_pln": 1428366.0,
+      "close": 14.18,
       "red_flags_14d": [
         {
           "date": "20261124",
@@ -533,13 +483,13 @@
     {
       "ticker": "LPP",
       "name": "LPP",
-      "conv2": 64.1,
+      "conv2": 64.0,
       "sent2": 55.0,
       "uniq90": 12,
       "posts365": 74,
-      "momentum": 32.33,
+      "momentum": 32.71,
       "median_turnover_20d_pln": 105623780.0,
-      "close": 28240.0,
+      "close": 28320.0,
       "red_flags_14d": []
     },
     {
@@ -549,45 +499,57 @@
       "sent2": 52.4,
       "uniq90": 19,
       "posts365": 133,
-      "momentum": 22.33,
+      "momentum": 22.2,
       "median_turnover_20d_pln": 73039337.0,
-      "close": 283.8,
+      "close": 283.5,
       "red_flags_14d": []
     },
     {
       "ticker": "MBR",
       "name": "MBR",
-      "conv2": 60.7,
+      "conv2": 60.6,
       "sent2": 52.0,
       "uniq90": 19,
       "posts365": 88,
-      "momentum": 12.62,
-      "median_turnover_20d_pln": 1711177.0,
-      "close": 455.0,
+      "momentum": 13.99,
+      "median_turnover_20d_pln": 1898206.0,
+      "close": 460.5,
       "red_flags_14d": []
     },
     {
       "ticker": "KGN",
       "name": "KGN",
-      "conv2": 42.6,
-      "sent2": 37.7,
-      "uniq90": 12,
+      "conv2": 42.7,
+      "sent2": 37.8,
+      "uniq90": 13,
       "posts365": 156,
-      "momentum": 46.74,
-      "median_turnover_20d_pln": 691610.0,
-      "close": 103.6,
+      "momentum": 51.56,
+      "median_turnover_20d_pln": 734988.0,
+      "close": 107.0,
+      "red_flags_14d": []
+    },
+    {
+      "ticker": "MRB",
+      "name": "MRB",
+      "conv2": 40.5,
+      "sent2": 37.0,
+      "uniq90": 10,
+      "posts365": 45,
+      "momentum": 12.13,
+      "median_turnover_20d_pln": 1368188.0,
+      "close": 13.59,
       "red_flags_14d": []
     },
     {
       "ticker": "PAS",
       "name": "PAS",
-      "conv2": 34.1,
-      "sent2": 26.5,
-      "uniq90": 15,
-      "posts365": 63,
-      "momentum": 17.51,
+      "conv2": 35.6,
+      "sent2": 28.6,
+      "uniq90": 16,
+      "posts365": 65,
+      "momentum": 18.84,
       "median_turnover_20d_pln": 733244.0,
-      "close": 158.4,
+      "close": 160.2,
       "red_flags_14d": []
     }
   ],
@@ -603,6 +565,6 @@
     "6_V1_VET_WEEKLY_BUF5",
     "7_V1_VET_MONTHLY_BUF5_RFVETO"
   ],
-  "wig_close": 158423.8906,
-  "last_entry_hash": "d3f2ebe82473b6d5114254c54021d36860b8afdf882669447349ec5d9af0c08a"
+  "wig_close": 159042.0469,
+  "last_entry_hash": "0ad40782badb80edc28ca8c53c02f359d43e8e7f753248d4ce9906c8377d8e9d"
 }

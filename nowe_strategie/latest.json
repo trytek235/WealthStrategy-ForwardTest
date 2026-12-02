@@ -1,37 +1,37 @@
 {
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "variants": {
   "NS1_MOM3_WIG_SMA200": {
-   "cumulative_net_return_pct": 2.41,
-   "excess_net_pp": 0.9,
+   "cumulative_net_return_pct": 2.45,
+   "excess_net_pp": -0.27,
    "max_drawdown_pct": 0.0,
    "current_holdings": {
-    "ASB": 0.3412,
-    "BFT": 0.3312,
-    "BNP": 0.3277
+    "ASB": 0.331,
+    "BFT": 0.3351,
+    "BNP": 0.334
    },
    "pending": null
   },
   "NS2_MOM10_M40S80_CAP15": {
-   "cumulative_net_return_pct": 0.63,
-   "excess_net_pp": -1.31,
+   "cumulative_net_return_pct": 1.04,
+   "excess_net_pp": -1.29,
    "max_drawdown_pct": 0.0,
    "current_holdings": {
-    "TOA": 0.0999,
-    "ASB": 0.1042,
-    "KGN": 0.0998,
-    "SGN": 0.0997,
-    "BFT": 0.1011,
-    "BNP": 0.1,
-    "MAB": 0.0989,
-    "VOX": 0.1009,
-    "ACP": 0.0963,
-    "STX": 0.0992
+    "TOA": 0.1012,
+    "ASB": 0.1007,
+    "KGN": 0.1027,
+    "SGN": 0.0987,
+    "BFT": 0.1019,
+    "BNP": 0.1016,
+    "MAB": 0.0964,
+    "VOX": 0.0987,
+    "ACP": 0.0998,
+    "STX": 0.0984
    },
    "pending": null
   },
   "NS3_DUAL_MOM_12M": {
-   "cumulative_net_return_pct": 1.4,
+   "cumulative_net_return_pct": 2.61,
    "excess_net_pp": -0.15,
    "max_drawdown_pct": 0.0,
    "current_holdings": {
@@ -40,13 +40,13 @@
    "pending": null
   },
   "NS4_MOM_ROE_TOP3": {
-   "cumulative_net_return_pct": 2.47,
-   "excess_net_pp": 0.97,
-   "max_drawdown_pct": 0.0,
+   "cumulative_net_return_pct": 2.19,
+   "excess_net_pp": -0.53,
+   "max_drawdown_pct": -0.28,
    "current_holdings": {
-    "HUG": 0.3281,
-    "BFT": 0.331,
-    "ASB": 0.341
+    "HUG": 0.3323,
+    "BFT": 0.3359,
+    "ASB": 0.3318
    },
    "pending": null
   }
