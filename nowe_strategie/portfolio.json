@@ -45,7 +45,7 @@
      }
     }
    ],
-   "last_signal_date": "2026-12-02",
+   "last_signal_date": "2026-12-03",
    "equity_curve": [
     [
      "2026-11-30",
@@ -58,6 +58,10 @@
     [
      "2026-12-02",
      2.45
+    ],
+    [
+     "2026-12-03",
+     1.079
     ]
    ],
    "last_rebal_n": 0,
@@ -68,27 +72,27 @@
     "mWIG40": 10589.8604,
     "mWIG40TR": 17128.2402
    },
-   "as_of": "2026-12-02",
-   "cumulative_net_return_pct": 2.45,
-   "cumulative_gross_return_pct": 2.6,
+   "as_of": "2026-12-03",
+   "cumulative_net_return_pct": 1.08,
+   "cumulative_gross_return_pct": 1.23,
    "benchmark_return_pct": {
-    "WIG": 2.34,
-    "mWIG40": 2.72,
-    "mWIG40TR": 2.77
+    "WIG": 1.34,
+    "mWIG40": 1.33,
+    "mWIG40TR": 1.38
    },
    "main_benchmark": "mWIG40",
-   "excess_net_pp": -0.27,
+   "excess_net_pp": -0.25,
    "current_holdings": {
-    "ASB": 0.331,
-    "BFT": 0.3351,
-    "BNP": 0.334
+    "ASB": 0.3452,
+    "BFT": 0.3228,
+    "BNP": 0.332
    },
    "current_prices": {
-    "ASB": 157.6,
-    "BFT": 7060.0,
-    "BNP": 176.4
+    "ASB": 162.2,
+    "BFT": 6710.0,
+    "BNP": 173.0
    },
-   "max_drawdown_pct": 0.0,
+   "max_drawdown_pct": -1.34,
    "total_trades": 1
   },
   "NS2_MOM10_M40S80_CAP15": {
@@ -184,7 +188,7 @@
      }
     }
    ],
-   "last_signal_date": "2026-12-02",
+   "last_signal_date": "2026-12-03",
    "equity_curve": [
     [
      "2026-11-30",
@@ -197,6 +201,10 @@
     [
      "2026-12-02",
      1.041
+    ],
+    [
+     "2026-12-03",
+     0.648
     ]
    ],
    "last_rebal_n": 0,
@@ -207,41 +215,41 @@
     "mWIG40": 10589.8604,
     "mWIG40TR": 17128.2402
    },
-   "as_of": "2026-12-02",
-   "cumulative_net_return_pct": 1.04,
-   "cumulative_gross_return_pct": 1.19,
+   "as_of": "2026-12-03",
+   "cumulative_net_return_pct": 0.65,
+   "cumulative_gross_return_pct": 0.8,
    "benchmark_return_pct": {
-    "WIG": 2.34,
-    "mWIG40": 2.72,
-    "mWIG40TR": 2.77
+    "WIG": 1.34,
+    "mWIG40": 1.33,
+    "mWIG40TR": 1.38
    },
    "main_benchmark": "WIG",
-   "excess_net_pp": -1.29,
+   "excess_net_pp": -0.69,
    "current_holdings": {
     "TOA": 0.1012,
-    "ASB": 0.1007,
-    "KGN": 0.1027,
-    "SGN": 0.0987,
-    "BFT": 0.1019,
-    "BNP": 0.1016,
-    "MAB": 0.0964,
-    "VOX": 0.0987,
-    "ACP": 0.0998,
-    "STX": 0.0984
+    "ASB": 0.104,
+    "KGN": 0.1038,
+    "SGN": 0.0986,
+    "BFT": 0.0973,
+    "BNP": 0.1,
+    "MAB": 0.0965,
+    "VOX": 0.0997,
+    "ACP": 0.0997,
+    "STX": 0.0992
    },
    "current_prices": {
-    "TOA": 14.18,
-    "ASB": 157.6,
-    "KGN": 107.0,
-    "SGN": 90.9,
-    "BFT": 7060.0,
-    "BNP": 176.4,
-    "MAB": 8.24,
-    "VOX": 151.6,
-    "ACP": 236.9,
-    "STX": 2.09
+    "TOA": 14.12,
+    "ASB": 162.2,
+    "KGN": 107.8,
+    "SGN": 90.4,
+    "BFT": 6710.0,
+    "BNP": 173.0,
+    "MAB": 8.22,
+    "VOX": 152.6,
+    "ACP": 235.7,
+    "STX": 2.1
    },
-   "max_drawdown_pct": 0.0,
+   "max_drawdown_pct": -0.39,
    "total_trades": 1
   },
   "NS3_DUAL_MOM_12M": {
@@ -274,7 +282,7 @@
      }
     }
    ],
-   "last_signal_date": "2026-12-02",
+   "last_signal_date": "2026-12-03",
    "equity_curve": [
     [
      "2026-11-30",
@@ -287,6 +295,10 @@
     [
      "2026-12-02",
      2.615
+    ],
+    [
+     "2026-12-03",
+     1.224
     ]
    ],
    "last_rebal_n": 0,
@@ -297,13 +309,13 @@
     "mWIG40": 10589.8604,
     "mWIG40TR": 17128.2402
    },
-   "as_of": "2026-12-02",
-   "cumulative_net_return_pct": 2.61,
-   "cumulative_gross_return_pct": 2.77,
+   "as_of": "2026-12-03",
+   "cumulative_net_return_pct": 1.22,
+   "cumulative_gross_return_pct": 1.38,
    "benchmark_return_pct": {
-    "WIG": 2.34,
-    "mWIG40": 2.72,
-    "mWIG40TR": 2.77
+    "WIG": 1.34,
+    "mWIG40": 1.33,
+    "mWIG40TR": 1.38
    },
    "main_benchmark": "mWIG40TR",
    "excess_net_pp": -0.15,
@@ -311,9 +323,9 @@
     "mWIG40TR": 1.0
    },
    "current_prices": {
-    "mWIG40TR": 17602.4805
+    "mWIG40TR": 17363.9902
    },
-   "max_drawdown_pct": 0.0,
+   "max_drawdown_pct": -1.36,
    "total_trades": 1
   },
   "NS4_MOM_ROE_TOP3": {
@@ -360,7 +372,7 @@
      }
     }
    ],
-   "last_signal_date": "2026-12-02",
+   "last_signal_date": "2026-12-03",
    "equity_curve": [
     [
      "2026-11-30",
@@ -373,6 +385,10 @@
     [
      "2026-12-02",
      2.189
+    ],
+    [
+     "2026-12-03",
+     1.343
     ]
    ],
    "last_rebal_n": 0,
@@ -383,38 +399,38 @@
     "mWIG40": 10589.8604,
     "mWIG40TR": 17128.2402
    },
-   "as_of": "2026-12-02",
-   "cumulative_net_return_pct": 2.19,
-   "cumulative_gross_return_pct": 2.34,
+   "as_of": "2026-12-03",
+   "cumulative_net_return_pct": 1.34,
+   "cumulative_gross_return_pct": 1.5,
    "benchmark_return_pct": {
-    "WIG": 2.34,
-    "mWIG40": 2.72,
-    "mWIG40TR": 2.77
+    "WIG": 1.34,
+    "mWIG40": 1.33,
+    "mWIG40TR": 1.38
    },
    "main_benchmark": "mWIG40",
-   "excess_net_pp": -0.53,
+   "excess_net_pp": 0.01,
    "current_holdings": {
-    "HUG": 0.3323,
-    "BFT": 0.3359,
-    "ASB": 0.3318
+    "HUG": 0.3337,
+    "BFT": 0.3219,
+    "ASB": 0.3443
    },
    "current_prices": {
-    "HUG": 25.35,
-    "BFT": 7060.0,
-    "ASB": 157.6
+    "HUG": 25.25,
+    "BFT": 6710.0,
+    "ASB": 162.2
    },
-   "max_drawdown_pct": -0.28,
+   "max_drawdown_pct": -1.1,
    "total_trades": 1
   }
  },
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "data_freshness": {
-  "USDPLN": "2026-12-02",
-  "SPX": "2026-12-02",
-  "TBSP_ETF": "2026-12-02",
-  "CASH_ETF": "2026-12-02",
-  "WIG": "2026-12-02",
-  "mWIG40TR": "2026-12-02"
+  "USDPLN": "2026-12-03",
+  "SPX": "2026-12-03",
+  "TBSP_ETF": "2026-12-03",
+  "CASH_ETF": "2026-12-03",
+  "WIG": "2026-12-03",
+  "mWIG40TR": "2026-12-03"
  },
  "stooq_indicators_last_date": "2026-09-10",
  "cost_one_way_pct": 0.15,
