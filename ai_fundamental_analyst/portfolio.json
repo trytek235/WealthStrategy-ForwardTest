@@ -1,0 +1,125 @@
+{
+  "schema": "ai_fundamental_analyst_shadow_v1",
+  "spec_version": "ai_analyst_v1.0",
+  "updated": "20261204",
+  "anchor_date": "20261203",
+  "cost_levels_reported_pct": {
+    "c015": 0.15,
+    "c050": 0.5
+  },
+  "variants": {
+    "AI_ANALYST_FUNDAMENTAL_MONTHLY_BUF5": {
+      "registration_type": "EX_ANTE_SHADOW",
+      "review_frequency": "monthly",
+      "mode": "ai_fundamental",
+      "live_track_start_signal": "20261203",
+      "live_track_start_exec": "20261204",
+      "as_of": "20261204",
+      "current_holdings": [
+        "WAS",
+        "1AT",
+        "ACT"
+      ],
+      "pending_order": null,
+      "next_review_signal_date": "20261230",
+      "cumulative_gross_return_pct": -0.0,
+      "cumulative_net_return_pct": -0.5,
+      "net_return_pct_by_cost": {
+        "c015": {
+          "mtm": -0.15,
+          "liquidation": -0.3
+        },
+        "c050": {
+          "mtm": -0.5,
+          "liquidation": -1.0
+        }
+      },
+      "wig_return_pct": 0.0,
+      "excess_net_vs_wig_pp": -0.5,
+      "total_trades": 3,
+      "reviews": 1,
+      "rebalance_history": [
+        {
+          "signal_date": "20261203",
+          "signal_source": "20261203",
+          "target": [
+            "WAS",
+            "1AT",
+            "ACT"
+          ],
+          "kept_by_buffer": [],
+          "top_buf_at_signal": [
+            "WAS",
+            "1AT",
+            "ACT",
+            "4MS",
+            "MBR"
+          ],
+          "signal_flags": [
+            "next_session_guessed"
+          ],
+          "rf_checks": [
+            {
+              "ticker": "WAS",
+              "verdict": {
+                "vetoed": false,
+                "source": "qwen3.5:9b",
+                "verdict": "NEUTRALNIE",
+                "thesis": "Ocena ilosciowa (fallback bez LLM: timed out)."
+              }
+            },
+            {
+              "ticker": "1AT",
+              "verdict": {
+                "vetoed": false,
+                "source": "qwen3.5:9b",
+                "verdict": "KUPUJ",
+                "thesis": "Spółka prezentuje wyjątkowo silne fundamenty wzrostowe z dynamicznym wzrostem przychodów o 97,2% i zysku o 101,8%, przy zachowaniu wysokiej marży netto na poziomie 20,08%. Mimo wysokiego zadłużenia (111,1%), firma generuje solidne wolne przepływy pieniężne (406 mln PLN), co potwierdza jej zdolność do obsługi długu i finansowania rozwoju."
+              }
+            },
+            {
+              "ticker": "ACT",
+              "verdict": {
+                "vetoed": false,
+                "source": "qwen3.5:9b",
+                "verdict": "KUPUJ",
+                "thesis": "Spółka prezentuje wyjątkową dynamikę wzrostu z rocznym wzrostem zysku netto na poziomie 349,2% przy stabilnych przychodach (+24,4%), co napędza zwroty dla akcjonariuszy (ROE 20,05%) przy bardzo niskiej wycenie P/E 11,74. Silne przepływy pieniężne (FCF 60,07 mln PLN) i brak zadłużenia finansowego potwierdzają zdrowe fundamenty."
+              }
+            }
+          ],
+          "exec_date": "20261204",
+          "previous_holdings": [],
+          "new_holdings": [
+            "WAS",
+            "1AT",
+            "ACT"
+          ],
+          "sold": [],
+          "bought": [
+            "WAS",
+            "1AT",
+            "ACT"
+          ],
+          "exec_prices": {
+            "WAS": 9.88,
+            "1AT": 62.5,
+            "ACT": 68.9
+          },
+          "exec_flags": {}
+        }
+      ],
+      "data_quality_flags": {
+        "holdings": {},
+        "wig": []
+      }
+    }
+  },
+  "ex_ante_daily_candidates_as_of": {
+    "signal_date": "20261204",
+    "top3_picks": [
+      "WAS",
+      "1AT",
+      "ACT"
+    ]
+  }
+}

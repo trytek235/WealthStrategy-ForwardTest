@@ -1,0 +1,127 @@
+{
+  "schema": "ai_analyst_wide_gpw_shadow_v1",
+  "spec_version": "ai_wide_gpw_v1.0",
+  "updated": "20261204",
+  "anchor_date": "20261203",
+  "screened_liquid_count": 156,
+  "screened_sma200_count": 73,
+  "cost_levels_reported_pct": {
+    "c015": 0.15,
+    "c050": 0.5
+  },
+  "variants": {
+    "AI_ANALYST_WIDE_GPW_MONTHLY_BUF5": {
+      "registration_type": "EX_ANTE_SHADOW",
+      "review_frequency": "monthly",
+      "mode": "ai_wide_gpw",
+      "live_track_start_signal": "20261203",
+      "live_track_start_exec": "20261204",
+      "as_of": "20261204",
+      "current_holdings": [
+        "WAS",
+        "1AT",
+        "SGN"
+      ],
+      "pending_order": null,
+      "next_review_signal_date": "20261230",
+      "cumulative_gross_return_pct": -0.0,
+      "cumulative_net_return_pct": -0.5,
+      "net_return_pct_by_cost": {
+        "c015": {
+          "mtm": -0.15,
+          "liquidation": -0.3
+        },
+        "c050": {
+          "mtm": -0.5,
+          "liquidation": -1.0
+        }
+      },
+      "wig_return_pct": 0.0,
+      "excess_net_vs_wig_pp": -0.5,
+      "total_trades": 3,
+      "reviews": 1,
+      "rebalance_history": [
+        {
+          "signal_date": "20261203",
+          "signal_source": "20261203",
+          "target": [
+            "WAS",
+            "1AT",
+            "SGN"
+          ],
+          "kept_by_buffer": [],
+          "top_buf_at_signal": [
+            "WAS",
+            "1AT",
+            "SGN",
+            "ACT",
+            "HUG"
+          ],
+          "signal_flags": [
+            "next_session_guessed"
+          ],
+          "rf_checks": [
+            {
+              "ticker": "WAS",
+              "verdict": {
+                "vetoed": false,
+                "source": "qwen3.5:9b",
+                "verdict": "KUPUJ",
+                "thesis": "Spółka wykazuje wyjątkową dynamikę wzrostu z rocznym wzrostem przychodów na poziomie 83,1% oraz zysku netto skokiem o 233,3%, co napędza zwrot kapitałowy (ROE) na rekordowe 30,58%. Wycena jest atrakcyjna pod względem wskaźnika EV/EBITDA wynoszącego 5,62 przy jednoczesnym silnym bilansie z dodatnią wolną gotówką w wysokości 115 mln PLN."
+              }
+            },
+            {
+              "ticker": "1AT",
+              "verdict": {
+                "vetoed": false,
+                "source": "qwen3.5:9b",
+                "verdict": "KUPUJ",
+                "thesis": "Spółka prezentuje wyjątkowo silne fundamenty wzrostowe z dynamicznym wzrostem przychodów o 97,2% i zysku o 101,8%, przy zachowaniu wysokiej marży netto na poziomie 20,08%. Mimo wysokiego zadłużenia (111,1%), firma generuje solidne wolne przepływy pieniężne (406 mln PLN), co potwierdza jej zdolność do obsługi długu i finansowania rozwoju."
+              }
+            },
+            {
+              "ticker": "SGN",
+              "verdict": {
+                "vetoed": false,
+                "source": "qwen3.5:9b",
+                "verdict": "KUPUJ",
+                "thesis": "Spółka prezentuje wybitne fundamenty z dynamicznym wzrostem przychodów o 45,2% i zysku o 65,8%, przy bardzo niskim poziomie zadłużenia (2,1%) i dodatnim przepływie pieniężnym FCF w wysokości 139,3 mln PLN. Wysoka marża operacyjna na poziomie 27,13% potwierdza mocną pozycję konkurencyjną w segmencie IT Services."
+              }
+            }
+          ],
+          "exec_date": "20261204",
+          "previous_holdings": [],
+          "new_holdings": [
+            "WAS",
+            "1AT",
+            "SGN"
+          ],
+          "sold": [],
+          "bought": [
+            "WAS",
+            "1AT",
+            "SGN"
+          ],
+          "exec_prices": {
+            "WAS": 9.88,
+            "1AT": 62.5,
+            "SGN": 90.9
+          },
+          "exec_flags": {}
+        }
+      ],
+      "data_quality_flags": {
+        "holdings": {},
+        "wig": []
+      }
+    }
+  },
+  "ex_ante_daily_candidates_as_of": {
+    "signal_date": "20261204",
+    "top3_picks": [
+      "WAS",
+      "1AT",
+      "SGN"
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schema": "konwikcja_v3_rolling_shadow_v1",
+  "spec_version": "v3.1_rolling3x",
+  "updated": "20261204",
+  "anchor_date": "20261203",
+  "cost_levels_reported_pct": {
+    "c015": 0.15,
+    "c050": 0.5
+  },
+  "variants": {
+    "5_V3_ROLLING_3X_MONTHLY_BUF5": {
+      "registration_type": "EX_ANTE_SHADOW",
+      "review_frequency": "monthly",
+      "mode": "roll3x",
+      "live_track_start_signal": "20261203",
+      "live_track_start_exec": "20261204",
+      "as_of": "20261204",
+      "current_holdings": [
+        "CBF",
+        "ASB",
+        "ALL"
+      ],
+      "pending_order": null,
+      "next_review_signal_date": "20261230",
+      "cumulative_gross_return_pct": 0.0,
+      "cumulative_net_return_pct": -0.5,
+      "net_return_pct_by_cost": {
+        "c015": {
+          "mtm": -0.15,
+          "liquidation": -0.3
+        },
+        "c050": {
+          "mtm": -0.5,
+          "liquidation": -1.0
+        }
+      },
+      "wig_return_pct": 0.0,
+      "excess_net_vs_wig_pp": -0.5,
+      "total_trades": 3,
+      "reviews": 1,
+      "rebalance_history": [
+        {
+          "signal_date": "20261203",
+          "signal_source": "20261203",
+          "target": [
+            "CBF",
+            "ASB",
+            "ALL"
+          ],
+          "kept_by_buffer": [],
+          "top_buf_at_signal": [
+            "CBF",
+            "ASB",
+            "ALL",
+            "LPP",
+            "TOA"
+          ],
+          "signal_flags": [
+            "next_session_guessed"
+          ],
+          "rf_checks": [],
+          "exec_date": "20261204",
+          "previous_holdings": [],
+          "new_holdings": [
+            "CBF",
+            "ASB",
+            "ALL"
+          ],
+          "sold": [],
+          "bought": [
+            "CBF",
+            "ASB",
+            "ALL"
+          ],
+          "exec_prices": {
+            "CBF": 218.6,
+            "ASB": 157.8,
+            "ALL": 18.8
+          },
+          "exec_flags": {}
+        }
+      ],
+      "data_quality_flags": {
+        "holdings": {},
+        "wig": []
+      }
+    }
+  },
+  "ex_ante_daily_candidates_as_of": {
+    "signal_date": "20261204",
+    "top3_roll3x": [
+      "CBF",
+      "ASB",
+      "ALL"
+    ]
+  }
+}
