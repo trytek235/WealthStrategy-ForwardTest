@@ -1,7 +1,7 @@
 {
   "schema": "konwikcja_v3_shadow_v1",
   "spec_version": "v3.0",
-  "updated_utc": "2026-12-04T20:38:52Z",
+  "updated_utc": "2026-12-05T20:36:46Z",
   "signal_date": "20261204",
   "anchor_date": "20261124",
   "wig_close": 158289.75,
@@ -11,13 +11,13 @@
     "pool_size": 30,
     "mapped_bankier_count": 30,
     "espi_items_45d": 169,
-    "espi_archived_added": 26,
+    "espi_archived_added": 2,
     "rek_items_120d": 22,
-    "rek_archived_added": 1,
+    "rek_archived_added": 0,
     "knf_shorts_total": 31,
     "bos_mentions_count": 0,
-    "ollama_calls_made": 7,
-    "ollama_cache_hits": 157,
+    "ollama_calls_made": 0,
+    "ollama_cache_hits": 164,
     "ollama_errors": 0
   },
   "top3_vet_full": [
@@ -514,12 +514,6 @@
           "kind": "art19",
           "delta": 1.0,
           "label": "🟢 KUPNO / NABYCIE"
-        },
-        {
-          "date": "2026-11-25",
-          "kind": "art19",
-          "delta": 1.0,
-          "label": "🟢 KUPNO / NABYCIE"
         }
       ],
       "p1_vet": null,
@@ -884,9 +878,9 @@
       "recommendations_recent": [],
       "insider_events": [],
       "p1_vet": 8.33,
-      "p1_core": 30.77,
+      "p1_core": 38.46,
       "v3_score_vet": 34.57,
-      "v3_score_core": 46.91,
+      "v3_score_core": 51.14,
       "v3_score_hard_only": 67.48,
       "dual_veto": {
         "vetoed": false,
@@ -1017,7 +1011,7 @@
         "detail": {
           "model": "llama3.1:8b",
           "prompt_sha256": "38d8bebdb70ad72ac0b4af9b10f2d42d0428bb867a12b022917c2ff8fcfe28ab",
-          "created_at": "2026-12-04T20:38:46Z",
+          "created_at": "2026-12-05T20:36:40Z",
           "rf_hits_count": 1,
           "status": "rejected",
           "is_genuine_red_flag": false,
@@ -1358,10 +1352,10 @@
       "median_turnover_20d_pln": 121499.0,
       "close": 5.99,
       "conv1": 94.2,
-      "sent1": 73.5,
-      "posts365": 66,
-      "conv2": 61.3,
-      "sent2": 52.4,
+      "sent1": 73.4,
+      "posts365": 67,
+      "conv2": 61.2,
+      "sent2": 52.3,
       "uniq90": 12,
       "ok2": true,
       "p2_hard_signals": 54.0,
@@ -1422,9 +1416,9 @@
         }
       ],
       "p1_vet": 66.67,
-      "p1_core": 38.46,
+      "p1_core": 30.77,
       "v3_score_vet": 64.57,
-      "v3_score_core": 49.05,
+      "v3_score_core": 44.82,
       "v3_score_hard_only": 63.0,
       "dual_veto": {
         "vetoed": false,
@@ -1434,7 +1428,7 @@
         "detail": {
           "model": "llama3.1:8b",
           "prompt_sha256": "311f716e3bc299af66645c147e26ac98e0e9b7579f873280d597ce6d379cdd43",
-          "created_at": "2026-12-04T20:38:43Z",
+          "created_at": "2026-12-05T20:36:19Z",
           "rf_hits_count": 1,
           "status": "rejected",
           "is_genuine_red_flag": false,
@@ -1577,7 +1571,7 @@
         "detail": {
           "model": "llama3.1:8b",
           "prompt_sha256": "7a5363320304e55c6984061a91956dd7b2fa2f1372e3d3f62fde659b91703147",
-          "created_at": "2026-12-04T20:38:49Z",
+          "created_at": "2026-12-05T20:36:43Z",
           "rf_hits_count": 1,
           "status": "rejected",
           "is_genuine_red_flag": false,

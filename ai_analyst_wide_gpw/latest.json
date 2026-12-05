@@ -1,7 +1,7 @@
 {
   "schema": "ai_analyst_wide_gpw_shadow_v1",
   "spec_version": "ai_wide_gpw_v1.0",
-  "updated_utc": "2026-12-04T20:41:46Z",
+  "updated_utc": "2026-12-05T20:37:36Z",
   "signal_date": "20261204",
   "anchor_date": "20261203",
   "wig_close": 158289.75,
@@ -10,7 +10,7 @@
   "screened_liquid_count": 156,
   "screened_sma200_count": 73,
   "yf_fundamentals_ok": 73,
-  "llm_calls_made": 2,
+  "llm_calls_made": 0,
   "top3_picks": [
     {
       "ticker": "WAS",

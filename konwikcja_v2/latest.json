@@ -245,8 +245,8 @@
       "ticker": "4MS",
       "name": "4MS",
       "conv1": 94.2,
-      "sent1": 73.5,
-      "posts365": 66,
+      "sent1": 73.4,
+      "posts365": 67,
       "momentum": 11.96,
       "median_turnover_20d_pln": 121499.0,
       "close": 5.99,
@@ -517,12 +517,24 @@
       ]
     },
     {
+      "ticker": "CDR",
+      "name": "CDR",
+      "conv2": 61.2,
+      "sent2": 52.3,
+      "uniq90": 17,
+      "posts365": 135,
+      "momentum": 19.34,
+      "median_turnover_20d_pln": 73039337.0,
+      "close": 285.7,
+      "red_flags_14d": []
+    },
+    {
       "ticker": "4MS",
       "name": "4MS",
-      "conv2": 61.3,
-      "sent2": 52.4,
+      "conv2": 61.2,
+      "sent2": 52.3,
       "uniq90": 12,
-      "posts365": 66,
+      "posts365": 67,
       "momentum": 11.96,
       "median_turnover_20d_pln": 121499.0,
       "close": 5.99,
@@ -535,18 +547,6 @@
           "snippet": "Wychodzi na to że w wolnym obrocie jest już tylko koło 6mln akcji czyli 25%. W tle dobre wyniki za IIIkwartał no i wyniki due diligence a jest kilka ciekawych p"
         }
       ]
-    },
-    {
-      "ticker": "CDR",
-      "name": "CDR",
-      "conv2": 61.2,
-      "sent2": 52.3,
-      "uniq90": 17,
-      "posts365": 135,
-      "momentum": 19.34,
-      "median_turnover_20d_pln": 73039337.0,
-      "close": 285.7,
-      "red_flags_14d": []
     },
     {
       "ticker": "MBR",
