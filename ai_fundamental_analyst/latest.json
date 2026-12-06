@@ -1,7 +1,7 @@
 {
   "schema": "ai_fundamental_analyst_shadow_v1",
   "spec_version": "ai_analyst_v1.0",
-  "updated_utc": "2026-12-05T20:37:25Z",
+  "updated_utc": "2026-12-06T20:37:01Z",
   "signal_date": "20261204",
   "anchor_date": "20261203",
   "wig_close": 158289.75,
@@ -989,8 +989,8 @@
     },
     {
       "ticker": "PCO",
-      "final_score": 62.05,
-      "quant_fund_score": 39.09,
+      "final_score": 62.2,
+      "quant_fund_score": 39.39,
       "ai_score": 85,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
