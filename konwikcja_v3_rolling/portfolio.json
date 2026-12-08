@@ -1,7 +1,7 @@
 {
   "schema": "konwikcja_v3_rolling_shadow_v1",
   "spec_version": "v3.1_rolling3x",
-  "updated": "20261207",
+  "updated": "20261208",
   "anchor_date": "20261203",
   "cost_levels_reported_pct": {
     "c015": 0.15,
@@ -14,7 +14,7 @@
       "mode": "roll3x",
       "live_track_start_signal": "20261203",
       "live_track_start_exec": "20261204",
-      "as_of": "20261207",
+      "as_of": "20261208",
       "current_holdings": [
         "CBF",
         "ASB",
@@ -22,20 +22,20 @@
       ],
       "pending_order": null,
       "next_review_signal_date": "20261230",
-      "cumulative_gross_return_pct": -0.62,
-      "cumulative_net_return_pct": -1.11,
+      "cumulative_gross_return_pct": -1.48,
+      "cumulative_net_return_pct": -1.98,
       "net_return_pct_by_cost": {
         "c015": {
-          "mtm": -0.77,
-          "liquidation": -0.92
+          "mtm": -1.63,
+          "liquidation": -1.78
         },
         "c050": {
-          "mtm": -1.11,
-          "liquidation": -1.61
+          "mtm": -1.98,
+          "liquidation": -2.47
         }
       },
-      "wig_return_pct": 0.37,
-      "excess_net_vs_wig_pp": -1.48,
+      "wig_return_pct": -1.21,
+      "excess_net_vs_wig_pp": -0.77,
       "total_trades": 3,
       "reviews": 1,
       "rebalance_history": [
@@ -87,11 +87,11 @@
     }
   },
   "ex_ante_daily_candidates_as_of": {
-    "signal_date": "20261207",
+    "signal_date": "20261208",
     "top3_roll3x": [
+      "CBF",
       "ALL",
-      "TOA",
-      "BFT"
+      "TOA"
     ]
   }
 }
