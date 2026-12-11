@@ -1,7 +1,7 @@
 {
   "schema": "konwikcja_v3_rolling_shadow_v1",
   "spec_version": "v3.1_rolling3x",
-  "updated_utc": "2026-12-10T20:39:06Z",
+  "updated_utc": "2026-12-11T20:36:07Z",
   "signal_date": "20261210",
   "anchor_date": "20261203",
   "wig_close": 154343.7969,
@@ -17,10 +17,10 @@
       "sent_roll3x": 65.7,
       "posts365": 122,
       "uniq90": 16,
-      "p2_hard_signals": 67.56,
+      "p2_hard_signals": 67.63,
       "p3_risk_flow": 90.0,
       "p1_roll3x": 100.0,
-      "v3_score_roll3x": 87.65,
+      "v3_score_roll3x": 87.67,
       "dual_veto": false
     },
     {
@@ -32,10 +32,10 @@
       "sent_roll3x": 83.4,
       "posts365": 24,
       "uniq90": 6,
-      "p2_hard_signals": 60.58,
+      "p2_hard_signals": 60.66,
       "p3_risk_flow": 90.0,
       "p1_roll3x": 90.91,
-      "v3_score_roll3x": 80.2,
+      "v3_score_roll3x": 80.23,
       "dual_veto": false
     },
     {
@@ -65,10 +65,10 @@
       "sent_roll3x": 65.7,
       "posts365": 122,
       "uniq90": 16,
-      "p2_hard_signals": 67.56,
+      "p2_hard_signals": 67.63,
       "p3_risk_flow": 90.0,
       "p1_roll3x": 100.0,
-      "v3_score_roll3x": 87.65,
+      "v3_score_roll3x": 87.67,
       "dual_veto": false
     },
     {
@@ -80,10 +80,10 @@
       "sent_roll3x": 83.4,
       "posts365": 24,
       "uniq90": 6,
-      "p2_hard_signals": 60.58,
+      "p2_hard_signals": 60.66,
       "p3_risk_flow": 90.0,
       "p1_roll3x": 90.91,
-      "v3_score_roll3x": 80.2,
+      "v3_score_roll3x": 80.23,
       "dual_veto": false
     },
     {
@@ -125,10 +125,10 @@
       "sent_roll3x": 58.6,
       "posts365": 47,
       "uniq90": 10,
-      "p2_hard_signals": 58.95,
+      "p2_hard_signals": 59.25,
       "p3_risk_flow": 90.0,
       "p1_roll3x": 63.64,
-      "v3_score_roll3x": 64.63,
+      "v3_score_roll3x": 64.74,
       "dual_veto": false
     },
     {
@@ -140,10 +140,10 @@
       "sent_roll3x": 79.4,
       "posts365": 12,
       "uniq90": 5,
-      "p2_hard_signals": 58.06,
+      "p2_hard_signals": 58.17,
       "p3_risk_flow": 90.0,
       "p1_roll3x": 54.55,
-      "v3_score_roll3x": 59.32,
+      "v3_score_roll3x": 59.36,
       "dual_veto": false
     },
     {
@@ -155,10 +155,10 @@
       "sent_roll3x": 51.1,
       "posts365": 84,
       "uniq90": 18,
-      "p2_hard_signals": 53.86,
+      "p2_hard_signals": 54.19,
       "p3_risk_flow": 90.0,
       "p1_roll3x": 45.45,
-      "v3_score_roll3x": 52.85,
+      "v3_score_roll3x": 52.96,
       "dual_veto": false
     },
     {
@@ -186,9 +186,9 @@
       "posts365": 141,
       "uniq90": 20,
       "p2_hard_signals": 58.18,
-      "p3_risk_flow": 100.0,
+      "p3_risk_flow": 90.0,
       "p1_roll3x": 27.27,
-      "v3_score_roll3x": 45.36,
+      "v3_score_roll3x": 44.36,
       "dual_veto": false
     },
     {
@@ -215,10 +215,10 @@
       "sent_roll3x": 37.1,
       "posts365": 45,
       "uniq90": 7,
-      "p2_hard_signals": 76.75,
+      "p2_hard_signals": 76.84,
       "p3_risk_flow": 90.0,
       "p1_roll3x": 0.0,
-      "v3_score_roll3x": 35.86,
+      "v3_score_roll3x": 35.89,
       "dual_veto": false
     },
     {
@@ -231,9 +231,9 @@
       "posts365": 142,
       "uniq90": 11,
       "p2_hard_signals": 50.0,
-      "p3_risk_flow": 90.0,
+      "p3_risk_flow": 75.0,
       "p1_roll3x": 9.09,
-      "v3_score_roll3x": 31.5,
+      "v3_score_roll3x": 30.0,
       "dual_veto": false
     }
   ]

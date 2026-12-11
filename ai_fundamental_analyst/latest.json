@@ -1,14 +1,14 @@
 {
   "schema": "ai_fundamental_analyst_shadow_v1",
   "spec_version": "ai_analyst_v1.0",
-  "updated_utc": "2026-12-10T20:42:18Z",
+  "updated_utc": "2026-12-11T20:38:31Z",
   "signal_date": "20261210",
   "anchor_date": "20261203",
   "wig_close": 154343.7969,
   "model": "qwen3.5:9b",
   "last_entry_hash": "c1e8be00e5840fa8ac158d2f9dc2a1b387925b4f7b575055bed048f4a4a1b89e",
   "yf_fundamentals_ok": 30,
-  "llm_calls_made": 17,
+  "llm_calls_made": 1,
   "top3_picks": [
     {
       "ticker": "WAS",
@@ -49,8 +49,8 @@
     },
     {
       "ticker": "CLD",
-      "final_score": 78.55,
-      "quant_fund_score": 72.1,
+      "final_score": 78.56,
+      "quant_fund_score": 72.11,
       "ai_score": 85,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -162,8 +162,8 @@
     },
     {
       "ticker": "CLD",
-      "final_score": 78.55,
-      "quant_fund_score": 72.1,
+      "final_score": 78.56,
+      "quant_fund_score": 72.11,
       "ai_score": 85,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -237,7 +237,7 @@
     {
       "ticker": "ACT",
       "final_score": 76.2,
-      "quant_fund_score": 67.41,
+      "quant_fund_score": 67.4,
       "ai_score": 85,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -273,8 +273,8 @@
     },
     {
       "ticker": "MBR",
-      "final_score": 74.99,
-      "quant_fund_score": 71.98,
+      "final_score": 75.0,
+      "quant_fund_score": 72.0,
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -358,8 +358,8 @@
     },
     {
       "ticker": "CLD",
-      "final_score": 78.55,
-      "quant_fund_score": 72.1,
+      "final_score": 78.56,
+      "quant_fund_score": 72.11,
       "ai_score": 85,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -433,7 +433,7 @@
     {
       "ticker": "ACT",
       "final_score": 76.2,
-      "quant_fund_score": 67.41,
+      "quant_fund_score": 67.4,
       "ai_score": 85,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -469,8 +469,8 @@
     },
     {
       "ticker": "MBR",
-      "final_score": 74.99,
-      "quant_fund_score": 71.98,
+      "final_score": 75.0,
+      "quant_fund_score": 72.0,
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -618,7 +618,7 @@
     {
       "ticker": "CBF",
       "final_score": 69.06,
-      "quant_fund_score": 60.12,
+      "quant_fund_score": 60.13,
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -690,46 +690,9 @@
       }
     },
     {
-      "ticker": "KGN",
-      "final_score": 68.14,
-      "quant_fund_score": 58.27,
-      "ai_score": 78,
-      "verdict": "KUPUJ",
-      "red_flag_veto": false,
-      "thesis": "Spółka oferuje atrakcyjną wycenę z wskaźnikiem P/E trailing na poziomie 5.15 oraz silny wzrost przychodów o 11.4% r/r, co sugeruje poprawne fundamenty mimo negatywnego FCF w ostatnim kwartale.",
-      "bull_points": [
-        "Bardzo niska wycena względem księgowej wartości (P/B 0.59) i niski EV/EBITDA (3.14), co świadczy o atrakcyjności marży inwestycyjnej.",
-        "Stabilna struktura finansowa z długiem do kapitału na poziomie tylko 14.1% oraz dodatnim przepływem operacyjnym (OCF) wynoszącym 666 mln PLN w ostatnim kwartale"
-      ],
-      "bear_points": [
-        "Negatywny wolny przepływ pieniężny (FCF) na poziomie -39.85 mln PLN w ostatnim kwartale, co może wskazywać na problemy z inwestycjami lub jednorazowe wydatki.",
-        "Brak wypłaty dywidendy (0.0%) oraz brak wzrostu zysku netto r/r (null), co ogranicza potencjał dochodowy dla akcjonariuszy w krótkim terminie."
-      ],
-      "llm_fallback": false,
-      "momentum": 57.39,
-      "close": 108.6,
-      "median_turnover_20d_pln": 840952.0,
-      "knf_short_pct": 0.0,
-      "key_metrics": {
-        "sector": "Utilities",
-        "latest_quarter": "2026-06-30",
-        "trailing_pe": 5.15,
-        "forward_pe": 2.95,
-        "pb": 0.59,
-        "ev_ebitda": 3.14,
-        "roe_pct": 12.03,
-        "rev_growth_pct": 11.4,
-        "earn_growth_pct": null,
-        "op_margin_pct": 12.8,
-        "fcf_mln_pln": -39.85,
-        "debt_to_equity_pct": 14.1,
-        "mcap_mln_pln": 1624.1
-      }
-    },
-    {
       "ticker": "MRB",
-      "final_score": 68.11,
-      "quant_fund_score": 58.23,
+      "final_score": 68.12,
+      "quant_fund_score": 58.24,
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -801,9 +764,46 @@
       }
     },
     {
+      "ticker": "KGN",
+      "final_score": 67.76,
+      "quant_fund_score": 57.52,
+      "ai_score": 78,
+      "verdict": "KUPUJ",
+      "red_flag_veto": false,
+      "thesis": "Spółka oferuje atrakcyjną wycenę z wskaźnikiem P/E trailing na poziomie 5.15 oraz silny wzrost przychodów o 11.4% r/r, co sugeruje poprawne fundamenty mimo negatywnego FCF w ostatnim kwartale.",
+      "bull_points": [
+        "Bardzo niska wycena względem księgowej wartości (P/B 0.59) i niski EV/EBITDA (3.14), co świadczy o atrakcyjności marży inwestycyjnej.",
+        "Stabilna struktura finansowa z długiem do kapitału na poziomie tylko 14.1% oraz dodatnim przepływem operacyjnym (OCF) wynoszącym 666 mln PLN w ostatnim kwartale"
+      ],
+      "bear_points": [
+        "Negatywny wolny przepływ pieniężny (FCF) na poziomie -39.85 mln PLN w ostatnim kwartale, co może wskazywać na problemy z inwestycjami lub jednorazowe wydatki.",
+        "Brak wypłaty dywidendy (0.0%) oraz brak wzrostu zysku netto r/r (null), co ogranicza potencjał dochodowy dla akcjonariuszy w krótkim terminie."
+      ],
+      "llm_fallback": false,
+      "momentum": 57.39,
+      "close": 108.6,
+      "median_turnover_20d_pln": 840952.0,
+      "knf_short_pct": 0.0,
+      "key_metrics": {
+        "sector": "Utilities",
+        "latest_quarter": "2026-06-30",
+        "trailing_pe": 5.15,
+        "forward_pe": 2.95,
+        "pb": 0.59,
+        "ev_ebitda": 3.14,
+        "roe_pct": 12.03,
+        "rev_growth_pct": 11.4,
+        "earn_growth_pct": null,
+        "op_margin_pct": 12.8,
+        "fcf_mln_pln": -39.85,
+        "debt_to_equity_pct": 14.1,
+        "mcap_mln_pln": 1624.1
+      }
+    },
+    {
       "ticker": "TOA",
       "final_score": 66.3,
-      "quant_fund_score": 54.59,
+      "quant_fund_score": 54.6,
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -839,8 +839,8 @@
     },
     {
       "ticker": "ALE",
-      "final_score": 66.17,
-      "quant_fund_score": 54.35,
+      "final_score": 66.1,
+      "quant_fund_score": 54.2,
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -876,8 +876,8 @@
     },
     {
       "ticker": "ACP",
-      "final_score": 64.12,
-      "quant_fund_score": 50.25,
+      "final_score": 64.14,
+      "quant_fund_score": 50.27,
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -950,8 +950,8 @@
     },
     {
       "ticker": "CMP",
-      "final_score": 59.97,
-      "quant_fund_score": 47.93,
+      "final_score": 60.04,
+      "quant_fund_score": 48.08,
       "ai_score": 72,
       "verdict": "NEUTRALNIE",
       "red_flag_veto": false,
@@ -1061,8 +1061,8 @@
     },
     {
       "ticker": "PGE",
-      "final_score": 51.59,
-      "quant_fund_score": 61.19,
+      "final_score": 51.6,
+      "quant_fund_score": 61.2,
       "ai_score": 42,
       "verdict": "UNIKAJ",
       "red_flag_veto": true,
@@ -1172,19 +1172,19 @@
     },
     {
       "ticker": "AGO",
-      "final_score": 44.77,
-      "quant_fund_score": 47.53,
+      "final_score": 44.72,
+      "quant_fund_score": 47.43,
       "ai_score": 42,
       "verdict": "UNIKAJ",
       "red_flag_veto": true,
-      "thesis": "Spółka generuje głębokie straty operacyjne (-0.45 mln PLN w Q3) przy drastycznie obniżonej marży netto (2.54%) i posiada strukturę kapitałową krytyczną z długiem do kapitału na poziomie 115.6%, co wskazuje na wysokie ryzyko niewypłacalności.",
+      "thesis": "Spółka generuje głębokie straty operacyjne (-0.45 mln PLN w Q3) przy drastycznym spadku marży netto do 2.54% i krytycznym poziomie zadłużenia (115.6% długu do kapitału), co wskazuje na niebezpieczną strukturę finansową.",
       "bull_points": [
-        "Niska wycena względem aktywów (P/B 0.8) i dodatnia wolna gotówka (68.78 mln PLN),",
+        "Niska wycena względem aktywów (P/B 0.8) oraz wysoka gotówka wolna (68.78 mln PLN)",
         "Dywidenda 4.22% może być atrakcyjna tylko przy założeniu braku likwidacji"
       ],
       "bear_points": [
-        "Głębokie straty w ostatnim kwartale (-0.45 mln PLN) i historycznie (-9.49 mln PLN),",
-        "Krytyczny poziom zadłużenia (dług do kapitału 115.6%) przy niskim ROE (6.92%)"
+        "Głębokie straty w Q3 (-0.45 mln PLN) i historycznie w Q1/Q3 poprzedniego roku",
+        "Krytyczny dług netto (751.98 mln PLN) przewyższający kapitał własny"
       ],
       "llm_fallback": false,
       "momentum": 14.08,
@@ -1209,12 +1209,12 @@
     },
     {
       "ticker": "PCO",
-      "final_score": 40.05,
-      "quant_fund_score": 40.1,
+      "final_score": 40.12,
+      "quant_fund_score": 40.25,
       "ai_score": 40,
       "verdict": "NEUTRALNIE",
       "red_flag_veto": false,
-      "thesis": "Ocena ilosciowa (fallback bez LLM: Expecting ',' delimiter: line 8 column 253 (char 1258)).",
+      "thesis": "Ocena ilosciowa (fallback bez LLM: timed out).",
       "bull_points": [],
       "bear_points": [],
       "llm_fallback": true,
@@ -1277,8 +1277,8 @@
     },
     {
       "ticker": "CDR",
-      "final_score": 36.72,
-      "quant_fund_score": 38.44,
+      "final_score": 36.42,
+      "quant_fund_score": 37.84,
       "ai_score": 35,
       "verdict": "UNIKAJ",
       "red_flag_veto": true,
@@ -1314,8 +1314,8 @@
     },
     {
       "ticker": "ZEP",
-      "final_score": 34.27,
-      "quant_fund_score": 33.53,
+      "final_score": 34.34,
+      "quant_fund_score": 33.68,
       "ai_score": 35,
       "verdict": "UNIKAJ",
       "red_flag_veto": true,

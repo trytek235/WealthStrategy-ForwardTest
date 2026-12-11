@@ -1,7 +1,7 @@
 {
   "schema": "ai_analyst_wide_gpw_shadow_v1",
   "spec_version": "ai_wide_gpw_v1.0",
-  "updated_utc": "2026-12-10T20:43:03Z",
+  "updated_utc": "2026-12-11T20:38:46Z",
   "signal_date": "20261210",
   "anchor_date": "20261203",
   "wig_close": 154343.7969,
@@ -10,7 +10,7 @@
   "screened_liquid_count": 158,
   "screened_sma200_count": 68,
   "yf_fundamentals_ok": 68,
-  "llm_calls_made": 1,
+  "llm_calls_made": 0,
   "top3_picks": [
     {
       "ticker": "WAS",
@@ -275,8 +275,8 @@
     },
     {
       "ticker": "CLD",
-      "final_score": 77.96,
-      "quant_fund_score": 70.92,
+      "final_score": 77.97,
+      "quant_fund_score": 70.93,
       "ai_score": 85,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -465,8 +465,8 @@
     },
     {
       "ticker": "CLD",
-      "final_score": 77.96,
-      "quant_fund_score": 70.92,
+      "final_score": 77.97,
+      "quant_fund_score": 70.93,
       "ai_score": 85,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -576,8 +576,8 @@
     },
     {
       "ticker": "ACT",
-      "final_score": 75.97,
-      "quant_fund_score": 66.93,
+      "final_score": 75.96,
+      "quant_fund_score": 66.92,
       "ai_score": 85,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -650,8 +650,8 @@
     },
     {
       "ticker": "MBR",
-      "final_score": 75.49,
-      "quant_fund_score": 72.98,
+      "final_score": 75.5,
+      "quant_fund_score": 73.0,
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -1167,8 +1167,8 @@
     },
     {
       "ticker": "KGN",
-      "final_score": 68.14,
-      "quant_fund_score": 58.27,
+      "final_score": 67.76,
+      "quant_fund_score": 57.52,
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -1279,7 +1279,7 @@
     {
       "ticker": "TOA",
       "final_score": 67.5,
-      "quant_fund_score": 56.99,
+      "quant_fund_score": 57.01,
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -1315,8 +1315,8 @@
     },
     {
       "ticker": "ALE",
-      "final_score": 66.34,
-      "quant_fund_score": 54.68,
+      "final_score": 66.27,
+      "quant_fund_score": 54.53,
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -1352,8 +1352,8 @@
     },
     {
       "ticker": "ASB",
-      "final_score": 66.31,
-      "quant_fund_score": 60.63,
+      "final_score": 65.94,
+      "quant_fund_score": 59.88,
       "ai_score": 72,
       "verdict": "NEUTRALNIE",
       "red_flag_veto": false,
@@ -1389,8 +1389,8 @@
     },
     {
       "ticker": "PGE",
-      "final_score": 53.71,
-      "quant_fund_score": 65.42,
+      "final_score": 53.72,
+      "quant_fund_score": 65.43,
       "ai_score": 42,
       "verdict": "UNIKAJ",
       "red_flag_veto": true,
