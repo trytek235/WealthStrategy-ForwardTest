@@ -1,7 +1,7 @@
 {
   "schema": "konwikcja_v3_shadow_v1",
   "spec_version": "v3.0",
-  "updated_utc": "2026-12-12T20:41:26Z",
+  "updated_utc": "2026-12-13T20:37:20Z",
   "signal_date": "20261211",
   "anchor_date": "20261124",
   "wig_close": 152305.0938,
@@ -11,14 +11,14 @@
     "pool_size": 30,
     "mapped_bankier_count": 30,
     "espi_items_45d": 181,
-    "espi_archived_added": 25,
+    "espi_archived_added": 0,
     "rek_items_120d": 21,
     "rek_archived_added": 0,
     "knf_shorts_total": 29,
     "bos_mentions_count": 0,
-    "ollama_calls_made": 0,
+    "ollama_calls_made": 14,
     "ollama_cache_hits": 160,
-    "ollama_errors": 15
+    "ollama_errors": 1
   },
   "top3_vet_full": [
     {
@@ -154,19 +154,19 @@
       "knf_short_pct": 0.0
     },
     {
-      "ticker": "CBF",
-      "name": "CBF",
-      "score": 73.22,
-      "p1_vet": 75.0,
-      "p1_core": 80.0,
-      "p2_hard_signals": 67.63,
+      "ticker": "ZRE",
+      "name": "ZRE",
+      "score": 73.62,
+      "p1_vet": 0.0,
+      "p1_core": null,
+      "p2_hard_signals": 68.16,
       "p3_risk_flow": 90.0,
-      "conv1": 92.7,
-      "conv2": 72.9,
-      "momentum": 12.46,
-      "espi_score_raw": 0.0,
-      "broker_score_raw": 0.763,
-      "insider_score_raw": 2.5,
+      "conv1": 62.2,
+      "conv2": 0.0,
+      "momentum": 9.61,
+      "espi_score_raw": 2.905,
+      "broker_score_raw": 0.0,
+      "insider_score_raw": 0.0,
       "knf_short_pct": 0.0
     }
   ],
@@ -335,6 +335,75 @@
       }
     },
     {
+      "ticker": "ZRE",
+      "name": "ZRE",
+      "momentum": 9.61,
+      "median_turnover_20d_pln": 184038.0,
+      "close": 8.9,
+      "conv1": 62.2,
+      "sent1": 55.0,
+      "posts365": 4,
+      "conv2": 0.0,
+      "sent2": 50.0,
+      "uniq90": 2,
+      "ok2": false,
+      "p2_hard_signals": 68.16,
+      "p3_risk_flow": 90.0,
+      "espi_score_raw": 2.905,
+      "broker_score_raw": 0.0,
+      "insider_score_raw": 0.0,
+      "knf_short_pct": 0.0,
+      "whale_acc": false,
+      "whale_dist": false,
+      "espi_red_flags": [],
+      "espi_count_45d": 8,
+      "espi_recent": [
+        {
+          "date": "2026-12-07",
+          "title": "Wybór do dofinansowania przez Narodowe Centrum Badań i Rozwoju projektu badawczo-rozwojowego realizowanego przez Emitent",
+          "sentiment": 1,
+          "category": "umowa"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "Otrzymanie zamówienia na realizację dostaw na rzecz podmiotu z jednego z krajów NATO.",
+          "sentiment": 1,
+          "category": "umowa"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "Zawarcie aneksu zwiększającego wartość do umowy o podwykonawstwo.",
+          "sentiment": 1,
+          "category": "umowa"
+        },
+        {
+          "date": "2026-11-25",
+          "title": "Zawarcie term sheet dotyczącego przyszłych dostaw na rzecz podmiotu z jednego z krajów NATO.",
+          "sentiment": 1,
+          "category": "umowa"
+        },
+        {
+          "date": "2026-11-12",
+          "title": "Powiadomienie o transakcji na akcjach Emitenta otrzymane w trybie art. 19 MAR.",
+          "sentiment": 0,
+          "category": "formalny"
+        }
+      ],
+      "recommendations_recent": [],
+      "insider_events": [],
+      "p1_vet": 0.0,
+      "p1_core": null,
+      "v3_score_vet": 32.86,
+      "v3_score_core": null,
+      "v3_score_hard_only": 73.62,
+      "dual_veto": {
+        "vetoed": false,
+        "source": "none",
+        "status": "clean",
+        "reason": "Brak trafien red-flag"
+      }
+    },
+    {
       "ticker": "CBF",
       "name": "CBF",
       "momentum": 12.46,
@@ -457,7 +526,7 @@
           "date": "2026-12-11",
           "title": "Informacja o transakcjach w trybie art. 19 Rozporządzenia MAR",
           "sentiment": 0,
-          "category": "unverified"
+          "category": "formalny"
         },
         {
           "date": "2026-12-10",
@@ -1146,95 +1215,6 @@
       }
     },
     {
-      "ticker": "ZEP",
-      "name": "ZEP",
-      "momentum": 36.19,
-      "median_turnover_20d_pln": 733716.0,
-      "close": 24.35,
-      "conv1": 0.0,
-      "sent1": 50.0,
-      "posts365": 0,
-      "conv2": 0.0,
-      "sent2": 50.0,
-      "uniq90": 0,
-      "ok2": false,
-      "p2_hard_signals": 54.42,
-      "p3_risk_flow": 90.0,
-      "espi_score_raw": 0.0,
-      "broker_score_raw": -0.158,
-      "insider_score_raw": 1.5,
-      "knf_short_pct": 0.0,
-      "whale_acc": false,
-      "whale_dist": false,
-      "espi_red_flags": [],
-      "espi_count_45d": 10,
-      "espi_recent": [
-        {
-          "date": "2026-12-11",
-          "title": "Informacja o zmianach w Radzie Fundacji i rejestrze beneficjentów Solkomtel Foundation",
-          "sentiment": 0,
-          "category": "unverified"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Wykaz akcjonariuszy posiadających co najmniej 5% liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu ZE PAK SA w dniu 11 ",
-          "sentiment": 0,
-          "category": "unverified"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Uchwały podjęte przez Nadzwyczajne Walne Zgromadzenie Akcjonariuszy ZE PAK SA w dniu 11 grudnia 2026 roku",
-          "sentiment": 0,
-          "category": "unverified"
-        },
-        {
-          "date": "2026-12-10",
-          "title": "Zawiadomienia akcjonariuszy w trybie art. 69 Ustawy o ofercie",
-          "sentiment": 0,
-          "category": "formalny"
-        },
-        {
-          "date": "2026-12-03",
-          "title": "Otrzymanie zawiadomienia od Argumenol Investment Company Limited w sprawie nieziszczenia się warunku określonego w wezwa",
-          "sentiment": 0,
-          "category": "inne"
-        }
-      ],
-      "recommendations_recent": [
-        {
-          "date": "2026-10-15",
-          "rating": "Trzymaj",
-          "upside_pct": -15.81,
-          "institution": "BM Pekao SA"
-        }
-      ],
-      "insider_events": [
-        {
-          "date": "2026-12-11",
-          "kind": "art69",
-          "delta": 0.5,
-          "label": "🟢 ZWIĘKSZENIE (>5%)"
-        },
-        {
-          "date": "2026-12-10",
-          "kind": "art69",
-          "delta": 0.5,
-          "label": "🟢 ZWIĘKSZENIE (>5%)"
-        },
-        {
-          "date": "2026-12-03",
-          "kind": "art69",
-          "delta": 0.5,
-          "label": "🟢 ZWIĘKSZENIE (>5%)"
-        }
-      ],
-      "p1_vet": null,
-      "p1_core": null,
-      "v3_score_vet": null,
-      "v3_score_core": null,
-      "v3_score_hard_only": 63.31
-    },
-    {
       "ticker": "MBR",
       "name": "MBR",
       "momentum": 7.46,
@@ -1495,6 +1475,89 @@
       "v3_score_hard_only": 61.87
     },
     {
+      "ticker": "ZEP",
+      "name": "ZEP",
+      "momentum": 36.19,
+      "median_turnover_20d_pln": 733716.0,
+      "close": 24.35,
+      "conv1": 0.0,
+      "sent1": 50.0,
+      "posts365": 0,
+      "conv2": 0.0,
+      "sent2": 50.0,
+      "uniq90": 0,
+      "ok2": false,
+      "p2_hard_signals": 52.42,
+      "p3_risk_flow": 90.0,
+      "espi_score_raw": 0.0,
+      "broker_score_raw": -0.158,
+      "insider_score_raw": 1.0,
+      "knf_short_pct": 0.0,
+      "whale_acc": false,
+      "whale_dist": false,
+      "espi_red_flags": [],
+      "espi_count_45d": 10,
+      "espi_recent": [
+        {
+          "date": "2026-12-11",
+          "title": "Informacja o zmianach w Radzie Fundacji i rejestrze beneficjentów Solkomtel Foundation",
+          "sentiment": 0,
+          "category": "inne"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Wykaz akcjonariuszy posiadających co najmniej 5% liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu ZE PAK SA w dniu 11 ",
+          "sentiment": 0,
+          "category": "formalny"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Uchwały podjęte przez Nadzwyczajne Walne Zgromadzenie Akcjonariuszy ZE PAK SA w dniu 11 grudnia 2026 roku",
+          "sentiment": 0,
+          "category": "formalny"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "Zawiadomienia akcjonariuszy w trybie art. 69 Ustawy o ofercie",
+          "sentiment": 0,
+          "category": "formalny"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "Otrzymanie zawiadomienia od Argumenol Investment Company Limited w sprawie nieziszczenia się warunku określonego w wezwa",
+          "sentiment": 0,
+          "category": "inne"
+        }
+      ],
+      "recommendations_recent": [
+        {
+          "date": "2026-10-15",
+          "rating": "Trzymaj",
+          "upside_pct": -15.81,
+          "institution": "BM Pekao SA"
+        }
+      ],
+      "insider_events": [
+        {
+          "date": "2026-12-10",
+          "kind": "art69",
+          "delta": 0.5,
+          "label": "🟢 ZWIĘKSZENIE (>5%)"
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "art69",
+          "delta": 0.5,
+          "label": "🟢 ZWIĘKSZENIE (>5%)"
+        }
+      ],
+      "p1_vet": null,
+      "p1_core": null,
+      "v3_score_vet": null,
+      "v3_score_core": null,
+      "v3_score_hard_only": 61.81
+    },
+    {
       "ticker": "ALE",
       "name": "ALE",
       "momentum": 48.69,
@@ -1661,17 +1724,17 @@
       "dual_veto": {
         "vetoed": false,
         "source": "forum_ollama",
-        "status": "rf_unverified",
-        "reason": "Ollama niedostepna/blad: HTTP Error 500: Internal Server Error",
+        "status": "rejected",
+        "reason": "nie opisuje realnego ryzyka",
         "detail": {
           "model": "llama3.1:8b",
           "prompt_sha256": "7a5363320304e55c6984061a91956dd7b2fa2f1372e3d3f62fde659b91703147",
-          "created_at": "2026-12-12T20:41:08Z",
+          "created_at": "2026-12-13T20:37:17Z",
           "rf_hits_count": 1,
-          "status": "rf_unverified",
-          "is_genuine_red_flag": null,
-          "reason": "Ollama niedostepna/blad: HTTP Error 500: Internal Server Error",
-          "raw_response": null
+          "status": "rejected",
+          "is_genuine_red_flag": false,
+          "reason": "nie opisuje realnego ryzyka",
+          "raw_response": "{\"is_genuine_red_flag\": false, \"reason\": \"nie opisuje realnego ryzyka\"}"
         }
       }
     },
@@ -1750,69 +1813,6 @@
       "p1_vet": null,
       "p1_core": null,
       "v3_score_vet": null,
-      "v3_score_core": null,
-      "v3_score_hard_only": 60.0
-    },
-    {
-      "ticker": "ZRE",
-      "name": "ZRE",
-      "momentum": 9.61,
-      "median_turnover_20d_pln": 184038.0,
-      "close": 8.9,
-      "conv1": 62.2,
-      "sent1": 55.0,
-      "posts365": 4,
-      "conv2": 0.0,
-      "sent2": 50.0,
-      "uniq90": 2,
-      "ok2": false,
-      "p2_hard_signals": 50.0,
-      "p3_risk_flow": 90.0,
-      "espi_score_raw": 0.0,
-      "broker_score_raw": 0.0,
-      "insider_score_raw": 0.0,
-      "knf_short_pct": 0.0,
-      "whale_acc": false,
-      "whale_dist": false,
-      "espi_red_flags": [],
-      "espi_count_45d": 8,
-      "espi_recent": [
-        {
-          "date": "2026-12-07",
-          "title": "Wybór do dofinansowania przez Narodowe Centrum Badań i Rozwoju projektu badawczo-rozwojowego realizowanego przez Emitent",
-          "sentiment": 0,
-          "category": "unverified"
-        },
-        {
-          "date": "2026-12-02",
-          "title": "Otrzymanie zamówienia na realizację dostaw na rzecz podmiotu z jednego z krajów NATO.",
-          "sentiment": 0,
-          "category": "unverified"
-        },
-        {
-          "date": "2026-11-30",
-          "title": "Zawarcie aneksu zwiększającego wartość do umowy o podwykonawstwo.",
-          "sentiment": 0,
-          "category": "unverified"
-        },
-        {
-          "date": "2026-11-25",
-          "title": "Zawarcie term sheet dotyczącego przyszłych dostaw na rzecz podmiotu z jednego z krajów NATO.",
-          "sentiment": 0,
-          "category": "unverified"
-        },
-        {
-          "date": "2026-11-12",
-          "title": "Powiadomienie o transakcji na akcjach Emitenta otrzymane w trybie art. 19 MAR.",
-          "sentiment": 0,
-          "category": "unverified"
-        }
-      ],
-      "recommendations_recent": [],
-      "insider_events": [],
-      "p1_vet": 0.0,
-      "p1_core": null,
-      "v3_score_vet": 26.5,
       "v3_score_core": null,
       "v3_score_hard_only": 60.0
     },
@@ -1953,7 +1953,7 @@
           "date": "2026-12-10",
           "title": "Zgłoszenie przez akcjonariusza PGE Energia Ciepła S.A. projektów uchwał Nadzwyczajnego Walnego Zgromadzenia zwołanego na",
           "sentiment": 0,
-          "category": "unverified"
+          "category": "formalny"
         },
         {
           "date": "2026-12-10",
@@ -2001,11 +2001,11 @@
       "sent2": 50.0,
       "uniq90": 0,
       "ok2": false,
-      "p2_hard_signals": 38.11,
+      "p2_hard_signals": 40.11,
       "p3_risk_flow": 90.0,
       "espi_score_raw": -0.794,
       "broker_score_raw": -0.093,
-      "insider_score_raw": -1.5,
+      "insider_score_raw": -1.0,
       "knf_short_pct": 0.0,
       "whale_acc": false,
       "whale_dist": false,
@@ -2057,19 +2057,13 @@
           "kind": "art19",
           "delta": -1.0,
           "label": "🔴 SPRZEDAŻ / ZBYCIE"
-        },
-        {
-          "date": "2026-12-04",
-          "kind": "art69",
-          "delta": -0.5,
-          "label": "🔴 ZMNIEJSZENIE / WYJŚCIE"
         }
       ],
       "p1_vet": null,
       "p1_core": null,
       "v3_score_vet": null,
       "v3_score_core": null,
-      "v3_score_hard_only": 51.08
+      "v3_score_hard_only": 52.58
     },
     {
       "ticker": "BFT",
@@ -2099,7 +2093,7 @@
           "date": "2026-12-11",
           "title": "Zgłoszenie kandydatury na członka Rady Nadzorczej",
           "sentiment": 0,
-          "category": "unverified"
+          "category": "inne"
         },
         {
           "date": "2026-12-09",
