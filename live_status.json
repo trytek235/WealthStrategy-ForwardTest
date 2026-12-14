@@ -1,6 +1,6 @@
 {
-  "as_of_market_date": "2026-12-11",
-  "last_updated": "2026-12-13 21:40:53",
+  "as_of_market_date": "2026-12-14",
+  "last_updated": "2026-12-14 21:45:34",
   "excess_return_note": "Excess return obliczane względem indeksu cenowego mWIG40 (czysty wzrost kursu, bez dywidend).",
   "active_strategies": [
     {
@@ -23,24 +23,24 @@
         "ACP": 0.333333
       },
       "current_prices": {
-        "ASB": 138.9,
-        "XTB": 117.7,
-        "ACP": 234.7
+        "ASB": 148.8,
+        "XTB": 119.88,
+        "ACP": 249.9
       },
       "ticker_returns_pct": {
-        "ASB": -20.4,
-        "XTB": -23.55,
-        "ACP": 5.82
+        "ASB": -14.73,
+        "XTB": -22.14,
+        "ACP": 12.67
       },
-      "portfolio_return_pct": -12.71,
-      "benchmark_mwig40_price_pct": -1.38,
-      "excess_return_vs_mwig40_pct": -11.33,
-      "benchmark_mwig40tr_pct": -1.01,
-      "excess_return_vs_mwig40tr_pct": -11.7,
+      "portfolio_return_pct": -8.06,
+      "benchmark_mwig40_price_pct": 1.23,
+      "excess_return_vs_mwig40_pct": -9.29,
+      "benchmark_mwig40tr_pct": 1.61,
+      "excess_return_vs_mwig40tr_pct": -9.67,
       "intra_cycle_min_ret_pct": -18.78,
       "intra_cycle_max_ret_pct": 1.72,
-      "calendar_days_in_trade": 80,
-      "sessions_in_trade": 56
+      "calendar_days_in_trade": 81,
+      "sessions_in_trade": 57
     },
     {
       "entry_id": "MWIG40_TOP5_2026_09_24",
@@ -66,28 +66,28 @@
         "JSW": 0.2
       },
       "current_prices": {
-        "ASB": 138.9,
-        "XTB": 117.7,
-        "ACP": 234.7,
-        "VOX": 150.8,
-        "JSW": 25.86
+        "ASB": 148.8,
+        "XTB": 119.88,
+        "ACP": 249.9,
+        "VOX": 150.6,
+        "JSW": 24.99
       },
       "ticker_returns_pct": {
-        "ASB": -20.4,
-        "XTB": -23.55,
-        "ACP": 5.82,
-        "VOX": 3.43,
-        "JSW": -17.01
+        "ASB": -14.73,
+        "XTB": -22.14,
+        "ACP": 12.67,
+        "VOX": 3.29,
+        "JSW": -19.8
       },
-      "portfolio_return_pct": -10.34,
-      "benchmark_mwig40_price_pct": -1.38,
-      "excess_return_vs_mwig40_pct": -8.96,
-      "benchmark_mwig40tr_pct": -1.01,
-      "excess_return_vs_mwig40tr_pct": -9.33,
+      "portfolio_return_pct": -8.14,
+      "benchmark_mwig40_price_pct": 1.23,
+      "excess_return_vs_mwig40_pct": -9.37,
+      "benchmark_mwig40tr_pct": 1.61,
+      "excess_return_vs_mwig40tr_pct": -9.75,
       "intra_cycle_min_ret_pct": -16.93,
       "intra_cycle_max_ret_pct": 1.64,
-      "calendar_days_in_trade": 80,
-      "sessions_in_trade": 56
+      "calendar_days_in_trade": 81,
+      "sessions_in_trade": 57
     }
   ]
 }
