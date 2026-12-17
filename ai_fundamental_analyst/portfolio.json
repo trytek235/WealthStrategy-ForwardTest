@@ -1,7 +1,7 @@
 {
   "schema": "ai_fundamental_analyst_shadow_v1",
   "spec_version": "ai_analyst_v1.0",
-  "updated": "20261216",
+  "updated": "20261217",
   "anchor_date": "20261203",
   "cost_levels_reported_pct": {
     "c015": 0.15,
@@ -14,7 +14,7 @@
       "mode": "ai_fundamental",
       "live_track_start_signal": "20261203",
       "live_track_start_exec": "20261204",
-      "as_of": "20261216",
+      "as_of": "20261217",
       "current_holdings": [
         "WAS",
         "1AT",
@@ -22,20 +22,20 @@
       ],
       "pending_order": null,
       "next_review_signal_date": "20261230",
-      "cumulative_gross_return_pct": 0.76,
-      "cumulative_net_return_pct": 0.26,
+      "cumulative_gross_return_pct": 7.17,
+      "cumulative_net_return_pct": 6.64,
       "net_return_pct_by_cost": {
         "c015": {
-          "mtm": 0.61,
-          "liquidation": 0.46
+          "mtm": 7.01,
+          "liquidation": 6.85
         },
         "c050": {
-          "mtm": 0.26,
-          "liquidation": -0.24
+          "mtm": 6.64,
+          "liquidation": 6.11
         }
       },
-      "wig_return_pct": -4.86,
-      "excess_net_vs_wig_pp": 5.12,
+      "wig_return_pct": -2.98,
+      "excess_net_vs_wig_pp": 9.62,
       "total_trades": 3,
       "reviews": 1,
       "rebalance_history": [
@@ -115,11 +115,11 @@
     }
   },
   "ex_ante_daily_candidates_as_of": {
-    "signal_date": "20261216",
+    "signal_date": "20261217",
     "top3_picks": [
       "WAS",
-      "PLW",
-      "CLD"
+      "CLD",
+      "ACT"
     ]
   }
 }

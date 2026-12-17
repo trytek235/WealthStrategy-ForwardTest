@@ -1,72 +1,72 @@
 {
   "schema": "konwikcja_v3_shadow_v1",
   "spec_version": "v3.0",
-  "updated_utc": "2026-12-16T20:40:42Z",
-  "signal_date": "20261216",
+  "updated_utc": "2026-12-17T20:41:14Z",
+  "signal_date": "20261217",
   "anchor_date": "20261124",
-  "wig_close": 150593.4844,
-  "last_entry_hash": "b7ea7ab8b295ce77c20bc12e6cc896e1f1ac53be19e8e2591c5416a038dabc4a",
+  "wig_close": 153577.0469,
+  "last_entry_hash": "8be72e1930b6808d84c973d903489edda1e5622e74823fc089f39b272abf654a",
   "signal_collection_stats": {
-    "as_of": "20261216",
+    "as_of": "20261217",
     "pool_size": 30,
     "mapped_bankier_count": 30,
-    "espi_items_45d": 195,
-    "espi_archived_added": 45,
-    "rek_items_120d": 34,
-    "rek_archived_added": 9,
+    "espi_items_45d": 203,
+    "espi_archived_added": 109,
+    "rek_items_120d": 33,
+    "rek_archived_added": 48,
     "knf_shorts_total": 31,
     "bos_mentions_count": 0,
-    "ollama_calls_made": 9,
-    "ollama_cache_hits": 177,
-    "ollama_errors": 1
+    "ollama_calls_made": 19,
+    "ollama_cache_hits": 172,
+    "ollama_errors": 2
   },
   "top3_vet_full": [
     {
       "ticker": "ALL",
       "name": "ALL",
-      "score": 79.52,
+      "score": 79.56,
       "p1_vet": 90.91,
       "p1_core": 100.0,
-      "p2_hard_signals": 58.63,
+      "p2_hard_signals": 58.75,
       "p3_risk_flow": 90.0,
       "conv1": 99.0,
       "conv2": 81.7,
-      "momentum": 25.99,
+      "momentum": 27.36,
       "espi_score_raw": 0.0,
-      "broker_score_raw": 0.863,
+      "broker_score_raw": 0.875,
       "insider_score_raw": 0.0,
-      "knf_short_pct": 0.0
-    },
-    {
-      "ticker": "CBF",
-      "name": "CBF",
-      "score": 78.38,
-      "p1_vet": 81.82,
-      "p1_core": 81.82,
-      "p2_hard_signals": 66.79,
-      "p3_risk_flow": 100.0,
-      "conv1": 96.6,
-      "conv2": 71.5,
-      "momentum": 18.84,
-      "espi_score_raw": 0.0,
-      "broker_score_raw": 0.679,
-      "insider_score_raw": 2.5,
       "knf_short_pct": 0.0
     },
     {
       "ticker": "BFT",
       "name": "BFT",
-      "score": 77.85,
+      "score": 78.66,
       "p1_vet": 100.0,
-      "p1_core": 54.55,
-      "p2_hard_signals": 39.58,
+      "p1_core": 55.56,
+      "p2_hard_signals": 41.89,
       "p3_risk_flow": 90.0,
       "conv1": 99.0,
       "conv2": 68.3,
-      "momentum": 32.17,
-      "espi_score_raw": -2.025,
-      "broker_score_raw": -0.176,
-      "insider_score_raw": 1.0,
+      "momentum": 34.15,
+      "espi_score_raw": -1.96,
+      "broker_score_raw": -0.186,
+      "insider_score_raw": 1.5,
+      "knf_short_pct": 0.0
+    },
+    {
+      "ticker": "CBF",
+      "name": "CBF",
+      "score": 77.58,
+      "p1_vet": 81.82,
+      "p1_core": 88.89,
+      "p2_hard_signals": 64.52,
+      "p3_risk_flow": 100.0,
+      "conv1": 96.6,
+      "conv2": 71.5,
+      "momentum": 16.54,
+      "espi_score_raw": 0.0,
+      "broker_score_raw": 0.652,
+      "insider_score_raw": 2.0,
       "knf_short_pct": 0.0
     }
   ],
@@ -74,49 +74,49 @@
     {
       "ticker": "ALL",
       "name": "ALL",
-      "score": 84.52,
+      "score": 84.56,
       "p1_vet": 90.91,
       "p1_core": 100.0,
-      "p2_hard_signals": 58.63,
+      "p2_hard_signals": 58.75,
       "p3_risk_flow": 90.0,
       "conv1": 99.0,
       "conv2": 81.7,
-      "momentum": 25.99,
+      "momentum": 27.36,
       "espi_score_raw": 0.0,
-      "broker_score_raw": 0.863,
-      "insider_score_raw": 0.0,
-      "knf_short_pct": 0.0
-    },
-    {
-      "ticker": "CLD",
-      "name": "CLD",
-      "score": 79.15,
-      "p1_vet": 18.18,
-      "p1_core": 90.91,
-      "p2_hard_signals": 57.56,
-      "p3_risk_flow": 90.0,
-      "conv1": 76.1,
-      "conv2": 78.8,
-      "momentum": 21.67,
-      "espi_score_raw": 0.468,
-      "broker_score_raw": 0.464,
+      "broker_score_raw": 0.875,
       "insider_score_raw": 0.0,
       "knf_short_pct": 0.0
     },
     {
       "ticker": "CBF",
       "name": "CBF",
-      "score": 78.38,
+      "score": 81.47,
       "p1_vet": 81.82,
-      "p1_core": 81.82,
-      "p2_hard_signals": 66.79,
+      "p1_core": 88.89,
+      "p2_hard_signals": 64.52,
       "p3_risk_flow": 100.0,
       "conv1": 96.6,
       "conv2": 71.5,
-      "momentum": 18.84,
+      "momentum": 16.54,
       "espi_score_raw": 0.0,
-      "broker_score_raw": 0.679,
-      "insider_score_raw": 2.5,
+      "broker_score_raw": 0.652,
+      "insider_score_raw": 2.0,
+      "knf_short_pct": 0.0
+    },
+    {
+      "ticker": "IMS",
+      "name": "IMS",
+      "score": 74.46,
+      "p1_vet": 54.55,
+      "p1_core": 77.78,
+      "p2_hard_signals": 64.81,
+      "p3_risk_flow": 90.0,
+      "conv1": 88.9,
+      "conv2": 70.4,
+      "momentum": 45.67,
+      "espi_score_raw": 0.906,
+      "broker_score_raw": 0.915,
+      "insider_score_raw": 0.0,
       "knf_short_pct": 0.0
     }
   ],
@@ -124,49 +124,49 @@
     {
       "ticker": "MRB",
       "name": "MRB",
-      "score": 82.33,
+      "score": 81.7,
       "p1_vet": null,
       "p1_core": 0.0,
-      "p2_hard_signals": 79.77,
+      "p2_hard_signals": 78.94,
       "p3_risk_flow": 90.0,
       "conv1": 44.3,
       "conv2": 42.8,
-      "momentum": 23.28,
-      "espi_score_raw": 3.674,
-      "broker_score_raw": 0.681,
+      "momentum": 24.02,
+      "espi_score_raw": 3.555,
+      "broker_score_raw": 0.672,
       "insider_score_raw": 0.0,
       "knf_short_pct": 0.0
     },
     {
       "ticker": "PCO",
       "name": "PCO",
-      "score": 77.38,
+      "score": 76.99,
       "p1_vet": null,
       "p1_core": null,
-      "p2_hard_signals": 73.17,
+      "p2_hard_signals": 72.65,
       "p3_risk_flow": 90.0,
       "conv1": 0.0,
       "conv2": 0.0,
-      "momentum": 22.81,
-      "espi_score_raw": 2.588,
+      "momentum": 22.84,
+      "espi_score_raw": 2.504,
       "broker_score_raw": 0.7,
       "insider_score_raw": 0.0,
       "knf_short_pct": 0.0
     },
     {
-      "ticker": "ANR",
-      "name": "ANR",
-      "score": 75.8,
-      "p1_vet": 54.55,
-      "p1_core": 72.73,
-      "p2_hard_signals": 71.06,
-      "p3_risk_flow": 90.0,
-      "conv1": 85.1,
-      "conv2": 70.8,
-      "momentum": 11.24,
-      "espi_score_raw": 1.796,
-      "broker_score_raw": 0.983,
-      "insider_score_raw": 0.0,
+      "ticker": "CBF",
+      "name": "CBF",
+      "score": 73.39,
+      "p1_vet": 81.82,
+      "p1_core": 88.89,
+      "p2_hard_signals": 64.52,
+      "p3_risk_flow": 100.0,
+      "conv1": 96.6,
+      "conv2": 71.5,
+      "momentum": 16.54,
+      "espi_score_raw": 0.0,
+      "broker_score_raw": 0.652,
+      "insider_score_raw": 2.0,
       "knf_short_pct": 0.0
     }
   ],
@@ -179,9 +179,9 @@
     {
       "ticker": "MRB",
       "name": "MRB",
-      "momentum": 23.28,
+      "momentum": 24.02,
       "median_turnover_20d_pln": 2504032.0,
-      "close": 14.14,
+      "close": 14.25,
       "conv1": 44.3,
       "sent1": 25.0,
       "posts365": 43,
@@ -189,10 +189,10 @@
       "sent2": 40.2,
       "uniq90": 7,
       "ok2": true,
-      "p2_hard_signals": 79.77,
+      "p2_hard_signals": 78.94,
       "p3_risk_flow": 90.0,
-      "espi_score_raw": 3.674,
-      "broker_score_raw": 0.681,
+      "espi_score_raw": 3.555,
+      "broker_score_raw": 0.672,
       "insider_score_raw": 0.0,
       "knf_short_pct": 0.0,
       "whale_acc": false,
@@ -235,25 +235,25 @@
         {
           "date": "2026-12-11",
           "rating": "Kupuj",
-          "upside_pct": 9.62,
+          "upside_pct": 8.77,
           "institution": "Trigon DM SA"
         },
         {
           "date": "2026-11-29",
           "rating": "Kupuj",
-          "upside_pct": 29.42,
+          "upside_pct": 28.42,
           "institution": "DM BOŚ SA"
         },
         {
           "date": "2026-09-09",
           "rating": "Trzymaj",
-          "upside_pct": -4.53,
+          "upside_pct": -5.26,
           "institution": "Trigon DM SA"
         },
         {
           "date": "2026-09-09",
           "rating": "Akumuluj",
-          "upside_pct": -8.06,
+          "upside_pct": -8.77,
           "institution": "DM BDM SA"
         }
       ],
@@ -261,8 +261,8 @@
       "p1_vet": null,
       "p1_core": 0.0,
       "v3_score_vet": null,
-      "v3_score_core": 36.92,
-      "v3_score_hard_only": 82.33,
+      "v3_score_core": 36.63,
+      "v3_score_hard_only": 81.7,
       "dual_veto": {
         "vetoed": false,
         "source": "none",
@@ -273,9 +273,9 @@
     {
       "ticker": "PCO",
       "name": "PCO",
-      "momentum": 22.81,
+      "momentum": 22.84,
       "median_turnover_20d_pln": 58090207.0,
-      "close": 51.42,
+      "close": 51.96,
       "conv1": 0.0,
       "sent1": 50.0,
       "posts365": 0,
@@ -283,9 +283,9 @@
       "sent2": 50.0,
       "uniq90": 0,
       "ok2": false,
-      "p2_hard_signals": 73.17,
+      "p2_hard_signals": 72.65,
       "p3_risk_flow": 90.0,
-      "espi_score_raw": 2.588,
+      "espi_score_raw": 2.504,
       "broker_score_raw": 0.7,
       "insider_score_raw": 0.0,
       "knf_short_pct": 0.0,
@@ -338,77 +338,7 @@
       "p1_core": null,
       "v3_score_vet": null,
       "v3_score_core": null,
-      "v3_score_hard_only": 77.38,
-      "dual_veto": {
-        "vetoed": false,
-        "source": "none",
-        "status": "clean",
-        "reason": "Brak trafien red-flag"
-      }
-    },
-    {
-      "ticker": "ANR",
-      "name": "ANR",
-      "momentum": 11.24,
-      "median_turnover_20d_pln": 376702.0,
-      "close": 24.25,
-      "conv1": 85.1,
-      "sent1": 66.2,
-      "posts365": 19,
-      "conv2": 70.8,
-      "sent2": 63.9,
-      "uniq90": 9,
-      "ok2": true,
-      "p2_hard_signals": 71.06,
-      "p3_risk_flow": 90.0,
-      "espi_score_raw": 1.796,
-      "broker_score_raw": 0.983,
-      "insider_score_raw": 0.0,
-      "knf_short_pct": 0.0,
-      "whale_acc": false,
-      "whale_dist": false,
-      "espi_red_flags": [],
-      "espi_count_45d": 4,
-      "espi_recent": [
-        {
-          "date": "2026-12-09",
-          "title": "Zawarcie umowy wdrożeniowej kompleksowego systemu intralogistycznego z Element Logic Poland Sp. z o.o.",
-          "sentiment": 1,
-          "category": "umowa"
-        },
-        {
-          "date": "2026-12-08",
-          "title": "Podpisanie aneksu do umowy zawartej z PKO Faktoring SA przedłużającego dostępne finansowanie",
-          "sentiment": 1,
-          "category": "umowa"
-        },
-        {
-          "date": "2026-11-17",
-          "title": "Wyniki finansowe Q 3/2026",
-          "sentiment": 0,
-          "category": "wyniki"
-        },
-        {
-          "date": "2026-11-02",
-          "title": "Przedłużenie umów na finansowanie zawartych z Bankiem Handlowym SA z siedzibą w Warszawie",
-          "sentiment": 1,
-          "category": "umowa"
-        }
-      ],
-      "recommendations_recent": [
-        {
-          "date": "2026-11-29",
-          "rating": "Kupuj",
-          "upside_pct": 28.25,
-          "institution": "DM BOŚ SA"
-        }
-      ],
-      "insider_events": [],
-      "p1_vet": 54.55,
-      "p1_core": 72.73,
-      "v3_score_vet": 63.87,
-      "v3_score_core": 73.87,
-      "v3_score_hard_only": 75.8,
+      "v3_score_hard_only": 76.99,
       "dual_veto": {
         "vetoed": false,
         "source": "none",
@@ -419,21 +349,21 @@
     {
       "ticker": "CBF",
       "name": "CBF",
-      "momentum": 18.84,
+      "momentum": 16.54,
       "median_turnover_20d_pln": 5289669.0,
-      "close": 241.0,
+      "close": 248.0,
       "conv1": 96.6,
       "sent1": 76.9,
       "posts365": 123,
       "conv2": 71.5,
       "sent2": 62.6,
-      "uniq90": 20,
+      "uniq90": 19,
       "ok2": true,
-      "p2_hard_signals": 66.79,
+      "p2_hard_signals": 64.52,
       "p3_risk_flow": 100.0,
       "espi_score_raw": 0.0,
-      "broker_score_raw": 0.679,
-      "insider_score_raw": 2.5,
+      "broker_score_raw": 0.652,
+      "insider_score_raw": 2.0,
       "knf_short_pct": 0.0,
       "whale_acc": true,
       "whale_dist": false,
@@ -475,7 +405,7 @@
         {
           "date": "2026-11-25",
           "rating": "Kupuj",
-          "upside_pct": -2.07,
+          "upside_pct": -4.84,
           "institution": "DM mBanku SA"
         }
       ],
@@ -491,19 +421,13 @@
           "kind": "art19",
           "delta": 1.0,
           "label": "🟢 KUPNO / NABYCIE"
-        },
-        {
-          "date": "2026-12-07",
-          "kind": "art19",
-          "delta": 1.0,
-          "label": "🟢 KUPNO / NABYCIE"
         }
       ],
       "p1_vet": 81.82,
-      "p1_core": 81.82,
-      "v3_score_vet": 78.38,
-      "v3_score_core": 78.38,
-      "v3_score_hard_only": 75.09,
+      "p1_core": 88.89,
+      "v3_score_vet": 77.58,
+      "v3_score_core": 81.47,
+      "v3_score_hard_only": 73.39,
       "dual_veto": {
         "vetoed": false,
         "source": "none",
@@ -514,9 +438,9 @@
     {
       "ticker": "PGE",
       "name": "PGE",
-      "momentum": 15.07,
-      "median_turnover_20d_pln": 48061256.0,
-      "close": 16.38,
+      "momentum": 13.12,
+      "median_turnover_20d_pln": 53371394.0,
+      "close": 16.3,
       "conv1": 0.0,
       "sent1": 50.0,
       "posts365": 0,
@@ -524,22 +448,28 @@
       "sent2": 50.0,
       "uniq90": 0,
       "ok2": false,
-      "p2_hard_signals": 63.94,
-      "p3_risk_flow": 90.0,
-      "espi_score_raw": 0.0,
-      "broker_score_raw": 0.394,
+      "p2_hard_signals": 70.24,
+      "p3_risk_flow": 75.0,
+      "espi_score_raw": 1.0,
+      "broker_score_raw": 0.399,
       "insider_score_raw": 2.5,
       "knf_short_pct": 0.0,
       "whale_acc": false,
-      "whale_dist": false,
+      "whale_dist": true,
       "espi_red_flags": [],
       "espi_count_45d": 25,
       "espi_recent": [
         {
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "title": "Informacja o transakcjach w trybie art. 19 Rozporządzenia MAR",
           "sentiment": 0,
           "category": "formalny"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "Pozyskanie partnera strategicznego dla projektu morskiej farmy wiatrowej Baltica 9+",
+          "sentiment": 1,
+          "category": "umowa"
         },
         {
           "date": "2026-12-16",
@@ -554,14 +484,8 @@
           "category": "formalny"
         },
         {
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "title": "Informacja o transakcjach w trybie art. 19 Rozporządzenia MAR",
-          "sentiment": 0,
-          "category": "formalny"
-        },
-        {
-          "date": "2026-12-15",
-          "title": "Terminy przekazywania raportów okresowych w 2027 roku",
           "sentiment": 0,
           "category": "formalny"
         }
@@ -570,23 +494,29 @@
         {
           "date": "2026-11-29",
           "rating": "Kupuj",
-          "upside_pct": 16.0,
+          "upside_pct": 16.56,
           "institution": "DM BOŚ SA"
         },
         {
           "date": "2026-11-19",
           "rating": "Redukuj",
-          "upside_pct": -15.26,
+          "upside_pct": -14.85,
           "institution": "Noble Securities DM SA"
         },
         {
           "date": "2026-10-20",
           "rating": "Kupuj",
-          "upside_pct": 22.1,
+          "upside_pct": 22.7,
           "institution": "DM BOŚ SA"
         }
       ],
       "insider_events": [
+        {
+          "date": "2026-12-17",
+          "kind": "art19",
+          "delta": 1.0,
+          "label": "🟢 KUPNO / NABYCIE"
+        },
         {
           "date": "2026-12-16",
           "kind": "art19",
@@ -624,7 +554,178 @@
           "label": "🟢 KUPNO / NABYCIE"
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-15",
+          "kind": "art69",
+          "delta": 0.5,
+          "label": "🟢 ZWIĘKSZENIE (>5%)"
+        }
+      ],
+      "p1_vet": null,
+      "p1_core": null,
+      "v3_score_vet": null,
+      "v3_score_core": null,
+      "v3_score_hard_only": 71.43,
+      "dual_veto": {
+        "vetoed": false,
+        "source": "none",
+        "status": "clean",
+        "reason": "Brak trafien red-flag"
+      }
+    },
+    {
+      "ticker": "IMS",
+      "name": "IMS",
+      "momentum": 45.67,
+      "median_turnover_20d_pln": 105461.0,
+      "close": 3.62,
+      "conv1": 88.9,
+      "sent1": 66.3,
+      "posts365": 29,
+      "conv2": 70.4,
+      "sent2": 62.8,
+      "uniq90": 12,
+      "ok2": true,
+      "p2_hard_signals": 64.81,
+      "p3_risk_flow": 90.0,
+      "espi_score_raw": 0.906,
+      "broker_score_raw": 0.915,
+      "insider_score_raw": 0.0,
+      "knf_short_pct": 0.0,
+      "whale_acc": false,
+      "whale_dist": false,
+      "espi_red_flags": [],
+      "espi_count_45d": 5,
+      "espi_recent": [
+        {
+          "date": "2026-12-14",
+          "title": "Przedłużenie istotnej umowy na świadczenie usług audiomarketingu i Digital Signage",
+          "sentiment": 1,
+          "category": "umowa"
+        },
+        {
+          "date": "2026-11-27",
+          "title": "Zmiana stanu posiadania znacznych pakietów akcji",
+          "sentiment": 0,
+          "category": "inne"
+        },
+        {
+          "date": "2026-11-26",
+          "title": "Wyniki finansowe QSr 3/2026",
+          "sentiment": 0,
+          "category": "wyniki"
+        },
+        {
+          "date": "2026-11-17",
+          "title": "Szacunkowe wyniki Grupy Kapitałowej IMS za pierwsze trzy kwartały 2026 roku",
+          "sentiment": 0,
+          "category": "wyniki"
+        },
+        {
+          "date": "2026-11-10",
+          "title": "Zawarcie umów nabycia udziałów Closer Music Sp. z o.o. od JRH i EKIPA w ramach realizacji prawa konwersji",
+          "sentiment": 0,
+          "category": "formalny"
+        }
+      ],
+      "recommendations_recent": [
+        {
+          "date": "2026-12-16",
+          "rating": "Kupuj",
+          "upside_pct": 37.57,
+          "institution": "Millennium DM SA"
+        },
+        {
+          "date": "2026-10-07",
+          "rating": "Kupuj",
+          "upside_pct": 2.49,
+          "institution": "Millennium DM SA"
+        }
+      ],
+      "insider_events": [],
+      "p1_vet": 54.55,
+      "p1_core": 77.78,
+      "v3_score_vet": 61.69,
+      "v3_score_core": 74.46,
+      "v3_score_hard_only": 71.11,
+      "dual_veto": {
+        "vetoed": false,
+        "source": "none",
+        "status": "clean",
+        "reason": "Brak trafien red-flag"
+      }
+    },
+    {
+      "ticker": "NEU",
+      "name": "NEU",
+      "momentum": 16.27,
+      "median_turnover_20d_pln": 1655829.0,
+      "close": 779.0,
+      "conv1": 0.0,
+      "sent1": 50.0,
+      "posts365": 0,
+      "conv2": 0.0,
+      "sent2": 50.0,
+      "uniq90": 0,
+      "ok2": false,
+      "p2_hard_signals": 62.84,
+      "p3_risk_flow": 90.0,
+      "espi_score_raw": 0.0,
+      "broker_score_raw": 0.884,
+      "insider_score_raw": 1.0,
+      "knf_short_pct": 0.0,
+      "whale_acc": false,
+      "whale_dist": false,
+      "espi_red_flags": [],
+      "espi_count_45d": 6,
+      "espi_recent": [
+        {
+          "date": "2026-12-11",
+          "title": "Dopuszczenie akcji do obrotu",
+          "sentiment": 0,
+          "category": "formalny"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Podwyższenie kapitału zakładowego",
+          "sentiment": 0,
+          "category": "inne"
+        },
+        {
+          "date": "2026-12-09",
+          "title": "Transakcja na akcjach",
+          "sentiment": 0,
+          "category": "wyniki"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "Transakcja na akcjach",
+          "sentiment": 0,
+          "category": "wyniki"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "Zwołanie NWZ",
+          "sentiment": 0,
+          "category": "formalny"
+        }
+      ],
+      "recommendations_recent": [
+        {
+          "date": "2026-11-29",
+          "rating": "Kupuj",
+          "upside_pct": 18.38,
+          "institution": "DM BOŚ SA"
+        },
+        {
+          "date": "2026-11-12",
+          "rating": "Kupuj",
+          "upside_pct": 18.38,
+          "institution": "DM BOŚ SA"
+        }
+      ],
+      "insider_events": [
+        {
+          "date": "2026-12-09",
           "kind": "art19",
           "delta": 1.0,
           "label": "🟢 KUPNO / NABYCIE"
@@ -634,7 +735,7 @@
       "p1_core": null,
       "v3_score_vet": null,
       "v3_score_core": null,
-      "v3_score_hard_only": 70.45,
+      "v3_score_hard_only": 69.63,
       "dual_veto": {
         "vetoed": false,
         "source": "none",
@@ -645,9 +746,9 @@
     {
       "ticker": "CAR",
       "name": "CAR",
-      "momentum": 16.4,
+      "momentum": 17.56,
       "median_turnover_20d_pln": 5178935.0,
-      "close": 1100.0,
+      "close": 1098.0,
       "conv1": 0.0,
       "sent1": 50.0,
       "posts365": 0,
@@ -655,10 +756,10 @@
       "sent2": 50.0,
       "uniq90": 0,
       "ok2": false,
-      "p2_hard_signals": 62.01,
+      "p2_hard_signals": 62.03,
       "p3_risk_flow": 90.0,
       "espi_score_raw": 0.0,
-      "broker_score_raw": 0.801,
+      "broker_score_raw": 0.803,
       "insider_score_raw": 1.0,
       "knf_short_pct": 0.0,
       "whale_acc": false,
@@ -695,7 +796,7 @@
         {
           "date": "2026-11-29",
           "rating": "Kupuj",
-          "upside_pct": 10.15,
+          "upside_pct": 10.35,
           "institution": "DM BOŚ SA"
         }
       ],
@@ -711,7 +812,7 @@
       "p1_core": null,
       "v3_score_vet": null,
       "v3_score_core": null,
-      "v3_score_hard_only": 69.01,
+      "v3_score_hard_only": 69.02,
       "dual_veto": {
         "vetoed": false,
         "source": "none",
@@ -722,9 +823,9 @@
     {
       "ticker": "ACT",
       "name": "ACT",
-      "momentum": 38.55,
+      "momentum": 42.89,
       "median_turnover_20d_pln": 2622453.0,
-      "close": 62.0,
+      "close": 62.3,
       "conv1": 0.0,
       "sent1": 50.0,
       "posts365": 0,
@@ -732,10 +833,10 @@
       "sent2": 50.0,
       "uniq90": 0,
       "ok2": false,
-      "p2_hard_signals": 61.3,
+      "p2_hard_signals": 61.16,
       "p3_risk_flow": 90.0,
-      "espi_score_raw": 0.384,
-      "broker_score_raw": 0.89,
+      "espi_score_raw": 0.371,
+      "broker_score_raw": 0.884,
       "insider_score_raw": 0.0,
       "knf_short_pct": 0.0,
       "whale_acc": false,
@@ -766,13 +867,13 @@
         {
           "date": "2026-11-29",
           "rating": "Kupuj",
-          "upside_pct": 29.84,
+          "upside_pct": 29.21,
           "institution": "DM BOŚ SA"
         },
         {
           "date": "2026-10-22",
           "rating": "Kupuj",
-          "upside_pct": 2.1,
+          "upside_pct": 1.61,
           "institution": "DM BOŚ SA"
         }
       ],
@@ -781,7 +882,7 @@
       "p1_core": null,
       "v3_score_vet": null,
       "v3_score_core": null,
-      "v3_score_hard_only": 68.47,
+      "v3_score_hard_only": 68.37,
       "dual_veto": {
         "vetoed": false,
         "source": "none",
@@ -790,11 +891,11 @@
       }
     },
     {
-      "ticker": "ETL",
-      "name": "ETL",
-      "momentum": 10.07,
-      "median_turnover_20d_pln": 118006.0,
-      "close": 33.35,
+      "ticker": "VRC",
+      "name": "VRC",
+      "momentum": 17.65,
+      "median_turnover_20d_pln": 2963876.0,
+      "close": 148.0,
       "conv1": 0.0,
       "sent1": 50.0,
       "posts365": 0,
@@ -802,47 +903,35 @@
       "sent2": 50.0,
       "uniq90": 0,
       "ok2": false,
-      "p2_hard_signals": 60.0,
-      "p3_risk_flow": 90.0,
+      "p2_hard_signals": 57.54,
+      "p3_risk_flow": 100.0,
       "espi_score_raw": 0.0,
-      "broker_score_raw": 1.0,
+      "broker_score_raw": 0.754,
       "insider_score_raw": 0.0,
       "knf_short_pct": 0.0,
-      "whale_acc": false,
+      "whale_acc": true,
       "whale_dist": false,
       "espi_red_flags": [],
-      "espi_count_45d": 3,
+      "espi_count_45d": 2,
       "espi_recent": [
         {
-          "date": "2026-12-10",
-          "title": "Zmiana porządku obrad Nadzwyczajnego Walnego Zgromadzenia EUROTEL S.A. zwołanego na dzień 31.12.2026 r. na wniosek Akcjo",
-          "sentiment": 0,
-          "category": "inne"
-        },
-        {
-          "date": "2026-12-04",
-          "title": "Ogłoszenie o zwołaniu Nadzwyczajnego Walnego Zgromadzenia Eurotel S.A. wraz z projektami uchwał",
+          "date": "2026-11-23",
+          "title": "Zawiadomienie o transakcjach wykonanych na akcjach spółki w trybie art. 19 MAR",
           "sentiment": 0,
           "category": "formalny"
         },
         {
-          "date": "2026-11-20",
+          "date": "2026-11-16",
           "title": "Wyniki finansowe QSr 3/2026",
           "sentiment": 0,
-          "category": "wyniki"
+          "category": "unverified"
         }
       ],
       "recommendations_recent": [
         {
           "date": "2026-11-29",
           "rating": "Kupuj",
-          "upside_pct": 97.0,
-          "institution": "DM BOŚ SA"
-        },
-        {
-          "date": "2026-11-02",
-          "rating": "Kupuj",
-          "upside_pct": 67.92,
+          "upside_pct": 5.41,
           "institution": "DM BOŚ SA"
         }
       ],
@@ -851,65 +940,7 @@
       "p1_core": null,
       "v3_score_vet": null,
       "v3_score_core": null,
-      "v3_score_hard_only": 67.5,
-      "dual_veto": {
-        "vetoed": false,
-        "source": "none",
-        "status": "clean",
-        "reason": "Brak trafien red-flag"
-      }
-    },
-    {
-      "ticker": "PLW",
-      "name": "PLW",
-      "momentum": 8.77,
-      "median_turnover_20d_pln": 692168.0,
-      "close": 248.0,
-      "conv1": 53.2,
-      "sent1": 49.4,
-      "posts365": 31,
-      "conv2": 58.7,
-      "sent2": 51.8,
-      "uniq90": 4,
-      "ok2": true,
-      "p2_hard_signals": 59.5,
-      "p3_risk_flow": 90.0,
-      "espi_score_raw": 0.0,
-      "broker_score_raw": 0.95,
-      "insider_score_raw": 0.0,
-      "knf_short_pct": 0.0,
-      "whale_acc": false,
-      "whale_dist": false,
-      "espi_red_flags": [],
-      "espi_count_45d": 2,
-      "espi_recent": [
-        {
-          "date": "2026-12-04",
-          "title": "Informacja o transakcjach na akcjach Spółki uzyskana w trybie art. 19 MAR",
-          "sentiment": 0,
-          "category": "formalny"
-        },
-        {
-          "date": "2026-11-27",
-          "title": "Wyniki finansowe QSr 3/2026",
-          "sentiment": 0,
-          "category": "wyniki"
-        }
-      ],
-      "recommendations_recent": [
-        {
-          "date": "2026-11-29",
-          "rating": "Kupuj",
-          "upside_pct": 25.0,
-          "institution": "DM BOŚ SA"
-        }
-      ],
-      "insider_events": [],
-      "p1_vet": null,
-      "p1_core": 27.27,
-      "v3_score_vet": null,
-      "v3_score_core": 44.82,
-      "v3_score_hard_only": 67.12,
+      "v3_score_hard_only": 68.16,
       "dual_veto": {
         "vetoed": false,
         "source": "none",
@@ -920,9 +951,9 @@
     {
       "ticker": "TOA",
       "name": "TOA",
-      "momentum": 35.42,
-      "median_turnover_20d_pln": 948461.0,
-      "close": 13.84,
+      "momentum": 34.1,
+      "median_turnover_20d_pln": 955008.0,
+      "close": 14.0,
       "conv1": 91.1,
       "sent1": 77.3,
       "posts365": 48,
@@ -930,17 +961,23 @@
       "sent2": 60.6,
       "uniq90": 10,
       "ok2": true,
-      "p2_hard_signals": 59.46,
+      "p2_hard_signals": 59.32,
       "p3_risk_flow": 90.0,
       "espi_score_raw": 0.0,
-      "broker_score_raw": 0.946,
+      "broker_score_raw": 0.932,
       "insider_score_raw": 0.0,
       "knf_short_pct": 0.0,
       "whale_acc": false,
       "whale_dist": false,
       "espi_red_flags": [],
-      "espi_count_45d": 2,
+      "espi_count_45d": 3,
       "espi_recent": [
+        {
+          "date": "2026-12-17",
+          "title": "Zawarcie aneksu do umowy o kredyt w rachunku bieżącym nr WAR/8833/20/326/CB z BNP Paribas Bank Polska Spółka Akcyjna z s",
+          "sentiment": 0,
+          "category": "umowa"
+        },
         {
           "date": "2026-12-09",
           "title": "Aneks z dnia 9 grudnia 2026 r. do Umowy o Kredyt w Rachunku Bieżącym nr 09/030/19/Z/VV",
@@ -958,22 +995,22 @@
         {
           "date": "2026-11-29",
           "rating": "Kupuj",
-          "upside_pct": 25.72,
+          "upside_pct": 24.29,
           "institution": "DM BOŚ SA"
         },
         {
           "date": "2026-10-16",
           "rating": "Kupuj",
-          "upside_pct": 22.83,
+          "upside_pct": 21.43,
           "institution": "Noble Securities DM SA"
         }
       ],
       "insider_events": [],
       "p1_vet": 63.64,
-      "p1_core": 63.64,
-      "v3_score_vet": 64.81,
-      "v3_score_core": 64.81,
-      "v3_score_hard_only": 67.09,
+      "p1_core": 66.67,
+      "v3_score_vet": 64.76,
+      "v3_score_core": 66.43,
+      "v3_score_hard_only": 66.99,
       "dual_veto": {
         "vetoed": false,
         "source": "none",
@@ -982,11 +1019,69 @@
       }
     },
     {
-      "ticker": "ARH",
-      "name": "ARH",
-      "momentum": 10.93,
-      "median_turnover_20d_pln": 121350.0,
-      "close": 53.8,
+      "ticker": "ALL",
+      "name": "ALL",
+      "momentum": 27.36,
+      "median_turnover_20d_pln": 317916.0,
+      "close": 18.9,
+      "conv1": 99.0,
+      "sent1": 100.0,
+      "posts365": 24,
+      "conv2": 81.7,
+      "sent2": 83.8,
+      "uniq90": 6,
+      "ok2": true,
+      "p2_hard_signals": 58.75,
+      "p3_risk_flow": 90.0,
+      "espi_score_raw": 0.0,
+      "broker_score_raw": 0.875,
+      "insider_score_raw": 0.0,
+      "knf_short_pct": 0.0,
+      "whale_acc": false,
+      "whale_dist": false,
+      "espi_red_flags": [],
+      "espi_count_45d": 1,
+      "espi_recent": [
+        {
+          "date": "2026-11-26",
+          "title": "Wyniki finansowe QSr 3/2026",
+          "sentiment": 0,
+          "category": "formalny"
+        }
+      ],
+      "recommendations_recent": [
+        {
+          "date": "2026-12-03",
+          "rating": "Kupuj",
+          "upside_pct": 22.75,
+          "institution": "Trigon DM SA"
+        },
+        {
+          "date": "2026-10-21",
+          "rating": "Kupuj",
+          "upside_pct": 8.99,
+          "institution": "Trigon DM SA"
+        }
+      ],
+      "insider_events": [],
+      "p1_vet": 90.91,
+      "p1_core": 100.0,
+      "v3_score_vet": 79.56,
+      "v3_score_core": 84.56,
+      "v3_score_hard_only": 66.56,
+      "dual_veto": {
+        "vetoed": false,
+        "source": "none",
+        "status": "clean",
+        "reason": "Brak trafien red-flag"
+      }
+    },
+    {
+      "ticker": "ZEP",
+      "name": "ZEP",
+      "momentum": 37.49,
+      "median_turnover_20d_pln": 918789.0,
+      "close": 24.5,
       "conv1": 0.0,
       "sent1": 50.0,
       "posts365": 0,
@@ -994,63 +1089,100 @@
       "sent2": 50.0,
       "uniq90": 0,
       "ok2": false,
-      "p2_hard_signals": 59.3,
+      "p2_hard_signals": 58.37,
       "p3_risk_flow": 90.0,
       "espi_score_raw": 0.0,
-      "broker_score_raw": 0.93,
-      "insider_score_raw": 0.0,
+      "broker_score_raw": -0.163,
+      "insider_score_raw": 2.5,
       "knf_short_pct": 0.0,
       "whale_acc": false,
       "whale_dist": false,
       "espi_red_flags": [],
-      "espi_count_45d": 3,
+      "espi_count_45d": 14,
       "espi_recent": [
         {
-          "date": "2026-12-10",
-          "title": "Zawarcie z podmiotami powiązanymi (Echo Investment spółka akcyjna oraz Projekt Echo – 108 spółka z ograniczoną odpowiedz",
+          "date": "2026-12-15",
+          "title": "Zmiany w składzie Rady Nadzorczej ZE PAK SA",
           "sentiment": 0,
           "category": "inne"
         },
         {
-          "date": "2026-11-24",
-          "title": "Wyniki finansowe QSr 3/2026",
+          "date": "2026-12-14",
+          "title": "Zawiadomienie akcjonariusza w trybie art. 69 ustawy o ofercie",
           "sentiment": 0,
-          "category": "wyniki"
+          "category": "formalny"
         },
         {
-          "date": "2026-11-23",
-          "title": "Aneks do umowy kredytowej",
+          "date": "2026-12-14",
+          "title": "Zawiadomienie akcjonariusza w trybie art. 69 oraz art. 69a ustawy o ofercie.",
+          "sentiment": 0,
+          "category": "formalny"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "Zawiadomienie akcjonariusza w trybie art. 69 ustawy o ofercie",
+          "sentiment": 0,
+          "category": "formalny"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Informacja o zmianach w Radzie Fundacji i rejestrze beneficjentów Solkomtel Foundation",
           "sentiment": 0,
           "category": "inne"
         }
       ],
       "recommendations_recent": [
         {
-          "date": "2026-12-06",
-          "rating": "Kupuj",
-          "upside_pct": 30.11,
-          "institution": "Trigon DM SA"
-        },
-        {
-          "date": "2026-11-04",
-          "rating": "Kupuj",
-          "upside_pct": 12.83,
-          "institution": "Millennium DM SA"
+          "date": "2026-10-15",
+          "rating": "Trzymaj",
+          "upside_pct": -16.33,
+          "institution": "BM Pekao SA"
         }
       ],
-      "insider_events": [],
+      "insider_events": [
+        {
+          "date": "2026-12-14",
+          "kind": "art69",
+          "delta": 0.5,
+          "label": "🟢 ZWIĘKSZENIE (>5%)"
+        },
+        {
+          "date": "2026-12-14",
+          "kind": "art69",
+          "delta": 0.5,
+          "label": "🟢 ZWIĘKSZENIE (>5%)"
+        },
+        {
+          "date": "2026-12-14",
+          "kind": "art69",
+          "delta": 0.5,
+          "label": "🟢 ZWIĘKSZENIE (>5%)"
+        },
+        {
+          "date": "2026-12-11",
+          "kind": "art69",
+          "delta": 0.5,
+          "label": "🟢 ZWIĘKSZENIE (>5%)"
+        },
+        {
+          "date": "2026-12-10",
+          "kind": "art69",
+          "delta": 0.5,
+          "label": "🟢 ZWIĘKSZENIE (>5%)"
+        }
+      ],
       "p1_vet": null,
       "p1_core": null,
       "v3_score_vet": null,
       "v3_score_core": null,
-      "v3_score_hard_only": 66.97
+      "v3_score_hard_only": 66.28
     },
     {
       "ticker": "ERB",
       "name": "ERB",
-      "momentum": 39.25,
-      "median_turnover_20d_pln": 122957.0,
-      "close": 25.65,
+      "momentum": 48.7,
+      "median_turnover_20d_pln": 129155.0,
+      "close": 27.45,
       "conv1": 0.0,
       "sent1": 50.0,
       "posts365": 0,
@@ -1058,10 +1190,10 @@
       "sent2": 50.0,
       "uniq90": 0,
       "ok2": false,
-      "p2_hard_signals": 58.65,
+      "p2_hard_signals": 57.65,
       "p3_risk_flow": 90.0,
-      "espi_score_raw": 1.082,
-      "broker_score_raw": 0.189,
+      "espi_score_raw": 1.047,
+      "broker_score_raw": 0.111,
       "insider_score_raw": 0.0,
       "knf_short_pct": 0.0,
       "whale_acc": false,
@@ -1104,7 +1236,7 @@
         {
           "date": "2026-11-29",
           "rating": "Trzymaj",
-          "upside_pct": 18.91,
+          "upside_pct": 11.11,
           "institution": "DM BOŚ SA"
         }
       ],
@@ -1113,136 +1245,14 @@
       "p1_core": null,
       "v3_score_vet": null,
       "v3_score_core": null,
-      "v3_score_hard_only": 66.49
-    },
-    {
-      "ticker": "ALL",
-      "name": "ALL",
-      "momentum": 25.99,
-      "median_turnover_20d_pln": 298016.0,
-      "close": 19.1,
-      "conv1": 99.0,
-      "sent1": 100.0,
-      "posts365": 24,
-      "conv2": 81.7,
-      "sent2": 83.8,
-      "uniq90": 6,
-      "ok2": true,
-      "p2_hard_signals": 58.63,
-      "p3_risk_flow": 90.0,
-      "espi_score_raw": 0.0,
-      "broker_score_raw": 0.863,
-      "insider_score_raw": 0.0,
-      "knf_short_pct": 0.0,
-      "whale_acc": false,
-      "whale_dist": false,
-      "espi_red_flags": [],
-      "espi_count_45d": 1,
-      "espi_recent": [
-        {
-          "date": "2026-11-26",
-          "title": "Wyniki finansowe QSr 3/2026",
-          "sentiment": 0,
-          "category": "formalny"
-        }
-      ],
-      "recommendations_recent": [
-        {
-          "date": "2026-12-03",
-          "rating": "Kupuj",
-          "upside_pct": 21.47,
-          "institution": "Trigon DM SA"
-        },
-        {
-          "date": "2026-10-21",
-          "rating": "Kupuj",
-          "upside_pct": 7.85,
-          "institution": "Trigon DM SA"
-        }
-      ],
-      "insider_events": [],
-      "p1_vet": 90.91,
-      "p1_core": 100.0,
-      "v3_score_vet": 79.52,
-      "v3_score_core": 84.52,
-      "v3_score_hard_only": 66.47,
-      "dual_veto": {
-        "vetoed": false,
-        "source": "none",
-        "status": "clean",
-        "reason": "Brak trafien red-flag"
-      }
-    },
-    {
-      "ticker": "CLD",
-      "name": "CLD",
-      "momentum": 21.67,
-      "median_turnover_20d_pln": 442900.0,
-      "close": 123.5,
-      "conv1": 76.1,
-      "sent1": 71.7,
-      "posts365": 12,
-      "conv2": 78.8,
-      "sent2": 79.4,
-      "uniq90": 3,
-      "ok2": true,
-      "p2_hard_signals": 57.56,
-      "p3_risk_flow": 90.0,
-      "espi_score_raw": 0.468,
-      "broker_score_raw": 0.464,
-      "insider_score_raw": 0.0,
-      "knf_short_pct": 0.0,
-      "whale_acc": false,
-      "whale_dist": false,
-      "espi_red_flags": [],
-      "espi_count_45d": 2,
-      "espi_recent": [
-        {
-          "date": "2026-11-30",
-          "title": "Wyniki finansowe QSr 3/2026",
-          "sentiment": 0,
-          "category": "wyniki"
-        },
-        {
-          "date": "2026-11-23",
-          "title": "Szacunkowa miesięczna dynamika sprzedaży danych do kluczowych klientów za wrzesień 2026 roku",
-          "sentiment": 1,
-          "category": "wyniki"
-        }
-      ],
-      "recommendations_recent": [
-        {
-          "date": "2026-11-29",
-          "rating": "Kupuj",
-          "upside_pct": -0.4,
-          "institution": "DM BOŚ SA"
-        },
-        {
-          "date": "2026-09-29",
-          "rating": "Trzymaj",
-          "upside_pct": -0.4,
-          "institution": "DM BOŚ SA"
-        }
-      ],
-      "insider_events": [],
-      "p1_vet": 18.18,
-      "p1_core": 90.91,
-      "v3_score_vet": 39.15,
-      "v3_score_core": 79.15,
-      "v3_score_hard_only": 65.67,
-      "dual_veto": {
-        "vetoed": false,
-        "source": "none",
-        "status": "clean",
-        "reason": "Brak trafien red-flag"
-      }
+      "v3_score_hard_only": 65.74
     },
     {
       "ticker": "PXM",
       "name": "PXM",
-      "momentum": 10.71,
+      "momentum": 16.21,
       "median_turnover_20d_pln": 3591938.0,
-      "close": 7.595,
+      "close": 8.1,
       "conv1": 61.0,
       "sent1": 50.9,
       "posts365": 12,
@@ -1250,9 +1260,9 @@
       "sent2": 50.0,
       "uniq90": 1,
       "ok2": false,
-      "p2_hard_signals": 54.21,
+      "p2_hard_signals": 54.07,
       "p3_risk_flow": 100.0,
-      "espi_score_raw": 0.673,
+      "espi_score_raw": 0.651,
       "broker_score_raw": 0.0,
       "insider_score_raw": 0.0,
       "knf_short_pct": 0.0,
@@ -1296,26 +1306,90 @@
       "insider_events": [],
       "p1_vet": 0.0,
       "p1_core": null,
-      "v3_score_vet": 28.97,
+      "v3_score_vet": 28.92,
       "v3_score_core": null,
-      "v3_score_hard_only": 65.66
+      "v3_score_hard_only": 65.55
+    },
+    {
+      "ticker": "CLD",
+      "name": "CLD",
+      "momentum": 30.04,
+      "median_turnover_20d_pln": 502180.0,
+      "close": 129.0,
+      "conv1": 76.1,
+      "sent1": 71.7,
+      "posts365": 12,
+      "conv2": 0.0,
+      "sent2": 50.0,
+      "uniq90": 2,
+      "ok2": false,
+      "p2_hard_signals": 57.05,
+      "p3_risk_flow": 90.0,
+      "espi_score_raw": 0.453,
+      "broker_score_raw": 0.422,
+      "insider_score_raw": 0.0,
+      "knf_short_pct": 0.0,
+      "whale_acc": false,
+      "whale_dist": false,
+      "espi_red_flags": [],
+      "espi_count_45d": 2,
+      "espi_recent": [
+        {
+          "date": "2026-11-30",
+          "title": "Wyniki finansowe QSr 3/2026",
+          "sentiment": 0,
+          "category": "wyniki"
+        },
+        {
+          "date": "2026-11-23",
+          "title": "Szacunkowa miesięczna dynamika sprzedaży danych do kluczowych klientów za wrzesień 2026 roku",
+          "sentiment": 1,
+          "category": "wyniki"
+        }
+      ],
+      "recommendations_recent": [
+        {
+          "date": "2026-11-29",
+          "rating": "Kupuj",
+          "upside_pct": -4.65,
+          "institution": "DM BOŚ SA"
+        },
+        {
+          "date": "2026-09-29",
+          "rating": "Trzymaj",
+          "upside_pct": -4.65,
+          "institution": "DM BOŚ SA"
+        }
+      ],
+      "insider_events": [],
+      "p1_vet": 18.18,
+      "p1_core": null,
+      "v3_score_vet": 38.97,
+      "v3_score_core": null,
+      "v3_score_hard_only": 65.29,
+      "dual_veto": {
+        "vetoed": false,
+        "source": "none",
+        "status": "clean",
+        "reason": "Brak trafien red-flag"
+      }
     },
     {
       "ticker": "CDR",
       "name": "CDR",
-      "momentum": 22.47,
-      "median_turnover_20d_pln": 86539344.0,
-      "close": 293.2,
+      "momentum": 19.15,
+      "median_turnover_20d_pln": 79536666.0,
+      "close": 295.5,
       "conv1": 76.0,
       "sent1": 51.4,
-      "posts365": 143,
-      "conv2": 62.0,
-      "sent2": 52.5,
+      "posts365": 145,
+      "conv2": 61.9,
+      "sent2": 52.4,
       "uniq90": 21,
       "ok2": true,
-      "p2_hard_signals": 56.71,
+      "p2_hard_signals": 56.49,
       "p3_risk_flow": 90.0,
-      "espi_score_raw": 1.073,
+      "espi_score_raw": 1.039,
       "broker_score_raw": 0.0,
       "insider_score_raw": 0.0,
       "knf_short_pct": 0.0,
@@ -1346,188 +1420,23 @@
       "recommendations_recent": [],
       "insider_events": [],
       "p1_vet": 9.09,
-      "p1_core": 45.45,
-      "v3_score_vet": 33.85,
-      "v3_score_core": 53.85,
-      "v3_score_hard_only": 65.03,
+      "p1_core": 44.44,
+      "v3_score_vet": 33.77,
+      "v3_score_core": 53.21,
+      "v3_score_hard_only": 64.87,
       "dual_veto": {
         "vetoed": false,
         "source": "none",
         "status": "clean",
         "reason": "Brak trafien red-flag"
       }
-    },
-    {
-      "ticker": "MBR",
-      "name": "MBR",
-      "momentum": 17.79,
-      "median_turnover_20d_pln": 3151744.0,
-      "close": 473.5,
-      "conv1": 79.3,
-      "sent1": 53.6,
-      "posts365": 84,
-      "conv2": 57.2,
-      "sent2": 50.5,
-      "uniq90": 17,
-      "ok2": true,
-      "p2_hard_signals": 53.26,
-      "p3_risk_flow": 100.0,
-      "espi_score_raw": 0.0,
-      "broker_score_raw": 0.326,
-      "insider_score_raw": 0.0,
-      "knf_short_pct": 0.0,
-      "whale_acc": true,
-      "whale_dist": false,
-      "espi_red_flags": [],
-      "espi_count_45d": 4,
-      "espi_recent": [
-        {
-          "date": "2026-12-02",
-          "title": "Nabycie przez Mo-BRUK S.A. 5% udziałów w EL-KAJO sp. z o.o.",
-          "sentiment": 0,
-          "category": "inne"
-        },
-        {
-          "date": "2026-11-25",
-          "title": "Przyjęcie przez Fundację Rodzinną DOTS „Opcji Put” dotyczącej 5% udziałów w EL-KAJO Sp. z o.o.",
-          "sentiment": 0,
-          "category": "inne"
-        },
-        {
-          "date": "2026-11-25",
-          "title": "Ustanowienie zastawu rejestrowego",
-          "sentiment": 0,
-          "category": "formalny"
-        },
-        {
-          "date": "2026-11-19",
-          "title": "Wyniki finansowe QSr 3/2026",
-          "sentiment": 0,
-          "category": "formalny"
-        }
-      ],
-      "recommendations_recent": [
-        {
-          "date": "2026-08-31",
-          "rating": "Akumuluj",
-          "upside_pct": -2.43,
-          "institution": "Noble Securities DM SA"
-        }
-      ],
-      "insider_events": [],
-      "p1_vet": 36.36,
-      "p1_core": 18.18,
-      "v3_score_vet": 48.64,
-      "v3_score_core": 38.64,
-      "v3_score_hard_only": 64.94,
-      "dual_veto": {
-        "vetoed": false,
-        "source": "none",
-        "status": "clean",
-        "reason": "Brak trafien red-flag"
-      }
-    },
-    {
-      "ticker": "ZEP",
-      "name": "ZEP",
-      "momentum": 36.47,
-      "median_turnover_20d_pln": 763470.0,
-      "close": 24.4,
-      "conv1": 0.0,
-      "sent1": 50.0,
-      "posts365": 0,
-      "conv2": 0.0,
-      "sent2": 50.0,
-      "uniq90": 0,
-      "ok2": false,
-      "p2_hard_signals": 56.4,
-      "p3_risk_flow": 90.0,
-      "espi_score_raw": 0.0,
-      "broker_score_raw": -0.16,
-      "insider_score_raw": 2.0,
-      "knf_short_pct": 0.0,
-      "whale_acc": false,
-      "whale_dist": false,
-      "espi_red_flags": [],
-      "espi_count_45d": 14,
-      "espi_recent": [
-        {
-          "date": "2026-12-15",
-          "title": "Zmiany w składzie Rady Nadzorczej ZE PAK SA",
-          "sentiment": 0,
-          "category": "inne"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "Zawiadomienie akcjonariusza w trybie art. 69 ustawy o ofercie",
-          "sentiment": 0,
-          "category": "formalny"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "Zawiadomienie akcjonariusza w trybie art. 69 oraz art. 69a ustawy o ofercie.",
-          "sentiment": 0,
-          "category": "formalny"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "Zawiadomienie akcjonariusza w trybie art. 69 ustawy o ofercie",
-          "sentiment": 0,
-          "category": "formalny"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Informacja o zmianach w Radzie Fundacji i rejestrze beneficjentów Solkomtel Foundation",
-          "sentiment": 0,
-          "category": "inne"
-        }
-      ],
-      "recommendations_recent": [
-        {
-          "date": "2026-10-15",
-          "rating": "Trzymaj",
-          "upside_pct": -15.98,
-          "institution": "BM Pekao SA"
-        }
-      ],
-      "insider_events": [
-        {
-          "date": "2026-12-14",
-          "kind": "art69",
-          "delta": 0.5,
-          "label": "🟢 ZWIĘKSZENIE (>5%)"
-        },
-        {
-          "date": "2026-12-14",
-          "kind": "art69",
-          "delta": 0.5,
-          "label": "🟢 ZWIĘKSZENIE (>5%)"
-        },
-        {
-          "date": "2026-12-14",
-          "kind": "art69",
-          "delta": 0.5,
-          "label": "🟢 ZWIĘKSZENIE (>5%)"
-        },
-        {
-          "date": "2026-12-10",
-          "kind": "art69",
-          "delta": 0.5,
-          "label": "🟢 ZWIĘKSZENIE (>5%)"
-        }
-      ],
-      "p1_vet": null,
-      "p1_core": null,
-      "v3_score_vet": null,
-      "v3_score_core": null,
-      "v3_score_hard_only": 64.8
     },
     {
       "ticker": "WAS",
       "name": "WAS",
-      "momentum": 90.97,
+      "momentum": 94.79,
       "median_turnover_20d_pln": 2293445.0,
-      "close": 11.0,
+      "close": 12.7,
       "conv1": 95.8,
       "sent1": 89.6,
       "posts365": 11,
@@ -1535,9 +1444,9 @@
       "sent2": 50.0,
       "uniq90": 2,
       "ok2": false,
-      "p2_hard_signals": 52.65,
+      "p2_hard_signals": 52.56,
       "p3_risk_flow": 100.0,
-      "espi_score_raw": 0.424,
+      "espi_score_raw": 0.41,
       "broker_score_raw": 0.0,
       "insider_score_raw": 0.0,
       "knf_short_pct": 0.0,
@@ -1581,9 +1490,9 @@
       "insider_events": [],
       "p1_vet": 72.73,
       "p1_core": null,
-      "v3_score_vet": 68.43,
+      "v3_score_vet": 68.4,
       "v3_score_core": null,
-      "v3_score_hard_only": 64.49,
+      "v3_score_hard_only": 64.42,
       "dual_veto": {
         "vetoed": false,
         "source": "none",
@@ -1594,9 +1503,9 @@
     {
       "ticker": "AGO",
       "name": "AGO",
-      "momentum": 23.65,
+      "momentum": 20.19,
       "median_turnover_20d_pln": 305612.0,
-      "close": 12.55,
+      "close": 12.8,
       "conv1": 0.0,
       "sent1": 50.0,
       "posts365": 0,
@@ -1604,10 +1513,10 @@
       "sent2": 50.0,
       "uniq90": 0,
       "ok2": false,
-      "p2_hard_signals": 54.85,
+      "p2_hard_signals": 54.64,
       "p3_risk_flow": 90.0,
       "espi_score_raw": 0.0,
-      "broker_score_raw": 0.485,
+      "broker_score_raw": 0.464,
       "insider_score_raw": 0.0,
       "knf_short_pct": 0.0,
       "whale_acc": false,
@@ -1650,13 +1559,13 @@
         {
           "date": "2026-12-10",
           "rating": "Akumuluj",
-          "upside_pct": 7.73,
+          "upside_pct": 5.62,
           "institution": "DM BDM SA"
         },
         {
           "date": "2026-09-03",
           "rating": "Kupuj",
-          "upside_pct": -3.75,
+          "upside_pct": -5.62,
           "institution": "DM BDM SA"
         }
       ],
@@ -1665,14 +1574,77 @@
       "p1_core": null,
       "v3_score_vet": null,
       "v3_score_core": null,
-      "v3_score_hard_only": 63.64
+      "v3_score_hard_only": 63.48
     },
     {
-      "ticker": "VGO",
-      "name": "VGO",
-      "momentum": 10.47,
-      "median_turnover_20d_pln": 493476.0,
-      "close": 538.0,
+      "ticker": "DEL",
+      "name": "DEL",
+      "momentum": 12.23,
+      "median_turnover_20d_pln": 116959.0,
+      "close": 6.7,
+      "conv1": 0.0,
+      "sent1": 50.0,
+      "posts365": 0,
+      "conv2": 0.0,
+      "sent2": 50.0,
+      "uniq90": 0,
+      "ok2": false,
+      "p2_hard_signals": 53.94,
+      "p3_risk_flow": 90.0,
+      "espi_score_raw": 0.63,
+      "broker_score_raw": 0.0,
+      "insider_score_raw": 0.0,
+      "knf_short_pct": 0.0,
+      "whale_acc": false,
+      "whale_dist": false,
+      "espi_red_flags": [],
+      "espi_count_45d": 6,
+      "espi_recent": [
+        {
+          "date": "2026-12-03",
+          "title": "Lista akcjonariuszy posiadających co najmniej 5% głosów na WZA Spółki w dniu 3 grudnia 2026 r.",
+          "sentiment": 0,
+          "category": "formalny"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "Informacja dotycząca decyzji Zwyczajnego Walnego Zgromadzenia Delko SA w sprawie wypłaty dywidendy",
+          "sentiment": 1,
+          "category": "dywidenda"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "Treść uchwał podjętych przez Zwyczajne Walne Zgromadzenie Akcjonariuszy w dniu 3 grudnia 2026 r",
+          "sentiment": 0,
+          "category": "formalny"
+        },
+        {
+          "date": "2026-11-25",
+          "title": "Wyniki finansowe QSr 1/2026",
+          "sentiment": 0,
+          "category": "wyniki"
+        },
+        {
+          "date": "2026-11-10",
+          "title": "Rozszerzenie porządku obrad Zwyczajnego Walnego Zgromadzenia DELKO S.A. zwołanego na dzień 3 grudnia 2026 roku, w związk",
+          "sentiment": 0,
+          "category": "inne"
+        }
+      ],
+      "recommendations_recent": [],
+      "insider_events": [],
+      "p1_vet": null,
+      "p1_core": null,
+      "v3_score_vet": null,
+      "v3_score_core": null,
+      "v3_score_hard_only": 62.95
+    },
+    {
+      "ticker": "STX",
+      "name": "STX",
+      "momentum": 19.66,
+      "median_turnover_20d_pln": 434297.0,
+      "close": 2.13,
       "conv1": 0.0,
       "sent1": 50.0,
       "posts365": 0,
@@ -1692,22 +1664,22 @@
       "espi_count_45d": 3,
       "espi_recent": [
         {
-          "date": "2026-11-27",
-          "title": "Wyniki finansowe QS 3/2026",
+          "date": "2026-12-14",
+          "title": "Rejestracja zmian Statutu Stalexport Autostrady S.A. (obniżenie kapitału zakładowego)",
           "sentiment": 0,
-          "category": "wyniki"
+          "category": "formalny"
         },
         {
-          "date": "2026-11-27",
-          "title": "Wyniki finansowe Q 3/2026",
-          "sentiment": 0,
-          "category": "wyniki"
-        },
-        {
-          "date": "2026-11-27",
-          "title": "Zmiana Przewodniczącego Komitetu Audytu Rady Nadzorczej",
+          "date": "2026-11-18",
+          "title": "Uchwała o zamiarze przeprowadzenia procedury zwolnień grupowych w Stalexport Autostrada Małopolska S.A., spółce zależnej",
           "sentiment": 0,
           "category": "inne"
+        },
+        {
+          "date": "2026-11-12",
+          "title": "Wyniki finansowe QSr 3/2026",
+          "sentiment": 0,
+          "category": "wyniki"
         }
       ],
       "recommendations_recent": [],
@@ -1719,11 +1691,157 @@
       "v3_score_hard_only": 62.5
     },
     {
+      "ticker": "MBR",
+      "name": "MBR",
+      "momentum": 18.0,
+      "median_turnover_20d_pln": 3151744.0,
+      "close": 478.5,
+      "conv1": 79.3,
+      "sent1": 53.6,
+      "posts365": 84,
+      "conv2": 57.2,
+      "sent2": 50.5,
+      "uniq90": 17,
+      "ok2": true,
+      "p2_hard_signals": 53.16,
+      "p3_risk_flow": 90.0,
+      "espi_score_raw": 0.0,
+      "broker_score_raw": 0.316,
+      "insider_score_raw": 0.0,
+      "knf_short_pct": 0.0,
+      "whale_acc": false,
+      "whale_dist": false,
+      "espi_red_flags": [],
+      "espi_count_45d": 4,
+      "espi_recent": [
+        {
+          "date": "2026-12-02",
+          "title": "Nabycie przez Mo-BRUK S.A. 5% udziałów w EL-KAJO sp. z o.o.",
+          "sentiment": 0,
+          "category": "inne"
+        },
+        {
+          "date": "2026-11-25",
+          "title": "Przyjęcie przez Fundację Rodzinną DOTS „Opcji Put” dotyczącej 5% udziałów w EL-KAJO Sp. z o.o.",
+          "sentiment": 0,
+          "category": "inne"
+        },
+        {
+          "date": "2026-11-25",
+          "title": "Ustanowienie zastawu rejestrowego",
+          "sentiment": 0,
+          "category": "formalny"
+        },
+        {
+          "date": "2026-11-19",
+          "title": "Wyniki finansowe QSr 3/2026",
+          "sentiment": 0,
+          "category": "formalny"
+        }
+      ],
+      "recommendations_recent": [
+        {
+          "date": "2026-08-31",
+          "rating": "Akumuluj",
+          "upside_pct": -3.45,
+          "institution": "Noble Securities DM SA"
+        }
+      ],
+      "insider_events": [],
+      "p1_vet": 36.36,
+      "p1_core": 22.22,
+      "v3_score_vet": 47.6,
+      "v3_score_core": 39.83,
+      "v3_score_hard_only": 62.37,
+      "dual_veto": {
+        "vetoed": false,
+        "source": "none",
+        "status": "clean",
+        "reason": "Brak trafien red-flag"
+      }
+    },
+    {
+      "ticker": "KGN",
+      "name": "KGN",
+      "momentum": 60.11,
+      "median_turnover_20d_pln": 1137415.0,
+      "close": 114.0,
+      "conv1": 77.1,
+      "sent1": 52.0,
+      "posts365": 155,
+      "conv2": 46.3,
+      "sent2": 42.1,
+      "uniq90": 15,
+      "ok2": true,
+      "p2_hard_signals": 52.0,
+      "p3_risk_flow": 90.0,
+      "espi_score_raw": 0.0,
+      "broker_score_raw": 0.0,
+      "insider_score_raw": 0.5,
+      "knf_short_pct": 0.0,
+      "whale_acc": false,
+      "whale_dist": false,
+      "espi_red_flags": [],
+      "espi_count_45d": 12,
+      "espi_recent": [
+        {
+          "date": "2026-12-16",
+          "title": "Zmiany w Radzie Nadzorczej",
+          "sentiment": 0,
+          "category": "unverified"
+        },
+        {
+          "date": "2026-12-16",
+          "title": "Wykaz akcjonariuszy posiadających co najmniej 5% liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu zwołanym na dzień 16",
+          "sentiment": 0,
+          "category": "formalny"
+        },
+        {
+          "date": "2026-12-16",
+          "title": "Uchwały Nadzwyczajnego Walnego Zgromadzenia Spółki Zespół Elektrociepłowni Wrocławskich KOGENERACJA S.A. zwołanego na dz",
+          "sentiment": 0,
+          "category": "formalny"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Zgłoszenie przez akcjonariusza PGE Energia Ciepła S.A. projektu uchwały nr 3/2026 Nadzwyczajnego Walnego Zgromadzenia zw",
+          "sentiment": 0,
+          "category": "formalny"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "Zgłoszenie przez akcjonariusza PGE Energia Ciepła S.A. projektów uchwał Nadzwyczajnego Walnego Zgromadzenia zwołanego na",
+          "sentiment": 0,
+          "category": "formalny"
+        }
+      ],
+      "recommendations_recent": [],
+      "insider_events": [
+        {
+          "date": "2026-12-16",
+          "kind": "art69",
+          "delta": 0.5,
+          "label": "🟢 ZWIĘKSZENIE (>5%)"
+        }
+      ],
+      "p1_vet": 27.27,
+      "p1_core": 11.11,
+      "v3_score_vet": 42.2,
+      "v3_score_core": 33.31,
+      "v3_score_hard_only": 61.5,
+      "dual_veto": {
+        "vetoed": false,
+        "source": "none",
+        "status": "clean",
+        "reason": "Brak trafien red-flag"
+      }
+    },
+    {
       "ticker": "ALE",
       "name": "ALE",
-      "momentum": 41.2,
+      "momentum": 45.13,
       "median_turnover_20d_pln": 395771081.0,
-      "close": 70.32,
+      "close": 71.74,
       "conv1": 0.0,
       "sent1": 50.0,
       "posts365": 0,
@@ -1731,9 +1849,9 @@
       "sent2": 50.0,
       "uniq90": 0,
       "ok2": false,
-      "p2_hard_signals": 52.04,
+      "p2_hard_signals": 51.97,
       "p3_risk_flow": 90.0,
-      "espi_score_raw": 0.326,
+      "espi_score_raw": 0.315,
       "broker_score_raw": 0.0,
       "insider_score_raw": 0.0,
       "knf_short_pct": 0.0,
@@ -1779,14 +1897,14 @@
       "p1_core": null,
       "v3_score_vet": null,
       "v3_score_core": null,
-      "v3_score_hard_only": 61.53
+      "v3_score_hard_only": 61.48
     },
     {
       "ticker": "CIG",
       "name": "CIG",
-      "momentum": 20.61,
-      "median_turnover_20d_pln": 784824.0,
-      "close": 2.955,
+      "momentum": 23.74,
+      "median_turnover_20d_pln": 977956.0,
+      "close": 2.945,
       "conv1": 0.0,
       "sent1": 50.0,
       "posts365": 0,
@@ -1794,9 +1912,9 @@
       "sent2": 50.0,
       "uniq90": 0,
       "ok2": false,
-      "p2_hard_signals": 51.67,
+      "p2_hard_signals": 51.61,
       "p3_risk_flow": 90.0,
-      "espi_score_raw": 0.267,
+      "espi_score_raw": 0.258,
       "broker_score_raw": 0.0,
       "insider_score_raw": 0.0,
       "knf_short_pct": 0.0,
@@ -1842,83 +1960,14 @@
       "p1_core": null,
       "v3_score_vet": null,
       "v3_score_core": null,
-      "v3_score_hard_only": 61.25
-    },
-    {
-      "ticker": "KGN",
-      "name": "KGN",
-      "momentum": 56.06,
-      "median_turnover_20d_pln": 989014.0,
-      "close": 109.4,
-      "conv1": 77.1,
-      "sent1": 52.0,
-      "posts365": 151,
-      "conv2": 45.4,
-      "sent2": 41.0,
-      "uniq90": 13,
-      "ok2": true,
-      "p2_hard_signals": 50.0,
-      "p3_risk_flow": 90.0,
-      "espi_score_raw": 0.0,
-      "broker_score_raw": 0.0,
-      "insider_score_raw": 0.0,
-      "knf_short_pct": 0.0,
-      "whale_acc": false,
-      "whale_dist": false,
-      "espi_red_flags": [],
-      "espi_count_45d": 12,
-      "espi_recent": [
-        {
-          "date": "2026-12-16",
-          "title": "Zmiany w Radzie Nadzorczej",
-          "sentiment": 0,
-          "category": "unverified"
-        },
-        {
-          "date": "2026-12-16",
-          "title": "Wykaz akcjonariuszy posiadających co najmniej 5% liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu zwołanym na dzień 16",
-          "sentiment": 0,
-          "category": "formalny"
-        },
-        {
-          "date": "2026-12-16",
-          "title": "Uchwały Nadzwyczajnego Walnego Zgromadzenia Spółki Zespół Elektrociepłowni Wrocławskich KOGENERACJA S.A. zwołanego na dz",
-          "sentiment": 0,
-          "category": "formalny"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Zgłoszenie przez akcjonariusza PGE Energia Ciepła S.A. projektu uchwały nr 3/2026 Nadzwyczajnego Walnego Zgromadzenia zw",
-          "sentiment": 0,
-          "category": "formalny"
-        },
-        {
-          "date": "2026-12-10",
-          "title": "Zgłoszenie przez akcjonariusza PGE Energia Ciepła S.A. projektów uchwał Nadzwyczajnego Walnego Zgromadzenia zwołanego na",
-          "sentiment": 0,
-          "category": "formalny"
-        }
-      ],
-      "recommendations_recent": [],
-      "insider_events": [],
-      "p1_vet": 27.27,
-      "p1_core": 9.09,
-      "v3_score_vet": 41.5,
-      "v3_score_core": 31.5,
-      "v3_score_hard_only": 60.0,
-      "dual_veto": {
-        "vetoed": false,
-        "source": "none",
-        "status": "clean",
-        "reason": "Brak trafien red-flag"
-      }
+      "v3_score_hard_only": 61.21
     },
     {
       "ticker": "NTT",
       "name": "NTT",
-      "momentum": 18.12,
+      "momentum": 33.33,
       "median_turnover_20d_pln": 2678396.0,
-      "close": 18.9,
+      "close": 21.8,
       "conv1": 0.0,
       "sent1": 50.0,
       "posts365": 0,
@@ -1953,11 +2002,11 @@
       "v3_score_hard_only": 60.0
     },
     {
-      "ticker": "STX",
-      "name": "STX",
-      "momentum": 16.38,
-      "median_turnover_20d_pln": 434297.0,
-      "close": 2.06,
+      "ticker": "VGO",
+      "name": "VGO",
+      "momentum": 11.2,
+      "median_turnover_20d_pln": 529942.0,
+      "close": 556.0,
       "conv1": 0.0,
       "sent1": 50.0,
       "posts365": 0,
@@ -1977,22 +2026,22 @@
       "espi_count_45d": 3,
       "espi_recent": [
         {
-          "date": "2026-12-14",
-          "title": "Rejestracja zmian Statutu Stalexport Autostrady S.A. (obniżenie kapitału zakładowego)",
-          "sentiment": 0,
-          "category": "formalny"
-        },
-        {
-          "date": "2026-11-18",
-          "title": "Uchwała o zamiarze przeprowadzenia procedury zwolnień grupowych w Stalexport Autostrada Małopolska S.A., spółce zależnej",
-          "sentiment": 0,
-          "category": "inne"
-        },
-        {
-          "date": "2026-11-12",
-          "title": "Wyniki finansowe QSr 3/2026",
+          "date": "2026-11-27",
+          "title": "Wyniki finansowe QS 3/2026",
           "sentiment": 0,
           "category": "wyniki"
+        },
+        {
+          "date": "2026-11-27",
+          "title": "Wyniki finansowe Q 3/2026",
+          "sentiment": 0,
+          "category": "wyniki"
+        },
+        {
+          "date": "2026-11-27",
+          "title": "Zmiana Przewodniczącego Komitetu Audytu Rady Nadzorczej",
+          "sentiment": 0,
+          "category": "inne"
         }
       ],
       "recommendations_recent": [],
@@ -2004,11 +2053,85 @@
       "v3_score_hard_only": 60.0
     },
     {
+      "ticker": "LPP",
+      "name": "LPP",
+      "momentum": 30.77,
+      "median_turnover_20d_pln": 95828940.0,
+      "close": 31620.0,
+      "conv1": 83.8,
+      "sent1": 58.0,
+      "posts365": 74,
+      "conv2": 61.7,
+      "sent2": 53.0,
+      "uniq90": 12,
+      "ok2": true,
+      "p2_hard_signals": 56.84,
+      "p3_risk_flow": 57.6,
+      "espi_score_raw": 0.0,
+      "broker_score_raw": 0.684,
+      "insider_score_raw": 0.0,
+      "knf_short_pct": 0.81,
+      "whale_acc": false,
+      "whale_dist": false,
+      "espi_red_flags": [],
+      "espi_count_45d": 3,
+      "espi_recent": [
+        {
+          "date": "2026-12-03",
+          "title": "Wyniki finansowe QSr 3/2026",
+          "sentiment": 0,
+          "category": "wyniki"
+        },
+        {
+          "date": "2026-11-24",
+          "title": "Informacja o transakcjach na akcjach emitenta",
+          "sentiment": 0,
+          "category": "formalny"
+        },
+        {
+          "date": "2026-11-05",
+          "title": "Wybrane wstępne dane operacyjne za III kwartał oraz narastająco za 3 kwartały 2026 roku",
+          "sentiment": 0,
+          "category": "wyniki"
+        }
+      ],
+      "recommendations_recent": [
+        {
+          "date": "2026-11-29",
+          "rating": "Kupuj",
+          "upside_pct": -1.64,
+          "institution": "DM BOŚ SA"
+        }
+      ],
+      "insider_events": [],
+      "p1_vet": 45.45,
+      "p1_core": 33.33,
+      "v3_score_vet": 50.65,
+      "v3_score_core": 43.99,
+      "v3_score_hard_only": 57.03,
+      "dual_veto": {
+        "vetoed": false,
+        "source": "forum_ollama",
+        "status": "rejected",
+        "reason": "nie opisuje realnego ryzyka",
+        "detail": {
+          "model": "llama3.1:8b",
+          "prompt_sha256": "7a5363320304e55c6984061a91956dd7b2fa2f1372e3d3f62fde659b91703147",
+          "created_at": "2026-12-17T20:41:11Z",
+          "rf_hits_count": 1,
+          "status": "rejected",
+          "is_genuine_red_flag": false,
+          "reason": "nie opisuje realnego ryzyka",
+          "raw_response": "{\"is_genuine_red_flag\": false, \"reason\": \"nie opisuje realnego ryzyka\"}"
+        }
+      }
+    },
+    {
       "ticker": "CMP",
       "name": "CMP",
-      "momentum": 31.13,
-      "median_turnover_20d_pln": 1095549.0,
-      "close": 123.0,
+      "momentum": 26.82,
+      "median_turnover_20d_pln": 1267205.0,
+      "close": 122.0,
       "conv1": 0.0,
       "sent1": 50.0,
       "posts365": 0,
@@ -2016,13 +2139,13 @@
       "sent2": 50.0,
       "uniq90": 0,
       "ok2": false,
-      "p2_hard_signals": 43.99,
-      "p3_risk_flow": 100.0,
-      "espi_score_raw": -0.673,
-      "broker_score_raw": -0.18,
+      "p2_hard_signals": 44.2,
+      "p3_risk_flow": 90.0,
+      "espi_score_raw": -0.651,
+      "broker_score_raw": -0.173,
       "insider_score_raw": 0.0,
       "knf_short_pct": 0.0,
-      "whale_acc": true,
+      "whale_acc": false,
       "whale_dist": false,
       "espi_red_flags": [],
       "espi_count_45d": 9,
@@ -2062,13 +2185,13 @@
         {
           "date": "2026-11-29",
           "rating": "Trzymaj",
-          "upside_pct": -17.07,
+          "upside_pct": -16.39,
           "institution": "DM BOŚ SA"
         },
         {
           "date": "2026-09-08",
           "rating": "Trzymaj",
-          "upside_pct": -20.33,
+          "upside_pct": -19.67,
           "institution": "DM BOŚ SA"
         }
       ],
@@ -2077,100 +2200,26 @@
       "p1_core": null,
       "v3_score_vet": null,
       "v3_score_core": null,
-      "v3_score_hard_only": 57.99
-    },
-    {
-      "ticker": "LPP",
-      "name": "LPP",
-      "momentum": 33.88,
-      "median_turnover_20d_pln": 95828940.0,
-      "close": 31060.0,
-      "conv1": 83.8,
-      "sent1": 58.0,
-      "posts365": 74,
-      "conv2": 61.7,
-      "sent2": 53.0,
-      "uniq90": 13,
-      "ok2": true,
-      "p2_hard_signals": 57.01,
-      "p3_risk_flow": 59.6,
-      "espi_score_raw": 0.0,
-      "broker_score_raw": 0.701,
-      "insider_score_raw": 0.0,
-      "knf_short_pct": 0.76,
-      "whale_acc": false,
-      "whale_dist": false,
-      "espi_red_flags": [],
-      "espi_count_45d": 3,
-      "espi_recent": [
-        {
-          "date": "2026-12-03",
-          "title": "Wyniki finansowe QSr 3/2026",
-          "sentiment": 0,
-          "category": "wyniki"
-        },
-        {
-          "date": "2026-11-24",
-          "title": "Informacja o transakcjach na akcjach emitenta",
-          "sentiment": 0,
-          "category": "formalny"
-        },
-        {
-          "date": "2026-11-05",
-          "title": "Wybrane wstępne dane operacyjne za III kwartał oraz narastająco za 3 kwartały 2026 roku",
-          "sentiment": 0,
-          "category": "wyniki"
-        }
-      ],
-      "recommendations_recent": [
-        {
-          "date": "2026-11-29",
-          "rating": "Kupuj",
-          "upside_pct": 0.13,
-          "institution": "DM BOŚ SA"
-        }
-      ],
-      "insider_events": [],
-      "p1_vet": 45.45,
-      "p1_core": 36.36,
-      "v3_score_vet": 50.91,
-      "v3_score_core": 45.91,
-      "v3_score_hard_only": 57.66,
-      "dual_veto": {
-        "vetoed": false,
-        "source": "forum_ollama",
-        "status": "rejected",
-        "reason": "nie opisuje realnego ryzyka",
-        "detail": {
-          "model": "llama3.1:8b",
-          "prompt_sha256": "7a5363320304e55c6984061a91956dd7b2fa2f1372e3d3f62fde659b91703147",
-          "created_at": "2026-12-16T20:40:39Z",
-          "rf_hits_count": 1,
-          "status": "rejected",
-          "is_genuine_red_flag": false,
-          "reason": "nie opisuje realnego ryzyka",
-          "raw_response": "{\"is_genuine_red_flag\": false, \"reason\": \"nie opisuje realnego ryzyka\"}"
-        }
-      }
+      "v3_score_hard_only": 55.65
     },
     {
       "ticker": "BFT",
       "name": "BFT",
-      "momentum": 32.17,
-      "median_turnover_20d_pln": 73074570.0,
-      "close": 6800.0,
+      "momentum": 34.15,
+      "median_turnover_20d_pln": 78126810.0,
+      "close": 6875.0,
       "conv1": 99.0,
-      "sent1": 86.8,
-      "posts365": 66,
+      "sent1": 86.9,
+      "posts365": 65,
       "conv2": 68.3,
       "sent2": 59.0,
       "uniq90": 18,
       "ok2": true,
-      "p2_hard_signals": 39.58,
+      "p2_hard_signals": 41.89,
       "p3_risk_flow": 90.0,
-      "espi_score_raw": -2.025,
-      "broker_score_raw": -0.176,
-      "insider_score_raw": 1.0,
+      "espi_score_raw": -1.96,
+      "broker_score_raw": -0.186,
+      "insider_score_raw": 1.5,
       "knf_short_pct": 0.0,
       "whale_acc": false,
       "whale_dist": false,
@@ -2212,7 +2261,7 @@
         {
           "date": "2026-11-29",
           "rating": "Trzymaj",
-          "upside_pct": -17.65,
+          "upside_pct": -18.55,
           "institution": "DM BOŚ SA"
         }
       ],
@@ -2222,13 +2271,19 @@
           "kind": "art19",
           "delta": 1.0,
           "label": "🟢 KUPNO / NABYCIE"
+        },
+        {
+          "date": "2026-12-15",
+          "kind": "art69",
+          "delta": 0.5,
+          "label": "🟢 ZWIĘKSZENIE (>5%)"
         }
       ],
       "p1_vet": 100.0,
-      "p1_core": 54.55,
-      "v3_score_vet": 77.85,
-      "v3_score_core": 52.86,
-      "v3_score_hard_only": 52.19,
+      "p1_core": 55.56,
+      "v3_score_vet": 78.66,
+      "v3_score_core": 54.22,
+      "v3_score_hard_only": 53.92,
       "dual_veto": {
         "vetoed": false,
         "source": "none",
@@ -2239,9 +2294,9 @@
     {
       "ticker": "MDV",
       "name": "MDV",
-      "momentum": 27.29,
-      "median_turnover_20d_pln": 65743290.0,
-      "close": 109.95,
+      "momentum": 18.86,
+      "median_turnover_20d_pln": 63963520.0,
+      "close": 110.9,
       "conv1": 0.0,
       "sent1": 50.0,
       "posts365": 0,
@@ -2249,12 +2304,12 @@
       "sent2": 50.0,
       "uniq90": 0,
       "ok2": false,
-      "p2_hard_signals": 64.64,
+      "p2_hard_signals": 64.49,
       "p3_risk_flow": 0.0,
-      "espi_score_raw": 0.743,
+      "espi_score_raw": 0.719,
       "broker_score_raw": 1.0,
       "insider_score_raw": 0.0,
-      "knf_short_pct": 5.39,
+      "knf_short_pct": 5.33,
       "whale_acc": false,
       "whale_dist": false,
       "espi_red_flags": [],
@@ -2289,7 +2344,7 @@
         {
           "date": "2026-11-29",
           "rating": "Kupuj",
-          "upside_pct": 51.52,
+          "upside_pct": 50.23,
           "institution": "DM BOŚ SA"
         }
       ],
@@ -2298,7 +2353,7 @@
       "p1_core": null,
       "v3_score_vet": null,
       "v3_score_core": null,
-      "v3_score_hard_only": 48.48
+      "v3_score_hard_only": 48.37
     }
   ]
 }

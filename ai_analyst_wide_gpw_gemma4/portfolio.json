@@ -1,10 +1,10 @@
 {
   "schema": "ai_analyst_wide_gpw_gemma4_shadow_v1",
   "spec_version": "ai_wide_gpw_gemma4_v1.0",
-  "updated": "20261216",
+  "updated": "20261217",
   "anchor_date": "20261216",
-  "screened_liquid_count": 163,
-  "screened_sma200_count": 71,
+  "screened_liquid_count": 165,
+  "screened_sma200_count": 74,
   "cost_levels_reported_pct": {
     "c015": 0.15,
     "c050": 0.5
@@ -15,76 +15,101 @@
       "review_frequency": "monthly",
       "mode": "ai_wide_gpw",
       "live_track_start_signal": "20261216",
-      "live_track_start_exec": null,
-      "as_of": "20261216",
-      "current_holdings": [],
-      "pending_order": {
-        "signal_date": "20261216",
-        "signal_source": "20261216",
-        "target": [
-          "WAS",
-          "1AT",
-          "MBR"
-        ],
-        "kept_by_buffer": [],
-        "top_buf_at_signal": [
-          "WAS",
-          "1AT",
-          "MBR",
-          "CLD",
-          "SGN"
-        ],
-        "signal_flags": [
-          "next_session_guessed"
-        ],
-        "rf_checks": [
-          {
-            "ticker": "WAS",
-            "verdict": {
-              "vetoed": false,
-              "source": "gemma4:e4b",
-              "verdict": "SILNE KUPUJ",
-              "thesis": "Spółka wykazuje silne fundamenty wzrostowe, co potwierdza wzrost przychodów o 83.1% RR i wzrost zysku o 233.3% RR, przy jednoczesnej atrakcyjnej wycenie (Trailing PE 10.41)."
-            }
-          },
-          {
-            "ticker": "1AT",
-            "verdict": {
-              "vetoed": false,
-              "source": "gemma4:e4b",
-              "verdict": "SILNE KUPUJ",
-              "thesis": "Spółka wykazuje silny wzrost przychodów (97.2% RR) i zysku (101.8% RR) przy atrakcyjnej wycenie (Trailing PE 6.8) oraz wysokiej rentowności (ROE 23.19%)."
-            }
-          },
-          {
-            "ticker": "MBR",
-            "verdict": {
-              "vetoed": false,
-              "source": "gemma4:e4b",
-              "verdict": "SILNE KUPUJ",
-              "thesis": "Spółka wykazuje silne fundamenty wzrostowe, co potwierdza 80.8% wzrost przychodów RR, przy jednoczesnym utrzymaniu wysokiej rentowności (ROE 54.27%). Wycena jest atrakcyjna, z trailing PE na poziomie 13.56."
-            }
-          }
-        ]
-      },
+      "live_track_start_exec": "20261217",
+      "as_of": "20261217",
+      "current_holdings": [
+        "WAS",
+        "1AT",
+        "MBR"
+      ],
+      "pending_order": null,
       "next_review_signal_date": "20261230",
       "cumulative_gross_return_pct": 0.0,
-      "cumulative_net_return_pct": 0.0,
+      "cumulative_net_return_pct": -0.5,
       "net_return_pct_by_cost": {
         "c015": {
-          "mtm": 0.0,
-          "liquidation": 0.0
+          "mtm": -0.15,
+          "liquidation": -0.3
         },
         "c050": {
-          "mtm": 0.0,
-          "liquidation": 0.0
+          "mtm": -0.5,
+          "liquidation": -1.0
         }
       },
-      "wig_return_pct": null,
-      "excess_net_vs_wig_pp": null,
-      "total_trades": 0,
+      "wig_return_pct": 0.0,
+      "excess_net_vs_wig_pp": -0.5,
+      "total_trades": 3,
       "reviews": 1,
-      "rebalance_history": [],
+      "rebalance_history": [
+        {
+          "signal_date": "20261216",
+          "signal_source": "20261216",
+          "target": [
+            "WAS",
+            "1AT",
+            "MBR"
+          ],
+          "kept_by_buffer": [],
+          "top_buf_at_signal": [
+            "WAS",
+            "1AT",
+            "MBR",
+            "CLD",
+            "SGN"
+          ],
+          "signal_flags": [
+            "next_session_guessed"
+          ],
+          "rf_checks": [
+            {
+              "ticker": "WAS",
+              "verdict": {
+                "vetoed": false,
+                "source": "gemma4:e4b",
+                "verdict": "SILNE KUPUJ",
+                "thesis": "Spółka wykazuje silne fundamenty wzrostowe, co potwierdza wzrost przychodów o 83.1% RR i wzrost zysku o 233.3% RR, przy jednoczesnej atrakcyjnej wycenie (Trailing PE 10.41)."
+              }
+            },
+            {
+              "ticker": "1AT",
+              "verdict": {
+                "vetoed": false,
+                "source": "gemma4:e4b",
+                "verdict": "SILNE KUPUJ",
+                "thesis": "Spółka wykazuje silny wzrost przychodów (97.2% RR) i zysku (101.8% RR) przy atrakcyjnej wycenie (Trailing PE 6.8) oraz wysokiej rentowności (ROE 23.19%)."
+              }
+            },
+            {
+              "ticker": "MBR",
+              "verdict": {
+                "vetoed": false,
+                "source": "gemma4:e4b",
+                "verdict": "SILNE KUPUJ",
+                "thesis": "Spółka wykazuje silne fundamenty wzrostowe, co potwierdza 80.8% wzrost przychodów RR, przy jednoczesnym utrzymaniu wysokiej rentowności (ROE 54.27%). Wycena jest atrakcyjna, z trailing PE na poziomie 13.56."
+              }
+            }
+          ],
+          "exec_date": "20261217",
+          "previous_holdings": [],
+          "new_holdings": [
+            "WAS",
+            "1AT",
+            "MBR"
+          ],
+          "sold": [],
+          "bought": [
+            "WAS",
+            "1AT",
+            "MBR"
+          ],
+          "exec_prices": {
+            "WAS": 12.7,
+            "1AT": 64.1,
+            "MBR": 478.5
+          },
+          "exec_flags": {}
+        }
+      ],
       "data_quality_flags": {
         "holdings": {},
         "wig": []
@@ -92,7 +117,7 @@
     }
   },
   "ex_ante_daily_candidates_as_of": {
-    "signal_date": "20261216",
+    "signal_date": "20261217",
     "top3_picks": [
       "WAS",
       "1AT",
