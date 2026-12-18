@@ -1,0 +1,29 @@
+{
+  "spec_version": "quant_pit_top10_v1.0",
+  "trained_for_year": 2026,
+  "trained_as_of": "20261217",
+  "trained_utc": "2026-12-18T14:28:25Z",
+  "train_months": 125,
+  "train_samples": 15057,
+  "train_span": "201501..202607",
+  "features": [
+    "dist_52w_high",
+    "ebit_yoy_q",
+    "np_yoy_q",
+    "fcf_to_assets",
+    "fcf_yield",
+    "mom_6m",
+    "roe_ttm"
+  ],
+  "weights": {
+    "dist_52w_high": 0.074666,
+    "ebit_yoy_q": 0.020386,
+    "np_yoy_q": 0.015526,
+    "fcf_to_assets": 0.018921,
+    "fcf_yield": 0.01772,
+    "mom_6m": 0.018738,
+    "roe_ttm": 0.014236
+  },
+  "bias": 0.0,
+  "spec_sha256": "2eb0bc6338c6e165f18c1a52f8883138cc3227dc36e50791ef18bd1bf6fda5d5"
+}
