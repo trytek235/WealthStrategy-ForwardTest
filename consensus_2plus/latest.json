@@ -1,11 +1,11 @@
 {
   "schema": "consensus_2plus_ex_ante_v1",
   "spec_version": "consensus_2plus_v1.0",
-  "updated_utc": "2026-12-18T14:51:24Z",
-  "signal_date": "20261217",
+  "updated_utc": "2026-12-18T20:46:26Z",
+  "signal_date": "20261218",
   "anchor_date": "20261217",
-  "wig_close": 153577.0469,
-  "last_entry_hash": "166f356600494bfe6995d7c021cdabc48f97fddddcdc17dec94535f18553b7c6",
+  "wig_close": 154537.8438,
+  "last_entry_hash": "264ccf56fde1a3b7aca5ecacae82bc52b4fe34869d57fbc427f6fdac35c9a5b1",
   "sources": {
     "QUALITY_MOM_TOP10": [
       "WAS",
@@ -14,8 +14,8 @@
       "MBR",
       "ASB",
       "ALE",
-      "DIG",
       "BFT",
+      "DIG",
       "IMS",
       "ZAB"
     ],
@@ -23,13 +23,13 @@
       "WAS",
       "MBR",
       "1AT",
-      "IMS",
-      "HUG",
       "LPP",
-      "OPN",
-      "GPP",
+      "ARH",
+      "IMS",
+      "ACP",
       "CLD",
-      "ACP"
+      "HUG",
+      "GPP"
     ],
     "BOS_TOP8": [
       "PKO",

@@ -1,7 +1,7 @@
 {
   "schema": "consensus_2plus_ex_ante_v1",
   "spec_version": "consensus_2plus_v1.0",
-  "updated": "20261217",
+  "updated": "20261218",
   "anchor_date": "20261217",
   "cost_one_way_pct": 0.5,
   "cap_weight_pct": 25.0,
@@ -10,71 +10,119 @@
       "registration_type": "EX_ANTE",
       "review_frequency": "monthly",
       "live_track_start_signal": "20261217",
-      "live_track_start_exec": null,
-      "as_of": "20261217",
-      "current_holdings": [],
-      "pending_order": {
-        "signal_date": "20261217",
-        "target": [
-          "CLD",
-          "IMS",
-          "LPP",
-          "MBR",
-          "WAS"
-        ],
-        "bought": [
-          "CLD",
-          "IMS",
-          "LPP",
-          "MBR",
-          "WAS"
-        ],
-        "sold": [],
-        "reason": "genesis_ex_ante"
-      },
+      "live_track_start_exec": "20261218",
+      "as_of": "20261218",
+      "current_holdings": [
+        "CLD",
+        "IMS",
+        "LPP",
+        "MBR",
+        "WAS"
+      ],
+      "pending_order": null,
       "next_review_signal_date": "20261230",
-      "cumulative_gross_return_pct": null,
-      "cumulative_net_return_pct": null,
-      "wig_return_pct": null,
-      "rebalance_history": [],
-      "equity_curve": []
+      "cumulative_gross_return_pct": 0.0,
+      "cumulative_net_return_pct": -0.5,
+      "wig_return_pct": 0.0,
+      "rebalance_history": [
+        {
+          "signal_date": "20261217",
+          "exec_date": "20261218",
+          "previous_holdings": [],
+          "new_holdings": [
+            "CLD",
+            "IMS",
+            "LPP",
+            "MBR",
+            "WAS"
+          ],
+          "sold": [],
+          "bought": [
+            "CLD",
+            "IMS",
+            "LPP",
+            "MBR",
+            "WAS"
+          ],
+          "exec_prices": {
+            "WAS": 13.5,
+            "MBR": 476.5,
+            "CLD": 128.5,
+            "LPP": 31920.0,
+            "IMS": 3.8
+          },
+          "reason": "genesis_ex_ante"
+        }
+      ],
+      "equity_curve": [
+        [
+          "2026-12-18",
+          -0.5
+        ]
+      ]
     },
     "CONS_2_OF_3_BOS8_QM_CLEAN7_CAP25": {
       "registration_type": "EX_ANTE",
       "review_frequency": "monthly",
       "live_track_start_signal": "20261217",
-      "live_track_start_exec": null,
-      "as_of": "20261217",
-      "current_holdings": [],
-      "pending_order": {
-        "signal_date": "20261217",
-        "target": [
-          "ASB",
-          "CLD",
-          "GPP",
-          "IMS",
-          "LPP",
-          "MBR",
-          "WAS"
-        ],
-        "bought": [
-          "ASB",
-          "CLD",
-          "GPP",
-          "IMS",
-          "LPP",
-          "MBR",
-          "WAS"
-        ],
-        "sold": [],
-        "reason": "genesis_ex_ante"
-      },
+      "live_track_start_exec": "20261218",
+      "as_of": "20261218",
+      "current_holdings": [
+        "ASB",
+        "CLD",
+        "GPP",
+        "IMS",
+        "LPP",
+        "MBR",
+        "WAS"
+      ],
+      "pending_order": null,
       "next_review_signal_date": "20261230",
-      "cumulative_gross_return_pct": null,
-      "cumulative_net_return_pct": null,
-      "wig_return_pct": null,
-      "rebalance_history": [],
-      "equity_curve": []
+      "cumulative_gross_return_pct": 0.0,
+      "cumulative_net_return_pct": -0.5,
+      "wig_return_pct": 0.0,
+      "rebalance_history": [
+        {
+          "signal_date": "20261217",
+          "exec_date": "20261218",
+          "previous_holdings": [],
+          "new_holdings": [
+            "ASB",
+            "CLD",
+            "GPP",
+            "IMS",
+            "LPP",
+            "MBR",
+            "WAS"
+          ],
+          "sold": [],
+          "bought": [
+            "ASB",
+            "CLD",
+            "GPP",
+            "IMS",
+            "LPP",
+            "MBR",
+            "WAS"
+          ],
+          "exec_prices": {
+            "WAS": 13.5,
+            "GPP": 59.1,
+            "MBR": 476.5,
+            "CLD": 128.5,
+            "LPP": 31920.0,
+            "IMS": 3.8,
+            "ASB": 162.1
+          },
+          "reason": "genesis_ex_ante"
+        }
+      ],
+      "equity_curve": [
+        [
+          "2026-12-18",
+          -0.5
+        ]
+      ]
     }
   }
 }
