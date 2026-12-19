@@ -1,7 +1,7 @@
 {
   "schema": "quant_pit_top10_ex_ante_v1",
   "spec_version": "quant_pit_top10_v1.0",
-  "updated_utc": "2026-12-18T20:46:11Z",
+  "updated_utc": "2026-12-19T20:42:28Z",
   "signal_date": "20261218",
   "anchor_date": "20261217",
   "wig_close": 154537.8438,

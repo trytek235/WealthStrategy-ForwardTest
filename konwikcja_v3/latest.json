@@ -1,7 +1,7 @@
 {
   "schema": "konwikcja_v3_shadow_v1",
   "spec_version": "v3.0",
-  "updated_utc": "2026-12-18T20:40:07Z",
+  "updated_utc": "2026-12-19T20:39:36Z",
   "signal_date": "20261218",
   "anchor_date": "20261124",
   "wig_close": 154537.8438,
@@ -10,14 +10,14 @@
     "as_of": "20261218",
     "pool_size": 30,
     "mapped_bankier_count": 30,
-    "espi_items_45d": 196,
-    "espi_archived_added": 19,
+    "espi_items_45d": 200,
+    "espi_archived_added": 10,
     "rek_items_120d": 33,
     "rek_archived_added": 0,
     "knf_shorts_total": 31,
     "bos_mentions_count": 0,
-    "ollama_calls_made": 9,
-    "ollama_cache_hits": 177,
+    "ollama_calls_made": 0,
+    "ollama_cache_hits": 190,
     "ollama_errors": 1
   },
   "top3_vet_full": [
@@ -347,6 +347,12 @@
       ],
       "insider_events": [
         {
+          "date": "2026-12-18",
+          "kind": "art19",
+          "delta": 1.0,
+          "label": "🟢 KUPNO / NABYCIE"
+        },
+        {
           "date": "2026-12-17",
           "kind": "art19",
           "delta": 1.0,
@@ -366,6 +372,18 @@
         },
         {
           "date": "2026-12-14",
+          "kind": "art19",
+          "delta": 1.0,
+          "label": "🟢 KUPNO / NABYCIE"
+        },
+        {
+          "date": "2026-12-11",
+          "kind": "art19",
+          "delta": 1.0,
+          "label": "🟢 KUPNO / NABYCIE"
+        },
+        {
+          "date": "2026-12-10",
           "kind": "art19",
           "delta": 1.0,
           "label": "🟢 KUPNO / NABYCIE"
@@ -1575,8 +1593,33 @@
       "whale_acc": false,
       "whale_dist": false,
       "espi_red_flags": [],
-      "espi_count_45d": 0,
-      "espi_recent": [],
+      "espi_count_45d": 4,
+      "espi_recent": [
+        {
+          "date": "2026-12-02",
+          "title": "Nabycie przez Mo-BRUK S.A. 5% udziałów w EL-KAJO sp. z o.o.",
+          "sentiment": 0,
+          "category": "inne"
+        },
+        {
+          "date": "2026-11-25",
+          "title": "Przyjęcie przez Fundację Rodzinną DOTS „Opcji Put” dotyczącej 5% udziałów w EL-KAJO Sp. z o.o.",
+          "sentiment": 0,
+          "category": "inne"
+        },
+        {
+          "date": "2026-11-25",
+          "title": "Ustanowienie zastawu rejestrowego",
+          "sentiment": 0,
+          "category": "formalny"
+        },
+        {
+          "date": "2026-11-19",
+          "title": "Wyniki finansowe QSr 3/2026",
+          "sentiment": 0,
+          "category": "formalny"
+        }
+      ],
       "recommendations_recent": [
         {
           "date": "2026-08-31",
@@ -2005,7 +2048,7 @@
         "detail": {
           "model": "llama3.1:8b",
           "prompt_sha256": "7a5363320304e55c6984061a91956dd7b2fa2f1372e3d3f62fde659b91703147",
-          "created_at": "2026-12-18T20:40:04Z",
+          "created_at": "2026-12-19T20:39:17Z",
           "rf_hits_count": 1,
           "status": "rejected",
           "is_genuine_red_flag": false,

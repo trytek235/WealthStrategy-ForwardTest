@@ -1,7 +1,7 @@
 {
   "schema": "ai_analyst_wide_gpw_shadow_v1",
   "spec_version": "ai_wide_gpw_v1.0",
-  "updated_utc": "2026-12-18T20:43:22Z",
+  "updated_utc": "2026-12-19T20:41:02Z",
   "signal_date": "20261218",
   "anchor_date": "20261203",
   "wig_close": 154537.8438,
@@ -10,7 +10,7 @@
   "screened_liquid_count": 165,
   "screened_sma200_count": 81,
   "yf_fundamentals_ok": 81,
-  "llm_calls_made": 1,
+  "llm_calls_made": 0,
   "top3_picks": [
     {
       "ticker": "WAS",
@@ -653,14 +653,14 @@
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
-      "thesis": "Spółka prezentuje wybitną efektywność operacyjną z marżą netto na poziomie 26,84% i ROE wynoszącym 54,27%, przy jednoczesnym silnym momentum wzrostowym (+17,65% w ciągu 90 dni). Wycena na forward PE 14,46x wydaje się rozsądna w kontekście tak wysokiej rentowności, mimo umiarkowanego poziomu zadłużenia (75,6%).",
+      "thesis": "Spółka prezentuje wyjątkowo wysokie rentowność (ROE 54.27%) i dynamiczny wzrost przychodów (+80.8% r/r), co sugeruje silną pozycję rynkową w segmencie zarządzania odpadami. Wycena na poziomie P/E 13.56 wydaje się atrakcyjna w kontekście tak wysokiej generacji zysków, mimo umiarkowanej płynności (FCF 62.9 mln PLN).",
       "bull_points": [
-        "Ekstremalnie wysoka efektywność generująca ROE na poziomie 54,27% przy marży netto 26,84%.",
-        "Silny momentum cenowy (+17,65% w ciągu ostatnich 90 dni) i dodatni przepływ pieniężny z operacji (OCF 150,95 mln PLN)."
+        "Ekstremalnie wysoka rentowność własna (ROE 54.27%) i marża operacyjna na poziomie 37.31%.",
+        "Bardzo silny wzrost przychodów o 80.8% rok do roku, co wskazuje na ekspansję biznesową."
       ],
       "bear_points": [
-        "Wysoki poziom zadłużenia netto do kapitału wynoszący 75,6%, co zwiększa wrażliwość na zmiany stóp procentowych.",
-        "Brak danych o wzroście zysku rok do roku (null), co sugeruje niestabilność lub brak raportowania tego konkretnego wskaźnika w ostatnim kwartale."
+        "Wysoki poziom zadłużenia netto (75.6% kapitału) oraz brak danych o wzroście zysku r/r (null), co sugeruje potencjalne niestabilność w marżowości.",
+        "Niska stopa dywidendy (3.41%) i umiarkowana wolna gotówka (62.9 mln PLN) w kontekście dużej kapitalizacji."
       ],
       "llm_fallback": false,
       "momentum": 26.23,

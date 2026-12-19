@@ -1,7 +1,7 @@
 {
   "schema": "ai_analyst_wide_gpw_gemma4_shadow_v1",
   "spec_version": "ai_wide_gpw_gemma4_v1.0",
-  "updated_utc": "2026-12-18T20:44:30Z",
+  "updated_utc": "2026-12-19T20:41:36Z",
   "signal_date": "20261218",
   "anchor_date": "20261216",
   "wig_close": 154537.8438,
@@ -10,7 +10,7 @@
   "screened_liquid_count": 165,
   "screened_sma200_count": 81,
   "yf_fundamentals_ok": 81,
-  "llm_calls_made": 6,
+  "llm_calls_made": 1,
   "top3_picks": [
     {
       "ticker": "WAS",
@@ -93,14 +93,14 @@
       "ai_score": 88,
       "verdict": "SILNE KUPUJ",
       "red_flag_veto": false,
-      "thesis": "Spółka wykazuje silne fundamenty wzrostowe, co potwierdza wzrost przychodów o 80.8% RR oraz wysoką rentowność (ROE 54.27%). Obecna wycena (Trailing PE 13.56) wydaje się atrakcyjna w kontekście potencjału wzrostu.",
+      "thesis": "MBR wykazuje silne fundamenty wzrostowe, co potwierdza 80.8% wzrost przychodów RR, przy jednoczesnym utrzymaniu wysokiej rentowności (Marża Operacyjna 37.31%). Wycena jest atrakcyjna, z Trailing PE na poziomie 13.56.",
       "bull_points": [
-        "Wysoki wzrost przychodów RR na poziomie 80.8%",
-        "Bardzo wysoka rentowność kapitału własnego (ROE) wynosząca 54.27%"
+        "Wysoki wzrost przychodów RR na poziomie 80.8% oraz ROE na poziomie 54.27%.",
+        "Atrakcyjna wycena z Trailing PE wynoszącym 13.56 oraz wysoka marża operacyjna (37.31%)."
       ],
       "bear_points": [
-        "Wskaźnik zadłużenia do kapitału (D/E) na poziomie 75.6%",
-        "Brak danych o wzroście zysku RR (null)"
+        "Wskaźnik Dług/Kapitał na poziomie 75.6% wskazuje na znaczące zadłużenie.",
+        "Brak danych o wzroście zysku RR (null) utrudnia pełną ocenę dynamiki zysku."
       ],
       "llm_fallback": false,
       "momentum": 26.23,
@@ -206,14 +206,14 @@
       "ai_score": 88,
       "verdict": "SILNE KUPUJ",
       "red_flag_veto": false,
-      "thesis": "Spółka wykazuje silne fundamenty wzrostowe, co potwierdza wzrost przychodów o 80.8% RR oraz wysoką rentowność (ROE 54.27%). Obecna wycena (Trailing PE 13.56) wydaje się atrakcyjna w kontekście potencjału wzrostu.",
+      "thesis": "MBR wykazuje silne fundamenty wzrostowe, co potwierdza 80.8% wzrost przychodów RR, przy jednoczesnym utrzymaniu wysokiej rentowności (Marża Operacyjna 37.31%). Wycena jest atrakcyjna, z Trailing PE na poziomie 13.56.",
       "bull_points": [
-        "Wysoki wzrost przychodów RR na poziomie 80.8%",
-        "Bardzo wysoka rentowność kapitału własnego (ROE) wynosząca 54.27%"
+        "Wysoki wzrost przychodów RR na poziomie 80.8% oraz ROE na poziomie 54.27%.",
+        "Atrakcyjna wycena z Trailing PE wynoszącym 13.56 oraz wysoka marża operacyjna (37.31%)."
       ],
       "bear_points": [
-        "Wskaźnik zadłużenia do kapitału (D/E) na poziomie 75.6%",
-        "Brak danych o wzroście zysku RR (null)"
+        "Wskaźnik Dług/Kapitał na poziomie 75.6% wskazuje na znaczące zadłużenie.",
+        "Brak danych o wzroście zysku RR (null) utrudnia pełną ocenę dynamiki zysku."
       ],
       "llm_fallback": false,
       "momentum": 26.23,
@@ -394,14 +394,14 @@
       "ai_score": 88,
       "verdict": "SILNE KUPUJ",
       "red_flag_veto": false,
-      "thesis": "Spółka wykazuje silne fundamenty wzrostowe, co potwierdza wzrost przychodów o 80.8% RR oraz wysoką rentowność (ROE 54.27%). Obecna wycena (Trailing PE 13.56) wydaje się atrakcyjna w kontekście potencjału wzrostu.",
+      "thesis": "MBR wykazuje silne fundamenty wzrostowe, co potwierdza 80.8% wzrost przychodów RR, przy jednoczesnym utrzymaniu wysokiej rentowności (Marża Operacyjna 37.31%). Wycena jest atrakcyjna, z Trailing PE na poziomie 13.56.",
       "bull_points": [
-        "Wysoki wzrost przychodów RR na poziomie 80.8%",
-        "Bardzo wysoka rentowność kapitału własnego (ROE) wynosząca 54.27%"
+        "Wysoki wzrost przychodów RR na poziomie 80.8% oraz ROE na poziomie 54.27%.",
+        "Atrakcyjna wycena z Trailing PE wynoszącym 13.56 oraz wysoka marża operacyjna (37.31%)."
       ],
       "bear_points": [
-        "Wskaźnik zadłużenia do kapitału (D/E) na poziomie 75.6%",
-        "Brak danych o wzroście zysku RR (null)"
+        "Wskaźnik Dług/Kapitał na poziomie 75.6% wskazuje na znaczące zadłużenie.",
+        "Brak danych o wzroście zysku RR (null) utrudnia pełną ocenę dynamiki zysku."
       ],
       "llm_fallback": false,
       "momentum": 26.23,
