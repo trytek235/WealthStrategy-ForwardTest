@@ -1,14 +1,14 @@
 {
   "schema": "ai_fundamental_analyst_shadow_v1",
   "spec_version": "ai_analyst_v1.0",
-  "updated_utc": "2026-12-19T20:40:47Z",
+  "updated_utc": "2026-12-20T20:40:35Z",
   "signal_date": "20261218",
   "anchor_date": "20261203",
   "wig_close": 154537.8438,
   "model": "qwen3.5:9b",
   "last_entry_hash": "ea5b83c9104e9903f8e54f444370b0adc55fd414c85f572c9511e845f9a1c618",
   "yf_fundamentals_ok": 30,
-  "llm_calls_made": 1,
+  "llm_calls_made": 0,
   "top3_picks": [
     {
       "ticker": "WAS",

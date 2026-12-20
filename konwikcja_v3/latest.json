@@ -1,7 +1,7 @@
 {
   "schema": "konwikcja_v3_shadow_v1",
   "spec_version": "v3.0",
-  "updated_utc": "2026-12-19T20:39:36Z",
+  "updated_utc": "2026-12-20T20:39:51Z",
   "signal_date": "20261218",
   "anchor_date": "20261124",
   "wig_close": 154537.8438,
@@ -11,7 +11,7 @@
     "pool_size": 30,
     "mapped_bankier_count": 30,
     "espi_items_45d": 200,
-    "espi_archived_added": 10,
+    "espi_archived_added": 0,
     "rek_items_120d": 33,
     "rek_archived_added": 0,
     "knf_shorts_total": 31,
@@ -2048,7 +2048,7 @@
         "detail": {
           "model": "llama3.1:8b",
           "prompt_sha256": "7a5363320304e55c6984061a91956dd7b2fa2f1372e3d3f62fde659b91703147",
-          "created_at": "2026-12-19T20:39:17Z",
+          "created_at": "2026-12-20T20:39:33Z",
           "rf_hits_count": 1,
           "status": "rejected",
           "is_genuine_red_flag": false,
