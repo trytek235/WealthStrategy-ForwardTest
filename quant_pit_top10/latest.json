@@ -1,7 +1,7 @@
 {
   "schema": "quant_pit_top10_ex_ante_v1",
   "spec_version": "quant_pit_top10_v1.0",
-  "updated_utc": "2026-12-20T20:41:57Z",
+  "updated_utc": "2026-12-21T14:25:32Z",
   "signal_date": "20261218",
   "anchor_date": "20261217",
   "wig_close": 154537.8438,
@@ -72,6 +72,13 @@
     "bias": 0.0,
     "spec_sha256": "2eb0bc6338c6e165f18c1a52f8883138cc3227dc36e50791ef18bd1bf6fda5d5"
   },
+  "quality_mom_top5": [
+    "WAS",
+    "CLD",
+    "LPP",
+    "MBR",
+    "ASB"
+  ],
   "quality_mom_top15": [
     {
       "ticker": "WAS",

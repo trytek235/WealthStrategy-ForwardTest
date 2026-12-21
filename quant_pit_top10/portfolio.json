@@ -81,6 +81,21 @@
         ]
       ]
     },
+    "QUALITY_MOM_TOP5_100K_MONTHLY_BUF8": {
+      "registration_type": "EX_ANTE",
+      "review_frequency": "monthly",
+      "live_track_start_signal": "20261221",
+      "live_track_start_exec": null,
+      "as_of": "20261218",
+      "current_holdings": [],
+      "pending_order": null,
+      "next_review_signal_date": "20261230",
+      "cumulative_gross_return_pct": null,
+      "cumulative_net_return_pct": null,
+      "wig_return_pct": null,
+      "rebalance_history": [],
+      "equity_curve": []
+    },
     "WF_CLEAN7_RIDGE_TOP10_100K_MONTHLY_BUF15": {
       "registration_type": "EX_ANTE",
       "review_frequency": "monthly",
