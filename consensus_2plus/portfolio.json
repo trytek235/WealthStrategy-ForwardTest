@@ -1,7 +1,7 @@
 {
   "schema": "consensus_2plus_ex_ante_v1",
   "spec_version": "consensus_2plus_v1.0",
-  "updated": "20261218",
+  "updated": "20261221",
   "anchor_date": "20261217",
   "cost_one_way_pct": 0.5,
   "cap_weight_pct": 25.0,
@@ -11,7 +11,7 @@
       "review_frequency": "monthly",
       "live_track_start_signal": "20261217",
       "live_track_start_exec": "20261218",
-      "as_of": "20261218",
+      "as_of": "20261221",
       "current_holdings": [
         "CLD",
         "IMS",
@@ -21,9 +21,9 @@
       ],
       "pending_order": null,
       "next_review_signal_date": "20261230",
-      "cumulative_gross_return_pct": 0.0,
-      "cumulative_net_return_pct": -0.5,
-      "wig_return_pct": 0.0,
+      "cumulative_gross_return_pct": -0.37,
+      "cumulative_net_return_pct": -0.86,
+      "wig_return_pct": 0.82,
       "rebalance_history": [
         {
           "signal_date": "20261217",
@@ -58,6 +58,10 @@
         [
           "2026-12-18",
           -0.5
+        ],
+        [
+          "2026-12-21",
+          -0.86
         ]
       ]
     },
@@ -66,7 +70,7 @@
       "review_frequency": "monthly",
       "live_track_start_signal": "20261217",
       "live_track_start_exec": "20261218",
-      "as_of": "20261218",
+      "as_of": "20261221",
       "current_holdings": [
         "ASB",
         "CLD",
@@ -78,9 +82,9 @@
       ],
       "pending_order": null,
       "next_review_signal_date": "20261230",
-      "cumulative_gross_return_pct": 0.0,
-      "cumulative_net_return_pct": -0.5,
-      "wig_return_pct": 0.0,
+      "cumulative_gross_return_pct": 0.26,
+      "cumulative_net_return_pct": -0.24,
+      "wig_return_pct": 0.82,
       "rebalance_history": [
         {
           "signal_date": "20261217",
@@ -121,6 +125,10 @@
         [
           "2026-12-18",
           -0.5
+        ],
+        [
+          "2026-12-21",
+          -0.24
         ]
       ]
     }
