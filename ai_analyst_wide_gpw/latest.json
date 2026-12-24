@@ -1,7 +1,7 @@
 {
   "schema": "ai_analyst_wide_gpw_shadow_v1",
   "spec_version": "ai_wide_gpw_v1.0",
-  "updated_utc": "2026-12-23T20:53:56Z",
+  "updated_utc": "2026-12-24T20:50:24Z",
   "signal_date": "20261223",
   "anchor_date": "20261203",
   "wig_close": 157630.4844,
@@ -10,7 +10,7 @@
   "screened_liquid_count": 166,
   "screened_sma200_count": 85,
   "yf_fundamentals_ok": 85,
-  "llm_calls_made": 3,
+  "llm_calls_made": 0,
   "top3_picks": [
     {
       "ticker": "WAS",
@@ -1054,6 +1054,43 @@
       }
     },
     {
+      "ticker": "CBF",
+      "final_score": 69.78,
+      "quant_fund_score": 61.55,
+      "ai_score": 78,
+      "verdict": "KUPUJ",
+      "red_flag_veto": false,
+      "thesis": "Spółka prezentuje silny wzrost fundamentalny z rokiem do roku (YoY) przychodów o 29,9% i zysku o 61,3%, co napędza wycenę forward PE na atrakcyjnym poziomie 23,85x. Mimo wysokiego długu netto (109,84 mln PLN), firma generuje solidne wolne przepływy pieniężne (FCF 368,82 mln PLN) i utrzymuje wysoką marżę operacyjną na poziomie 25,56%.",
+      "bull_points": [
+        "Ekspansja biznesowa: wzrost przychodów o 29,9% r/r oraz zysku netto o 61,3% r/r",
+        "Atrakcyjna wycena przyszłościowa: Forward PE na poziomie 23,85x przy historycznym P/E 57,41x"
+      ],
+      "bear_points": [
+        "Wysokie ryzyko finansowe: Dług netto wynosi 109,84 mln PLN, co stanowi 55,5% kapitału własnego",
+        "Niska dywidenda: Stopa dywidendy na poziomie zaledwie 1,0% wskazuje na rezygnację z wypłat na rzecz spłaty zadłużenia lub reinwestycji"
+      ],
+      "llm_fallback": false,
+      "momentum": 33.3,
+      "close": 255.0,
+      "median_turnover_20d_pln": 6738195.0,
+      "knf_short_pct": 0.0,
+      "key_metrics": {
+        "sector": "Technology",
+        "latest_quarter": "2026-09-30",
+        "trailing_pe": 57.41,
+        "forward_pe": 23.85,
+        "pb": 5.01,
+        "ev_ebitda": 17.45,
+        "roe_pct": 13.91,
+        "rev_growth_pct": 29.9,
+        "earn_growth_pct": 61.3,
+        "op_margin_pct": 25.56,
+        "fcf_mln_pln": 368.82,
+        "debt_to_equity_pct": 55.5,
+        "mcap_mln_pln": 4582.0
+      }
+    },
+    {
       "ticker": "PGE",
       "final_score": 69.66,
       "quant_fund_score": 67.33,
@@ -1128,43 +1165,6 @@
       }
     },
     {
-      "ticker": "CBF",
-      "final_score": 69.55,
-      "quant_fund_score": 61.1,
-      "ai_score": 78,
-      "verdict": "KUPUJ",
-      "red_flag_veto": false,
-      "thesis": "Spółka wykazuje silny wzrost fundamentalny z rokiem do roku (YoY) przychodów na poziomie 29,9% oraz zysku netto na 61,3%, co napędza wycenę forward PE do atrakcyjnego poziomu 23,85x. Mimo wysokiego długu netto (109,84 mln PLN), solidne wolne przepływy pieniężne (FCF 368,82 mln PLN) zapewniają bezpieczeństwo płynnościowe.",
-      "bull_points": [
-        "Ekspansywny wzrost zysku netto YoY na poziomie 61,3% przy marży operacyjnej 25,56%",
-        "Wycena forward PE na poziomie 23,85x sugeruje niedowartościowanie w stosunku do historycznych standardów dla sektora IT"
-      ],
-      "bear_points": [
-        "Bardzo wysoka wycena trailing PE wynosząca 57,41x wynikająca z jednorazowych efektów lub przejściowych strat",
-        "Wysoki poziom zadłużenia (dług do kapitału 55,5%) przy niskiej stopie dywidendy (1,0%)"
-      ],
-      "llm_fallback": false,
-      "momentum": 33.3,
-      "close": 255.0,
-      "median_turnover_20d_pln": 6738195.0,
-      "knf_short_pct": 0.0,
-      "key_metrics": {
-        "sector": "Technology",
-        "latest_quarter": "2026-09-30",
-        "trailing_pe": 57.41,
-        "forward_pe": 23.85,
-        "pb": 5.01,
-        "ev_ebitda": 17.45,
-        "roe_pct": 13.91,
-        "rev_growth_pct": 29.9,
-        "earn_growth_pct": 61.3,
-        "op_margin_pct": 25.56,
-        "fcf_mln_pln": 368.82,
-        "debt_to_equity_pct": 55.5,
-        "mcap_mln_pln": 4582.0
-      }
-    },
-    {
       "ticker": "MRB",
       "final_score": 68.32,
       "quant_fund_score": 58.64,
@@ -1203,8 +1203,8 @@
     },
     {
       "ticker": "KGN",
-      "final_score": 68.22,
-      "quant_fund_score": 58.44,
+      "final_score": 68.14,
+      "quant_fund_score": 58.29,
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,

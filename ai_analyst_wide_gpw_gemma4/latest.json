@@ -1,7 +1,7 @@
 {
   "schema": "ai_analyst_wide_gpw_gemma4_shadow_v1",
   "spec_version": "ai_wide_gpw_gemma4_v1.0",
-  "updated_utc": "2026-12-23T20:55:38Z",
+  "updated_utc": "2026-12-24T20:51:37Z",
   "signal_date": "20261223",
   "anchor_date": "20261216",
   "wig_close": 157630.4844,
@@ -10,7 +10,7 @@
   "screened_liquid_count": 166,
   "screened_sma200_count": 85,
   "yf_fundamentals_ok": 85,
-  "llm_calls_made": 7,
+  "llm_calls_made": 1,
   "top3_picks": [
     {
       "ticker": "WAS",
@@ -1018,8 +1018,8 @@
     },
     {
       "ticker": "KGN",
-      "final_score": 71.72,
-      "quant_fund_score": 58.44,
+      "final_score": 71.64,
+      "quant_fund_score": 58.29,
       "ai_score": 85,
       "verdict": "SILNE KUPUJ",
       "red_flag_veto": false,
@@ -1276,6 +1276,43 @@
       }
     },
     {
+      "ticker": "CBF",
+      "final_score": 66.78,
+      "quant_fund_score": 61.55,
+      "ai_score": 72,
+      "verdict": "KUPUJ",
+      "red_flag_veto": false,
+      "thesis": "Spółka wykazuje silny wzrost przychodów (29.9%) i zysku (61.3%), co sugeruje dynamiczny rozwój, choć obecna wycena (Forward P/E 23.85) jest umiarkowanie wysoka.",
+      "bull_points": [
+        "Wzrost przychodów w RR na poziomie 29.9% oraz wzrost zysku w RR na poziomie 61.3%.",
+        "Wysoka marża operacyjna na poziomie 25.56% i wolna gotówka (FCF) na poziomie 368.82 mln PLN."
+      ],
+      "bear_points": [
+        "Wysoki wskaźnik trailing P/E na poziomie 57.41, co sugeruje wysokie oczekiwania rynkowe.",
+        "Dług do kapitału na poziomie 55.5%."
+      ],
+      "llm_fallback": false,
+      "momentum": 33.3,
+      "close": 255.0,
+      "median_turnover_20d_pln": 6738195.0,
+      "knf_short_pct": 0.0,
+      "key_metrics": {
+        "sector": "Technology",
+        "latest_quarter": "2026-09-30",
+        "trailing_pe": 57.41,
+        "forward_pe": 23.85,
+        "pb": 5.01,
+        "ev_ebitda": 17.45,
+        "roe_pct": 13.91,
+        "rev_growth_pct": 29.9,
+        "earn_growth_pct": 61.3,
+        "op_margin_pct": 25.56,
+        "fcf_mln_pln": 368.82,
+        "debt_to_equity_pct": 55.5,
+        "mcap_mln_pln": 4582.0
+      }
+    },
+    {
       "ticker": "ING",
       "final_score": 65.51,
       "quant_fund_score": 59.02,
@@ -1384,43 +1421,6 @@
         "fcf_mln_pln": 3234.37,
         "debt_to_equity_pct": 121.8,
         "mcap_mln_pln": 58735.2
-      }
-    },
-    {
-      "ticker": "CBF",
-      "final_score": 64.55,
-      "quant_fund_score": 61.1,
-      "ai_score": 68,
-      "verdict": "NEUTRALNIE",
-      "red_flag_veto": false,
-      "thesis": "Spółka wykazuje silny wzrost przychodów (29.9%) i zysku (61.3%), ale wysokie wskaźniki wyceny (Trailing PE 57.41) sugerują, że obecny poziom jest drogi. Wartość księgowa (P/B 5.01) również wskazuje na wycenę premium.",
-      "bull_points": [
-        "Silny wzrost przychodów w RR na poziomie 29.9%",
-        "Wzrost zysku w RR na poziomie 61.3% przy operacyjnej marży 25.56%"
-      ],
-      "bear_points": [
-        "Wysoki wskaźnik Trailing PE wynoszący 57.41",
-        "Wskaźnik Dług/Kapitał na poziomie 55.5%"
-      ],
-      "llm_fallback": false,
-      "momentum": 33.3,
-      "close": 255.0,
-      "median_turnover_20d_pln": 6738195.0,
-      "knf_short_pct": 0.0,
-      "key_metrics": {
-        "sector": "Technology",
-        "latest_quarter": "2026-09-30",
-        "trailing_pe": 57.41,
-        "forward_pe": 23.85,
-        "pb": 5.01,
-        "ev_ebitda": 17.45,
-        "roe_pct": 13.91,
-        "rev_growth_pct": 29.9,
-        "earn_growth_pct": 61.3,
-        "op_margin_pct": 25.56,
-        "fcf_mln_pln": 368.82,
-        "debt_to_equity_pct": 55.5,
-        "mcap_mln_pln": 4582.0
       }
     }
   ]

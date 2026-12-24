@@ -1,14 +1,14 @@
 {
   "schema": "ai_fundamental_analyst_shadow_v1",
   "spec_version": "ai_analyst_v1.0",
-  "updated_utc": "2026-12-23T20:52:29Z",
+  "updated_utc": "2026-12-24T20:50:02Z",
   "signal_date": "20261223",
   "anchor_date": "20261203",
   "wig_close": 157630.4844,
   "model": "qwen3.5:9b",
   "last_entry_hash": "7130258163088395976d7efa1a871b42b530b700be36076cc81231765cc76fc0",
   "yf_fundamentals_ok": 30,
-  "llm_calls_made": 8,
+  "llm_calls_made": 1,
   "top3_picks": [
     {
       "ticker": "WAS",
@@ -618,19 +618,19 @@
     },
     {
       "ticker": "CBF",
-      "final_score": 68.9,
-      "quant_fund_score": 59.8,
+      "final_score": 69.12,
+      "quant_fund_score": 60.25,
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
-      "thesis": "Spółka wykazuje silny wzrost fundamentalny z rokiem do roku (YoY) przychodów na poziomie 29,9% oraz zysku netto na 61,3%, co napędza wycenę forward PE do atrakcyjnego poziomu 23,85x. Mimo wysokiego długu netto (109,84 mln PLN), solidne wolne przepływy pieniężne (FCF 368,82 mln PLN) zapewniają bezpieczeństwo płynnościowe.",
+      "thesis": "Spółka prezentuje silny wzrost fundamentalny z rokiem do roku (YoY) przychodów o 29,9% i zysku o 61,3%, co napędza wycenę forward PE na atrakcyjnym poziomie 23,85x. Mimo wysokiego długu netto (109,84 mln PLN), firma generuje solidne wolne przepływy pieniężne (FCF 368,82 mln PLN) i utrzymuje wysoką marżę operacyjną na poziomie 25,56%.",
       "bull_points": [
-        "Ekspansywny wzrost zysku netto YoY na poziomie 61,3% przy marży operacyjnej 25,56%",
-        "Wycena forward PE na poziomie 23,85x sugeruje niedowartościowanie w stosunku do historycznych standardów dla sektora IT"
+        "Ekspansja biznesowa: wzrost przychodów o 29,9% r/r oraz zysku netto o 61,3% r/r",
+        "Atrakcyjna wycena przyszłościowa: Forward PE na poziomie 23,85x przy historycznym P/E 57,41x"
       ],
       "bear_points": [
-        "Bardzo wysoka wycena trailing PE wynosząca 57,41x wynikająca z jednorazowych efektów lub przejściowych strat",
-        "Wysoki poziom zadłużenia (dług do kapitału 55,5%) przy niskiej stopie dywidendy (1,0%)"
+        "Wysokie ryzyko finansowe: Dług netto wynosi 109,84 mln PLN, co stanowi 55,5% kapitału własnego",
+        "Niska dywidenda: Stopa dywidendy na poziomie zaledwie 1,0% wskazuje na rezygnację z wypłat na rzecz spłaty zadłużenia lub reinwestycji"
       ],
       "llm_fallback": false,
       "momentum": 24.63,
@@ -729,8 +729,8 @@
     },
     {
       "ticker": "KGN",
-      "final_score": 67.38,
-      "quant_fund_score": 56.75,
+      "final_score": 67.3,
+      "quant_fund_score": 56.6,
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -914,8 +914,8 @@
     },
     {
       "ticker": "BFT",
-      "final_score": 64.7,
-      "quant_fund_score": 51.4,
+      "final_score": 64.55,
+      "quant_fund_score": 51.1,
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -1062,8 +1062,8 @@
     },
     {
       "ticker": "PXM",
-      "final_score": 43.9,
-      "quant_fund_score": 39.8,
+      "final_score": 44.05,
+      "quant_fund_score": 40.1,
       "ai_score": 48,
       "verdict": "NEUTRALNIE",
       "red_flag_veto": false,
