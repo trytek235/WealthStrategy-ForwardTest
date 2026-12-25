@@ -1,7 +1,7 @@
 {
   "schema": "konwikcja_v3_rolling_shadow_v1",
   "spec_version": "v3.1_rolling3x",
-  "updated_utc": "2026-12-24T20:48:35Z",
+  "updated_utc": "2026-12-25T20:48:29Z",
   "signal_date": "20261223",
   "anchor_date": "20261203",
   "wig_close": 157630.4844,
@@ -215,10 +215,10 @@
       "sent_roll3x": 58.2,
       "posts365": 65,
       "uniq90": 18,
-      "p2_hard_signals": 37.95,
+      "p2_hard_signals": 41.95,
       "p3_risk_flow": 90.0,
       "p1_roll3x": 61.9,
-      "v3_score_roll3x": 56.33,
+      "v3_score_roll3x": 57.73,
       "dual_veto": false
     },
     {
@@ -275,10 +275,10 @@
       "sent_roll3x": 41.9,
       "posts365": 159,
       "uniq90": 15,
-      "p2_hard_signals": 50.0,
+      "p2_hard_signals": 52.0,
       "p3_risk_flow": 90.0,
       "p1_roll3x": 33.33,
-      "v3_score_roll3x": 44.83,
+      "v3_score_roll3x": 45.53,
       "dual_veto": false
     },
     {

@@ -1,14 +1,14 @@
 {
   "schema": "ai_fundamental_analyst_shadow_v1",
   "spec_version": "ai_analyst_v1.0",
-  "updated_utc": "2026-12-24T20:50:02Z",
+  "updated_utc": "2026-12-25T20:49:10Z",
   "signal_date": "20261223",
   "anchor_date": "20261203",
   "wig_close": 157630.4844,
   "model": "qwen3.5:9b",
   "last_entry_hash": "7130258163088395976d7efa1a871b42b530b700be36076cc81231765cc76fc0",
   "yf_fundamentals_ok": 30,
-  "llm_calls_made": 1,
+  "llm_calls_made": 0,
   "top3_picks": [
     {
       "ticker": "WAS",
@@ -729,8 +729,8 @@
     },
     {
       "ticker": "KGN",
-      "final_score": 67.3,
-      "quant_fund_score": 56.6,
+      "final_score": 67.38,
+      "quant_fund_score": 56.75,
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -914,8 +914,8 @@
     },
     {
       "ticker": "BFT",
-      "final_score": 64.55,
-      "quant_fund_score": 51.1,
+      "final_score": 64.7,
+      "quant_fund_score": 51.4,
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,

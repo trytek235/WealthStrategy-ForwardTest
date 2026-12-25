@@ -1,7 +1,7 @@
 {
   "schema": "konwikcja_v3_shadow_v1",
   "spec_version": "v3.0",
-  "updated_utc": "2026-12-24T20:47:55Z",
+  "updated_utc": "2026-12-25T20:47:45Z",
   "signal_date": "20261223",
   "anchor_date": "20261124",
   "wig_close": 157630.4844,
@@ -11,13 +11,13 @@
     "pool_size": 30,
     "mapped_bankier_count": 30,
     "espi_items_45d": 218,
-    "espi_archived_added": 3,
+    "espi_archived_added": 0,
     "rek_items_120d": 34,
     "rek_archived_added": 0,
     "knf_shorts_total": 29,
     "bos_mentions_count": 0,
-    "ollama_calls_made": 1,
-    "ollama_cache_hits": 197,
+    "ollama_calls_made": 0,
+    "ollama_cache_hits": 198,
     "ollama_errors": 11
   },
   "top3_vet_full": [
@@ -54,19 +54,19 @@
       "knf_short_pct": 0.0
     },
     {
-      "ticker": "ACT",
-      "name": "ACT",
-      "score": 77.82,
-      "p1_vet": 86.36,
-      "p1_core": 80.95,
-      "p2_hard_signals": 60.92,
+      "ticker": "BFT",
+      "name": "BFT",
+      "score": 78.68,
+      "p1_vet": 100.0,
+      "p1_core": 61.9,
+      "p2_hard_signals": 41.95,
       "p3_risk_flow": 90.0,
-      "conv1": 96.9,
-      "conv2": 73.7,
-      "momentum": 38.22,
-      "espi_score_raw": 0.305,
-      "broker_score_raw": 0.901,
-      "insider_score_raw": 0.0,
+      "conv1": 99.0,
+      "conv2": 68.2,
+      "momentum": 36.05,
+      "espi_score_raw": -1.608,
+      "broker_score_raw": -0.2,
+      "insider_score_raw": 1.0,
       "knf_short_pct": 0.0
     }
   ],
@@ -1529,6 +1529,76 @@
       }
     },
     {
+      "ticker": "KGN",
+      "name": "KGN",
+      "momentum": 43.74,
+      "median_turnover_20d_pln": 1060403.0,
+      "close": 111.4,
+      "conv1": 77.0,
+      "sent1": 51.9,
+      "posts365": 159,
+      "conv2": 45.5,
+      "sent2": 41.1,
+      "uniq90": 15,
+      "ok2": true,
+      "p2_hard_signals": 52.0,
+      "p3_risk_flow": 90.0,
+      "espi_score_raw": 0.0,
+      "broker_score_raw": 0.0,
+      "insider_score_raw": 0.5,
+      "knf_short_pct": 0.0,
+      "whale_acc": false,
+      "whale_dist": false,
+      "espi_red_flags": [],
+      "espi_count_45d": 11,
+      "espi_recent": [
+        {
+          "date": "2026-12-21",
+          "title": "Harmonogram przekazywania raportów okresowych w 2027 roku",
+          "sentiment": 0,
+          "category": "formalny"
+        },
+        {
+          "date": "2026-12-16",
+          "title": "Zmiany w Radzie Nadzorczej",
+          "sentiment": 0,
+          "category": "unverified"
+        },
+        {
+          "date": "2026-12-16",
+          "title": "Wykaz akcjonariuszy posiadających co najmniej 5% liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu zwołanym na dzień 16",
+          "sentiment": 0,
+          "category": "formalny"
+        },
+        {
+          "date": "2026-12-16",
+          "title": "Uchwały Nadzwyczajnego Walnego Zgromadzenia Spółki Zespół Elektrociepłowni Wrocławskich KOGENERACJA S.A. zwołanego na dz",
+          "sentiment": 0,
+          "category": "formalny"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Zgłoszenie przez akcjonariusza PGE Energia Ciepła S.A. projektu uchwały nr 3/2026 Nadzwyczajnego Walnego Zgromadzenia zw",
+          "sentiment": 0,
+          "category": "formalny"
+        }
+      ],
+      "recommendations_recent": [],
+      "insider_events": [
+        {
+          "date": "2026-12-16",
+          "kind": "art69",
+          "delta": 0.5,
+          "label": "🟢 ZWIĘKSZENIE (>5%)"
+        }
+      ],
+      "p1_vet": 13.64,
+      "p1_core": 14.29,
+      "v3_score_vet": 34.7,
+      "v3_score_core": 35.06,
+      "v3_score_hard_only": 61.5
+    },
+    {
       "ticker": "ALE",
       "name": "ALE",
       "momentum": 52.36,
@@ -1596,69 +1666,6 @@
         "status": "clean",
         "reason": "Brak trafien red-flag"
       }
-    },
-    {
-      "ticker": "KGN",
-      "name": "KGN",
-      "momentum": 43.74,
-      "median_turnover_20d_pln": 1060403.0,
-      "close": 111.4,
-      "conv1": 77.0,
-      "sent1": 51.9,
-      "posts365": 159,
-      "conv2": 45.5,
-      "sent2": 41.1,
-      "uniq90": 15,
-      "ok2": true,
-      "p2_hard_signals": 50.0,
-      "p3_risk_flow": 90.0,
-      "espi_score_raw": 0.0,
-      "broker_score_raw": 0.0,
-      "insider_score_raw": 0.0,
-      "knf_short_pct": 0.0,
-      "whale_acc": false,
-      "whale_dist": false,
-      "espi_red_flags": [],
-      "espi_count_45d": 11,
-      "espi_recent": [
-        {
-          "date": "2026-12-21",
-          "title": "Harmonogram przekazywania raportów okresowych w 2027 roku",
-          "sentiment": 0,
-          "category": "formalny"
-        },
-        {
-          "date": "2026-12-16",
-          "title": "Zmiany w Radzie Nadzorczej",
-          "sentiment": 0,
-          "category": "unverified"
-        },
-        {
-          "date": "2026-12-16",
-          "title": "Wykaz akcjonariuszy posiadających co najmniej 5% liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu zwołanym na dzień 16",
-          "sentiment": 0,
-          "category": "formalny"
-        },
-        {
-          "date": "2026-12-16",
-          "title": "Uchwały Nadzwyczajnego Walnego Zgromadzenia Spółki Zespół Elektrociepłowni Wrocławskich KOGENERACJA S.A. zwołanego na dz",
-          "sentiment": 0,
-          "category": "formalny"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Zgłoszenie przez akcjonariusza PGE Energia Ciepła S.A. projektu uchwały nr 3/2026 Nadzwyczajnego Walnego Zgromadzenia zw",
-          "sentiment": 0,
-          "category": "formalny"
-        }
-      ],
-      "recommendations_recent": [],
-      "insider_events": [],
-      "p1_vet": 13.64,
-      "p1_core": 14.29,
-      "v3_score_vet": 34.0,
-      "v3_score_core": 34.36,
-      "v3_score_hard_only": 60.0
     },
     {
       "ticker": "NTT",
@@ -2105,11 +2112,11 @@
       "sent2": 59.0,
       "uniq90": 18,
       "ok2": true,
-      "p2_hard_signals": 37.95,
+      "p2_hard_signals": 41.95,
       "p3_risk_flow": 90.0,
       "espi_score_raw": -1.608,
       "broker_score_raw": -0.2,
-      "insider_score_raw": 0.0,
+      "insider_score_raw": 1.0,
       "knf_short_pct": 0.0,
       "whale_acc": false,
       "whale_dist": false,
@@ -2155,12 +2162,19 @@
           "institution": "DM BOŚ SA"
         }
       ],
-      "insider_events": [],
+      "insider_events": [
+        {
+          "date": "2026-12-16",
+          "kind": "art19",
+          "delta": 1.0,
+          "label": "🟢 KUPNO / NABYCIE"
+        }
+      ],
       "p1_vet": 100.0,
       "p1_core": 61.9,
-      "v3_score_vet": 77.28,
-      "v3_score_core": 56.33,
-      "v3_score_hard_only": 50.96,
+      "v3_score_vet": 78.68,
+      "v3_score_core": 57.73,
+      "v3_score_hard_only": 53.96,
       "dual_veto": {
         "vetoed": false,
         "source": "none",
@@ -2263,7 +2277,19 @@
           "label": "🔴 SPRZEDAŻ / ZBYCIE"
         },
         {
+          "date": "2026-12-22",
+          "kind": "art19",
+          "delta": -1.0,
+          "label": "🔴 SPRZEDAŻ / ZBYCIE"
+        },
+        {
           "date": "2026-12-23",
+          "kind": "art69",
+          "delta": 0.5,
+          "label": "🟢 ZWIĘKSZENIE (>5%)"
+        },
+        {
+          "date": "2026-12-18",
           "kind": "art69",
           "delta": 0.5,
           "label": "🟢 ZWIĘKSZENIE (>5%)"
