@@ -1,0 +1,62 @@
+{
+  "schema": "usa_semiannual_ex_ante_portfolio_v1",
+  "spec_version": "usa_semiannual_v1.0",
+  "created_at_utc": "2026-12-26T20:47:20Z",
+  "as_of": "2026-12-24",
+  "variants": {
+    "USA_SEMI_PURE_TOP3": {
+      "status": "WAITING_FOR_SIGNAL",
+      "registration_type": "EX_ANTE",
+      "cost_one_way": 0.001,
+      "cash": 1.0,
+      "units": {},
+      "cash_gross": 1.0,
+      "units_gross": {},
+      "entry_prices": {},
+      "pending": null,
+      "last_signal_cycle": null,
+      "active_cycle_id": null,
+      "start_bench": null,
+      "rebalance_history": [],
+      "equity_curve": [],
+      "current_holdings": {},
+      "current_prices": {},
+      "ticker_returns_pct": {},
+      "cumulative_net_return_pct": 0.0,
+      "cumulative_gross_return_pct": 0.0,
+      "benchmark_return_pct": {
+        "^GSPC": 0.0,
+        "^IXIC": 0.0
+      },
+      "excess_vs_spx_pp": 0.0,
+      "max_drawdown_pct": 0.0
+    },
+    "USA_SEMI_ANALYST_TOP3": {
+      "status": "WAITING_FOR_SIGNAL",
+      "registration_type": "EX_ANTE",
+      "cost_one_way": 0.001,
+      "cash": 1.0,
+      "units": {},
+      "cash_gross": 1.0,
+      "units_gross": {},
+      "entry_prices": {},
+      "pending": null,
+      "last_signal_cycle": null,
+      "active_cycle_id": null,
+      "start_bench": null,
+      "rebalance_history": [],
+      "equity_curve": [],
+      "current_holdings": {},
+      "current_prices": {},
+      "ticker_returns_pct": {},
+      "cumulative_net_return_pct": 0.0,
+      "cumulative_gross_return_pct": 0.0,
+      "benchmark_return_pct": {
+        "^GSPC": 0.0,
+        "^IXIC": 0.0
+      },
+      "excess_vs_spx_pp": 0.0,
+      "max_drawdown_pct": 0.0
+    }
+  }
+}

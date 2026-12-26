@@ -1,0 +1,158 @@
+{
+  "schema": "usa_semiannual_ex_ante_v1",
+  "spec_version": "usa_semiannual_v1.0",
+  "as_of": "2026-12-24",
+  "updated_at_utc": "2026-12-26T20:49:12Z",
+  "next_signal_date": "2026-12-31",
+  "benchmarks_close": {
+    "^GSPC": 7430.93,
+    "^IXIC": 25187.15
+  },
+  "variants": {
+    "USA_SEMI_PURE_TOP3": {
+      "status": "WAITING_FOR_SIGNAL",
+      "active_cycle_id": null,
+      "cumulative_net_return_pct": 0.0,
+      "cumulative_gross_return_pct": 0.0,
+      "benchmark_return_pct": {
+        "^GSPC": 0.0,
+        "^IXIC": 0.0
+      },
+      "excess_vs_spx_pp": 0.0,
+      "max_drawdown_pct": 0.0,
+      "current_holdings": {},
+      "current_prices": {},
+      "ticker_returns_pct": {},
+      "pending": null,
+      "rebalance_count": 0
+    },
+    "USA_SEMI_ANALYST_TOP3": {
+      "status": "WAITING_FOR_SIGNAL",
+      "active_cycle_id": null,
+      "cumulative_net_return_pct": 0.0,
+      "cumulative_gross_return_pct": 0.0,
+      "benchmark_return_pct": {
+        "^GSPC": 0.0,
+        "^IXIC": 0.0
+      },
+      "excess_vs_spx_pp": 0.0,
+      "max_drawdown_pct": 0.0,
+      "current_holdings": {},
+      "current_prices": {},
+      "ticker_returns_pct": {},
+      "pending": null,
+      "rebalance_count": 0
+    }
+  },
+  "preview_candidates": {
+    "note": "TYLKO PODGLAD przed sygnalem EX_ANTE - nie tworzy pozycji ani wpisu pending",
+    "lookback_start": "2026-06-24",
+    "lookback_end": "2026-12-24",
+    "cap_window_start": "2026-10-01",
+    "benchmarks_6m_pct": {
+      "^GSPC": 0.99,
+      "^IXIC": -1.14
+    },
+    "analyst_relaxed_filter": false,
+    "USA_SEMI_PURE_TOP3": [
+      {
+        "ticker": "S",
+        "short_name": "SentinelOne, Inc.",
+        "quote_type": "EQUITY",
+        "mom_6m_pct": 128.64,
+        "price_start": 15.12,
+        "price_signal": 34.57,
+        "dv_q_musd": 318.4,
+        "rec_key": "buy",
+        "rec_mean": 2.06,
+        "num_analysts": 30,
+        "target_mean": 32.8,
+        "upside_pct": -5.1,
+        "rev_growth_pct": 21.5,
+        "forward_pe": 75.0
+      },
+      {
+        "ticker": "ANF",
+        "short_name": "Abercrombie & Fitch Company",
+        "quote_type": "EQUITY",
+        "mom_6m_pct": 109.83,
+        "price_start": 88.83,
+        "price_signal": 186.39,
+        "dv_q_musd": 203.0,
+        "rec_key": "buy",
+        "rec_mean": 2.13,
+        "num_analysts": 11,
+        "target_mean": 190.36,
+        "upside_pct": 2.1,
+        "rev_growth_pct": 11.2,
+        "forward_pe": 13.9
+      },
+      {
+        "ticker": "GKOS",
+        "short_name": "Glaukos Corporation",
+        "quote_type": "EQUITY",
+        "mom_6m_pct": 102.69,
+        "price_start": 137.76,
+        "price_signal": 279.22,
+        "dv_q_musd": 317.4,
+        "rec_key": "strong_buy",
+        "rec_mean": 1.38,
+        "num_analysts": 13,
+        "target_mean": 282.23,
+        "upside_pct": 1.1,
+        "rev_growth_pct": 58.0,
+        "forward_pe": 198.1
+      }
+    ],
+    "USA_SEMI_ANALYST_TOP3": [
+      {
+        "ticker": "GKOS",
+        "short_name": "Glaukos Corporation",
+        "quote_type": "EQUITY",
+        "mom_6m_pct": 102.69,
+        "price_start": 137.76,
+        "price_signal": 279.22,
+        "dv_q_musd": 317.4,
+        "rec_key": "strong_buy",
+        "rec_mean": 1.38,
+        "num_analysts": 13,
+        "target_mean": 282.23,
+        "upside_pct": 1.1,
+        "rev_growth_pct": 58.0,
+        "forward_pe": 198.1
+      },
+      {
+        "ticker": "ZETA",
+        "short_name": "Zeta Global Holdings Corp.",
+        "quote_type": "EQUITY",
+        "mom_6m_pct": 97.72,
+        "price_start": 18.84,
+        "price_signal": 37.25,
+        "dv_q_musd": 179.4,
+        "rec_key": "strong_buy",
+        "rec_mean": 1.4,
+        "num_analysts": 14,
+        "target_mean": 43.29,
+        "upside_pct": 16.2,
+        "rev_growth_pct": 46.1,
+        "forward_pe": 26.8
+      },
+      {
+        "ticker": "U",
+        "short_name": "Unity Software Inc.",
+        "quote_type": "EQUITY",
+        "mom_6m_pct": 97.02,
+        "price_start": 27.15,
+        "price_signal": 53.49,
+        "dv_q_musd": 511.3,
+        "rec_key": "strong_buy",
+        "rec_mean": 1.41,
+        "num_analysts": 28,
+        "target_mean": 63.14,
+        "upside_pct": 18.0,
+        "rev_growth_pct": 32.2,
+        "forward_pe": 20.4
+      }
+    ]
+  }
+}

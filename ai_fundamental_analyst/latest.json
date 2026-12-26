@@ -1,7 +1,7 @@
 {
   "schema": "ai_fundamental_analyst_shadow_v1",
   "spec_version": "ai_analyst_v1.0",
-  "updated_utc": "2026-12-25T20:49:10Z",
+  "updated_utc": "2026-12-26T20:48:05Z",
   "signal_date": "20261223",
   "anchor_date": "20261203",
   "wig_close": 157630.4844,
@@ -729,8 +729,8 @@
     },
     {
       "ticker": "KGN",
-      "final_score": 67.38,
-      "quant_fund_score": 56.75,
+      "final_score": 67.3,
+      "quant_fund_score": 56.6,
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
