@@ -1,7 +1,7 @@
 {
   "schema": "ai_analyst_wide_gpw_gemma4_shadow_v1",
   "spec_version": "ai_wide_gpw_gemma4_v1.0",
-  "updated_utc": "2026-12-26T20:50:00Z",
+  "updated_utc": "2026-12-27T20:45:51Z",
   "signal_date": "20261223",
   "anchor_date": "20261216",
   "wig_close": 157630.4844,
@@ -1018,8 +1018,8 @@
     },
     {
       "ticker": "KGN",
-      "final_score": 71.64,
-      "quant_fund_score": 58.29,
+      "final_score": 71.72,
+      "quant_fund_score": 58.44,
       "ai_score": 85,
       "verdict": "SILNE KUPUJ",
       "red_flag_veto": false,
