@@ -1,7 +1,7 @@
 {
   "schema": "ai_fundamental_analyst_shadow_v1",
   "spec_version": "ai_analyst_v1.0",
-  "updated": "20261223",
+  "updated": "20261228",
   "anchor_date": "20261203",
   "cost_levels_reported_pct": {
     "c015": 0.15,
@@ -14,7 +14,7 @@
       "mode": "ai_fundamental",
       "live_track_start_signal": "20261203",
       "live_track_start_exec": "20261204",
-      "as_of": "20261223",
+      "as_of": "20261228",
       "current_holdings": [
         "WAS",
         "1AT",
@@ -22,20 +22,20 @@
       ],
       "pending_order": null,
       "next_review_signal_date": "20261230",
-      "cumulative_gross_return_pct": 4.87,
-      "cumulative_net_return_pct": 4.35,
+      "cumulative_gross_return_pct": 8.5,
+      "cumulative_net_return_pct": 7.96,
       "net_return_pct_by_cost": {
         "c015": {
-          "mtm": 4.71,
-          "liquidation": 4.56
+          "mtm": 8.34,
+          "liquidation": 8.18
         },
         "c050": {
-          "mtm": 4.35,
-          "liquidation": 3.82
+          "mtm": 7.96,
+          "liquidation": 7.42
         }
       },
-      "wig_return_pct": -0.42,
-      "excess_net_vs_wig_pp": 4.77,
+      "wig_return_pct": 0.72,
+      "excess_net_vs_wig_pp": 7.24,
       "total_trades": 3,
       "reviews": 1,
       "rebalance_history": [
@@ -115,7 +115,7 @@
     }
   },
   "ex_ante_daily_candidates_as_of": {
-    "signal_date": "20261223",
+    "signal_date": "20261228",
     "top3_picks": [
       "WAS",
       "IMS",

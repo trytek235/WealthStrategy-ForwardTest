@@ -1,10 +1,10 @@
 {
   "schema": "ai_analyst_wide_gpw_shadow_v1",
   "spec_version": "ai_wide_gpw_v1.0",
-  "updated": "20261223",
+  "updated": "20261228",
   "anchor_date": "20261203",
-  "screened_liquid_count": 166,
-  "screened_sma200_count": 85,
+  "screened_liquid_count": 168,
+  "screened_sma200_count": 89,
   "cost_levels_reported_pct": {
     "c015": 0.15,
     "c050": 0.5
@@ -16,7 +16,7 @@
       "mode": "ai_wide_gpw",
       "live_track_start_signal": "20261203",
       "live_track_start_exec": "20261204",
-      "as_of": "20261223",
+      "as_of": "20261228",
       "current_holdings": [
         "WAS",
         "1AT",
@@ -24,20 +24,20 @@
       ],
       "pending_order": null,
       "next_review_signal_date": "20261230",
-      "cumulative_gross_return_pct": 7.63,
-      "cumulative_net_return_pct": 7.09,
+      "cumulative_gross_return_pct": 11.3,
+      "cumulative_net_return_pct": 10.74,
       "net_return_pct_by_cost": {
         "c015": {
-          "mtm": 7.46,
-          "liquidation": 7.3
+          "mtm": 11.13,
+          "liquidation": 10.97
         },
         "c050": {
-          "mtm": 7.09,
-          "liquidation": 6.55
+          "mtm": 10.74,
+          "liquidation": 10.19
         }
       },
-      "wig_return_pct": -0.42,
-      "excess_net_vs_wig_pp": 7.51,
+      "wig_return_pct": 0.72,
+      "excess_net_vs_wig_pp": 10.02,
       "total_trades": 3,
       "reviews": 1,
       "rebalance_history": [
@@ -117,11 +117,11 @@
     }
   },
   "ex_ante_daily_candidates_as_of": {
-    "signal_date": "20261223",
+    "signal_date": "20261228",
     "top3_picks": [
       "WAS",
       "1AT",
-      "CLD"
+      "SGN"
     ]
   }
 }
