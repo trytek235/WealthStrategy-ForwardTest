@@ -1,35 +1,35 @@
 {
   "schema": "consensus_2plus_ex_ante_v1",
   "spec_version": "consensus_2plus_v1.0",
-  "updated_utc": "2026-12-28T20:57:16Z",
-  "signal_date": "20261228",
+  "updated_utc": "2026-12-29T21:22:02Z",
+  "signal_date": "20261229",
   "anchor_date": "20261217",
-  "wig_close": 159425.4375,
-  "last_entry_hash": "f8da4a07b5c13a18bab69ad2b692e186c96ce8caa5efb21d6d142fddf2638378",
+  "wig_close": 162041.7188,
+  "last_entry_hash": "2f667f7d74a1940e4ebcd8b29b17201863b574c9c7d141c0932cc0272c23d9cb",
   "sources": {
     "QUALITY_MOM_TOP10": [
-      "WAS",
       "LPP",
       "CLD",
+      "WAS",
       "MBR",
       "ASB",
       "ALE",
-      "BFT",
       "IMS",
+      "BFT",
       "DIG",
-      "ZAB"
+      "CMP"
     ],
     "WF_CLEAN7_TOP10": [
       "MBR",
-      "WAS",
       "ACP",
+      "PGE",
       "IMS",
       "1AT",
-      "ARH",
-      "VRC",
       "LPP",
+      "VRC",
+      "ARH",
       "GPP",
-      "PGE"
+      "HUG"
     ],
     "BOS_TOP8": [
       "PKO",
@@ -46,16 +46,14 @@
     "CONS_2_OF_2_QM_CLEAN7_CAP25": [
       "IMS",
       "LPP",
-      "MBR",
-      "WAS"
+      "MBR"
     ],
     "CONS_2_OF_3_BOS8_QM_CLEAN7_CAP25": [
       "ASB",
       "GPP",
       "IMS",
       "LPP",
-      "MBR",
-      "WAS"
+      "MBR"
     ]
   }
 }

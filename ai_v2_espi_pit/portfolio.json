@@ -1,0 +1,127 @@
+{
+  "schema": "ai_v2_espi_pit_ex_ante_v1",
+  "spec_version": "ai_v2_espi_pit_v1.1",
+  "updated": "20261229",
+  "anchor_date": "20261228",
+  "universe_pit_count": 163,
+  "variants": {
+    "AI_V2_QM_ESPI_VETO_TOP5_BUF8": {
+      "registration_type": "EX_ANTE_SHADOW",
+      "kind": "qm_veto_top5_buf8",
+      "start_signal": "20261228",
+      "live_track_start_exec": "20261229",
+      "as_of": "20261229",
+      "current_holdings": [
+        "WAS",
+        "LPP",
+        "CLD",
+        "MBR",
+        "ASB"
+      ],
+      "pending_order": null,
+      "next_review_signal_date": "20261230",
+      "cumulative_gross_return_pct": 0.0,
+      "cumulative_net_c015_return_pct": -0.15,
+      "cumulative_net_c050_return_pct": -0.5,
+      "wig_return_pct": 0.0,
+      "excess_c050_vs_wig_pp": -0.5,
+      "rebalances_count": 1,
+      "rebalance_history": [
+        {
+          "signal_date": "20261228",
+          "exec_date": "20261229",
+          "previous_holdings": [],
+          "new_holdings": [
+            "WAS",
+            "LPP",
+            "CLD",
+            "MBR",
+            "ASB"
+          ],
+          "sold": [],
+          "bought": [
+            "WAS",
+            "LPP",
+            "CLD",
+            "MBR",
+            "ASB"
+          ],
+          "exec_prices": {
+            "MBR": 484.0,
+            "WAS": 12.35,
+            "CLD": 129.0,
+            "ASB": 167.9,
+            "LPP": 32540.0
+          },
+          "reason": "genesis_ex_ante",
+          "selection_note": "qm_veto_top5_buf8"
+        }
+      ]
+    },
+    "AI_V2_THINK_ESPI_GT85_EW": {
+      "registration_type": "EX_ANTE_SHADOW",
+      "kind": "gt85_ew",
+      "start_signal": "20261228",
+      "live_track_start_exec": "20261229",
+      "as_of": "20261229",
+      "current_holdings": [
+        "ASB",
+        "IMS",
+        "XTB",
+        "WAS",
+        "CLD",
+        "MBR",
+        "ALE",
+        "GPP"
+      ],
+      "pending_order": null,
+      "next_review_signal_date": "20261230",
+      "cumulative_gross_return_pct": 0.0,
+      "cumulative_net_c015_return_pct": -0.15,
+      "cumulative_net_c050_return_pct": -0.5,
+      "wig_return_pct": 0.0,
+      "excess_c050_vs_wig_pp": -0.5,
+      "rebalances_count": 1,
+      "rebalance_history": [
+        {
+          "signal_date": "20261228",
+          "exec_date": "20261229",
+          "previous_holdings": [],
+          "new_holdings": [
+            "ASB",
+            "IMS",
+            "XTB",
+            "WAS",
+            "CLD",
+            "MBR",
+            "ALE",
+            "GPP"
+          ],
+          "sold": [],
+          "bought": [
+            "ASB",
+            "IMS",
+            "XTB",
+            "WAS",
+            "CLD",
+            "MBR",
+            "ALE",
+            "GPP"
+          ],
+          "exec_prices": {
+            "IMS": 4.035,
+            "MBR": 484.0,
+            "WAS": 12.35,
+            "CLD": 129.0,
+            "ASB": 167.9,
+            "GPP": 63.8,
+            "ALE": 74.48,
+            "XTB": 122.68
+          },
+          "reason": "genesis_ex_ante",
+          "selection_note": "gt85_count_8"
+        }
+      ]
+    }
+  }
+}

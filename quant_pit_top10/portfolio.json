@@ -1,9 +1,9 @@
 {
   "schema": "quant_pit_top10_ex_ante_v1",
   "spec_version": "quant_pit_top10_v1.0",
-  "updated": "20261228",
+  "updated": "20261229",
   "anchor_date": "20261217",
-  "evaluated_liquid_100k": 162,
+  "evaluated_liquid_100k": 163,
   "cost_one_way_pct": 0.5,
   "variants": {
     "QUALITY_MOM_TOP10_100K_MONTHLY_BUF15": {
@@ -11,7 +11,7 @@
       "review_frequency": "monthly",
       "live_track_start_signal": "20261217",
       "live_track_start_exec": "20261218",
-      "as_of": "20261228",
+      "as_of": "20261229",
       "current_holdings": [
         "WAS",
         "CLD",
@@ -26,9 +26,9 @@
       ],
       "pending_order": null,
       "next_review_signal_date": "20261230",
-      "cumulative_gross_return_pct": 0.9,
-      "cumulative_net_return_pct": 0.4,
-      "wig_return_pct": 3.16,
+      "cumulative_gross_return_pct": 1.43,
+      "cumulative_net_return_pct": 0.92,
+      "wig_return_pct": 4.86,
       "rebalance_history": [
         {
           "signal_date": "20261217",
@@ -94,6 +94,10 @@
         [
           "2026-12-28",
           0.4
+        ],
+        [
+          "2026-12-29",
+          0.92
         ]
       ]
     },
@@ -102,7 +106,7 @@
       "review_frequency": "monthly",
       "live_track_start_signal": "20261221",
       "live_track_start_exec": "20261222",
-      "as_of": "20261228",
+      "as_of": "20261229",
       "current_holdings": [
         "CLD",
         "WAS",
@@ -112,9 +116,9 @@
       ],
       "pending_order": null,
       "next_review_signal_date": "20261230",
-      "cumulative_gross_return_pct": 1.45,
-      "cumulative_net_return_pct": 0.95,
-      "wig_return_pct": 2.15,
+      "cumulative_gross_return_pct": 1.67,
+      "cumulative_net_return_pct": 1.16,
+      "wig_return_pct": 3.83,
       "rebalance_history": [
         {
           "signal_date": "20261221",
@@ -157,6 +161,10 @@
         [
           "2026-12-28",
           0.95
+        ],
+        [
+          "2026-12-29",
+          1.16
         ]
       ]
     },
@@ -165,7 +173,7 @@
       "review_frequency": "monthly",
       "live_track_start_signal": "20261217",
       "live_track_start_exec": "20261218",
-      "as_of": "20261228",
+      "as_of": "20261229",
       "current_holdings": [
         "WAS",
         "MBR",
@@ -180,9 +188,9 @@
       ],
       "pending_order": null,
       "next_review_signal_date": "20261230",
-      "cumulative_gross_return_pct": 1.54,
-      "cumulative_net_return_pct": 1.04,
-      "wig_return_pct": 3.16,
+      "cumulative_gross_return_pct": 2.18,
+      "cumulative_net_return_pct": 1.67,
+      "wig_return_pct": 4.86,
       "rebalance_history": [
         {
           "signal_date": "20261217",
@@ -248,6 +256,10 @@
         [
           "2026-12-28",
           1.04
+        ],
+        [
+          "2026-12-29",
+          1.67
         ]
       ]
     }

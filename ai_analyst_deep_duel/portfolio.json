@@ -1,0 +1,239 @@
+{
+  "schema": "ai_analyst_deep_duel_shadow_v1",
+  "spec_version": "ai_deep_duel_v1.0",
+  "updated": "20261229",
+  "anchor_date": "20261228",
+  "screened_liquid_count": 169,
+  "screened_sma200_count": 99,
+  "cost_levels_reported_pct": {
+    "c015": 0.15,
+    "c050": 0.5
+  },
+  "variants": {
+    "AI_DEEP_GEMMA4_12B_MONTHLY_BUF5": {
+      "registration_type": "EX_ANTE_SHADOW",
+      "review_frequency": "monthly",
+      "mode": "gemma4_12b",
+      "live_track_start_signal": "20261228",
+      "live_track_start_exec": "20261229",
+      "as_of": "20261229",
+      "current_holdings": [
+        "WAS",
+        "PLW",
+        "1AT"
+      ],
+      "pending_order": null,
+      "next_review_signal_date": "20261230",
+      "cumulative_gross_return_pct": 0.0,
+      "cumulative_net_return_pct": -0.5,
+      "net_return_pct_by_cost": {
+        "c015": {
+          "mtm": -0.15,
+          "liquidation": -0.3
+        },
+        "c050": {
+          "mtm": -0.5,
+          "liquidation": -1.0
+        }
+      },
+      "wig_return_pct": 0.0,
+      "excess_net_vs_wig_pp": -0.5,
+      "total_trades": 3,
+      "reviews": 1,
+      "rebalance_history": [
+        {
+          "signal_date": "20261228",
+          "signal_source": "20261228",
+          "target": [
+            "WAS",
+            "PLW",
+            "1AT"
+          ],
+          "kept_by_buffer": [],
+          "top_buf_at_signal": [
+            "WAS",
+            "PLW",
+            "1AT",
+            "MUR",
+            "MBR"
+          ],
+          "signal_flags": [
+            "next_session_guessed"
+          ],
+          "rf_checks": [
+            {
+              "ticker": "WAS",
+              "verdict": {
+                "vetoed": false,
+                "source": "gemma4:12b|think=0",
+                "verdict": "SILNE KUPUJ",
+                "thesis": "Spółka wykazuje dynamiczny wzrost zysku netto o 233.3% r/r przy bardzo niskim zadłużeniu (dług netto -193.45 mln PLN). Wysoka rentowność ROE na poziomie 30.58% przy atrakcyjnym wskaźniku EV/EBITDA 7.23 potwierdza silne fundamenty."
+              }
+            },
+            {
+              "ticker": "PLW",
+              "verdict": {
+                "vetoed": false,
+                "source": "gemma4:12b|think=0",
+                "verdict": "SILNE KUPUJ",
+                "thesis": "Spółka wykazuje doskonałą efektywność z wysokim ROE 29.98% i bardzo wysoką marżą operacyjną 54.92%. Atrakcyjna wycena Forward PE 11.4 przy silnym wzroście zysku RR 151.9% sugeruje duży potencjał wzrostu."
+              }
+            },
+            {
+              "ticker": "1AT",
+              "verdict": {
+                "vetoed": false,
+                "source": "gemma4:12b|think=0",
+                "verdict": "KUPUJ",
+                "thesis": "Spółka wykazuje dynamiczny wzrost zysków (101.8% RR) przy bardzo atrakcyjnej wycenie Forward PE na poziomie 8.91. Wysoka rentowność ROE (23.19%) oraz solidna marża netto (20.08%) potwierdzają wysoką efektywność operacyjną."
+              }
+            }
+          ],
+          "exec_date": "20261229",
+          "previous_holdings": [],
+          "new_holdings": [
+            "WAS",
+            "PLW",
+            "1AT"
+          ],
+          "sold": [],
+          "bought": [
+            "WAS",
+            "PLW",
+            "1AT"
+          ],
+          "exec_prices": {
+            "WAS": 12.35,
+            "PLW": 256.0,
+            "1AT": 66.6
+          },
+          "exec_flags": {}
+        }
+      ],
+      "data_quality_flags": {
+        "holdings": {},
+        "wig": []
+      }
+    },
+    "AI_DEEP_QWEN35_9B_THINK_MONTHLY_BUF5": {
+      "registration_type": "EX_ANTE_SHADOW",
+      "review_frequency": "monthly",
+      "mode": "qwen35_9b_think",
+      "live_track_start_signal": "20261228",
+      "live_track_start_exec": "20261229",
+      "as_of": "20261229",
+      "current_holdings": [
+        "WAS",
+        "PLW",
+        "1AT"
+      ],
+      "pending_order": null,
+      "next_review_signal_date": "20261230",
+      "cumulative_gross_return_pct": 0.0,
+      "cumulative_net_return_pct": -0.5,
+      "net_return_pct_by_cost": {
+        "c015": {
+          "mtm": -0.15,
+          "liquidation": -0.3
+        },
+        "c050": {
+          "mtm": -0.5,
+          "liquidation": -1.0
+        }
+      },
+      "wig_return_pct": 0.0,
+      "excess_net_vs_wig_pp": -0.5,
+      "total_trades": 3,
+      "reviews": 1,
+      "rebalance_history": [
+        {
+          "signal_date": "20261228",
+          "signal_source": "20261228",
+          "target": [
+            "WAS",
+            "PLW",
+            "1AT"
+          ],
+          "kept_by_buffer": [],
+          "top_buf_at_signal": [
+            "WAS",
+            "PLW",
+            "1AT",
+            "IMS",
+            "MBR"
+          ],
+          "signal_flags": [
+            "next_session_guessed"
+          ],
+          "rf_checks": [
+            {
+              "ticker": "WAS",
+              "verdict": {
+                "vetoed": false,
+                "source": "qwen3.5:9b|think=1",
+                "verdict": "SILNE KUPUJ",
+                "thesis": "Spółka oferuje atrakcyjną wycenę P/E 13,4 przy dynamicznym wzroście zysku o 233,3% i silnym ROE 30,58%. Silna pozycja gotówkowa na poziomie -193,45 mln PLN oraz niski dług do kapitału 9,7% zapewniają bezpieczeństwo finansowe."
+              }
+            },
+            {
+              "ticker": "PLW",
+              "verdict": {
+                "vetoed": false,
+                "source": "qwen3.5:9b|think=1",
+                "verdict": "KUPUJ",
+                "thesis": "Spółka posiada silne fundamenty finansowe z ROE na poziomie 29.98% i wysoką wolną gotówką FCF w wysokości 206.45 mln PLN, co przy forward PE 11.4 sugeruje atrakcyjną wycenę."
+              }
+            },
+            {
+              "ticker": "1AT",
+              "verdict": {
+                "vetoed": false,
+                "source": "qwen3.5:9b|think=1",
+                "verdict": "KUPUJ",
+                "thesis": "Spółka (1AT) w sektorze deweloperskim osiąga wzrost przychodów o 97.2% i zysku o 101.8%, co przy P/E 7.04 sugeruje atrakcyjną wycenę, pomimo wysokiego długu (D/E 111.1%)."
+              }
+            }
+          ],
+          "exec_date": "20261229",
+          "previous_holdings": [],
+          "new_holdings": [
+            "WAS",
+            "PLW",
+            "1AT"
+          ],
+          "sold": [],
+          "bought": [
+            "WAS",
+            "PLW",
+            "1AT"
+          ],
+          "exec_prices": {
+            "WAS": 12.35,
+            "PLW": 256.0,
+            "1AT": 66.6
+          },
+          "exec_flags": {}
+        }
+      ],
+      "data_quality_flags": {
+        "holdings": {},
+        "wig": []
+      }
+    }
+  },
+  "ex_ante_daily_candidates_as_of": {
+    "signal_date": "20261229",
+    "top3_by_variant": {
+      "AI_DEEP_GEMMA4_12B_MONTHLY_BUF5": [
+        "WAS",
+        "PLW",
+        "1AT"
+      ],
+      "AI_DEEP_QWEN35_9B_THINK_MONTHLY_BUF5": [
+        "WAS",
+        "1AT",
+        "PLW"
+      ]
+    }
+  }
+}

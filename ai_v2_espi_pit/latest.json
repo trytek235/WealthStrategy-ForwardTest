@@ -1,0 +1,433 @@
+{
+  "schema": "ai_v2_espi_pit_ex_ante_v1",
+  "spec_version": "ai_v2_espi_pit_v1.1",
+  "updated_utc": "2026-12-29T21:21:56Z",
+  "signal_date": "20261229",
+  "anchor_date": "20261228",
+  "wig_close": 162041.7188,
+  "model": "qwen3.5:9b",
+  "last_entry_hash": "09b5774221e71ba9615d0c6b6b82f276253fc326bdf51a070f3ccf300892cb01",
+  "universe_pit_count": 163,
+  "mech_vetoed_count": 33,
+  "llm_calls_made": 15,
+  "llm_fallbacks": 0,
+  "total_llm_seconds": 1430.6,
+  "vetoed_by_ai": [
+    "BFT",
+    "CMP",
+    "VOX",
+    "ACT"
+  ],
+  "gt85_tickers": [
+    "WAS",
+    "GPP",
+    "PGE"
+  ],
+  "top15_by_ai": [
+    {
+      "ticker": "WAS",
+      "quality_mom_score": 0.72836,
+      "ai_score": 92,
+      "verdict": "SILNE KUPUJ",
+      "red_flag_veto": false,
+      "thesis": "Spółka prezentuje wybitne wskaźniki wzrostowe z przychodami rosnącymi o 83,1% r/r oraz silnym FCF (yield 10,57%) na tle niskiego zadłużenia netto (-166,14 mln zł). Zarząd potwierdza realizację długoterminowych kontraktów w segmencie IT.",
+      "bull_points": [
+        "Wzrost przychodów o 83,1% r/r z silnym OCF TTM na poziomie 161,06 mln PLN",
+        "Czysta pozycja gotówkowa (Net Debt -166,14 mln PLN) i ROE 27,23%"
+      ],
+      "bear_points": [
+        "Kwartał Q1 2026 wykazał niższe przychody (111,9 mln PLN) niż średnia kwartalna",
+        "Sezonowość wpływu na przepływy: ujemne OCF w Q2 (-53,78 mln PLN) mimo ogólnego trendu wzrostowego"
+      ],
+      "last_q": "2026/Q3",
+      "pub_date": "2026-11-13",
+      "price": 12.35,
+      "turnover20d": 2805839.0,
+      "mom_6m": 48.335697496069386,
+      "knf_short_pct": 0.0,
+      "espi_count_45d": 3,
+      "has_pdf_summary": true,
+      "llm_fallback": false,
+      "elapsed_s": 98.25,
+      "thinking_chars": 10096
+    },
+    {
+      "ticker": "GPP",
+      "quality_mom_score": 0.57844,
+      "ai_score": 88,
+      "verdict": "KUPUJ",
+      "red_flag_veto": false,
+      "thesis": "Spółka wykazuje wybitną jakość gotówki z FCF yield na poziomie 6.84% i dodatnim OCF, przy niskim długu netto -54 mln PLN. Wzrost przychodów wyniósł 8.6% r/r w Q3/2026, choć ceny akcji znajdują się u szczytu (dystans do 52w max: 0.0%).",
+      "bull_points": [
+        "Wysoki ROE na poziomie 46.88%",
+        "Ujemny dług netto i silne przepływy pieniężne"
+      ],
+      "bear_points": [
+        "Sprzedaż akcji przez osoby pełniąca obowiązki zarządcze w ESPI",
+        "Kurs blisko maksimum 52 tygodniowe (dystans: 0.0%)"
+      ],
+      "last_q": "2026/Q3",
+      "pub_date": "2026-11-16",
+      "price": 63.8,
+      "turnover20d": 1796003.0,
+      "mom_6m": 53.0871781090134,
+      "knf_short_pct": 0.0,
+      "espi_count_45d": 5,
+      "has_pdf_summary": true,
+      "llm_fallback": false,
+      "elapsed_s": 93.76,
+      "thinking_chars": 10765
+    },
+    {
+      "ticker": "PGE",
+      "quality_mom_score": 0.5563,
+      "ai_score": 86,
+      "verdict": "KUPUJ",
+      "red_flag_veto": false,
+      "thesis": "PGE wykazuje wybitną poprawę efektywności operacyjnej z wzrostem marży EBIT o 10,99 pp i wzrostem EBIT Q/Q o 131,3% przy jednoczesnym utrzymaniu pozycji gotówkowej (-2145 mln PLN). Podwyższone mnożniki wyceny sugerują już cenę oczekiwań na dalsze zyski.",
+      "bull_points": [
+        "Czysta pozycja kapitałowa (net debt -2145 mln PLN) i wysoka konwersja OCF na EBIT (1,72x)",
+        "Eksplozywny wzrost rentowności: marża netto 15,67% i ROE 19,73%"
+      ],
+      "bear_points": [
+        "Sektor energetyki podlega regulacjom rządowym co ogranicza elastyczność cenową",
+        "Aktualny kurs jest na szczytach 52 tygodniowe (0,0% do max), co sugeruje pełną wycenę zysków"
+      ],
+      "last_q": "2026/Q3",
+      "pub_date": "2026-11-24",
+      "price": 17.815,
+      "turnover20d": 59855555.0,
+      "mom_6m": 63.21575813101239,
+      "knf_short_pct": 0.0,
+      "espi_count_45d": 8,
+      "has_pdf_summary": false,
+      "llm_fallback": false,
+      "elapsed_s": 96.04,
+      "thinking_chars": 10585
+    },
+    {
+      "ticker": "MBR",
+      "quality_mom_score": 0.71724,
+      "ai_score": 82,
+      "verdict": "KUPUJ",
+      "red_flag_veto": false,
+      "thesis": "Spółka Mo-BRUK (MBR) wykazuje wybitną dynamikę wzrostu z rosnącymi marżami (EBIT +370% r/r) i wysoką jakością przepływów pieniężnych (konwersja OCF/EBIT 92%), co potwierdza mocny fundamenty biznesowe mimo wysokiej dźwigni finansowej. Wzrost kursu o 45% w 6 miesiącach odzwierciedla silne sentyment inwestycyjne, a brak istotnych ryzyk prawnych (KNF) oraz stabilna struktura własno",
+      "bull_points": [
+        "Eksplozywny wzrost zysku netto (+227% r/r) i EBIT (+370% r/r) przy rosnących marżach operacyjnych.",
+        "Wysoka jakość przepływów pieniężnych (OCF TTM 150,9 mln PLN) i dodatni FCF (6,39% yield)."
+      ],
+      "bear_points": [
+        "Wysoki poziom dźwigni finansowej (dlug_do_kapitalu_pct: 76,1%), wymagający monitorowania obsługi zadłużenia.",
+        "Ryzyko konsolidacji rodzinnej i transakcje z powiązanymi podmiotami (EL-KAJO) mogą wpływać na niezależność decyzyjną."
+      ],
+      "last_q": "2026/Q3",
+      "pub_date": "2026-11-19",
+      "price": 484.0,
+      "turnover20d": 3130657.0,
+      "mom_6m": 45.27728751695903,
+      "knf_short_pct": 0.0,
+      "espi_count_45d": 6,
+      "has_pdf_summary": true,
+      "llm_fallback": false,
+      "elapsed_s": 95.4,
+      "thinking_chars": 9431
+    },
+    {
+      "ticker": "ASB",
+      "quality_mom_score": 0.70192,
+      "ai_score": 82,
+      "verdict": "KUPUJ",
+      "red_flag_veto": false,
+      "thesis": "Spółka ASB generuje wyjątkowy wzrost fundamentalny z przychodami rosnącymi o 149.1% r/r i zyskiem netto skokiem o 368.7% r/r, przy solidnym TTM FCF yield na poziomie 7.92% oraz niskim długiem netto (167.1 mln PLN).",
+      "bull_points": [
+        "Eksplozywny wzrost przychodów o 149.1% r/r i EBIT o 237.8% r/r",
+        "Dobra jakość przepływów pieniężnych w skali TTM (FCF 737.84 mln PLN, konwersja OCF/EBIT 0.96)"
+      ],
+      "bear_points": [
+        "Zmienność przepływów gotówkowych z ujemnym OCF w Q1 (-75.81 mln PLN) i Q3 (-178.39 mln PLN)",
+        "Niska marża operacyjna na poziomie TTM wynosząca 3.73%"
+      ],
+      "last_q": "2026/Q3",
+      "pub_date": "2026-11-05",
+      "price": 167.9,
+      "turnover20d": 37162235.0,
+      "mom_6m": 149.50218444437843,
+      "knf_short_pct": 0.0,
+      "espi_count_45d": 2,
+      "has_pdf_summary": true,
+      "llm_fallback": false,
+      "elapsed_s": 96.56,
+      "thinking_chars": 10786
+    },
+    {
+      "ticker": "LPP",
+      "quality_mom_score": 0.74846,
+      "ai_score": 78,
+      "verdict": "KUPUJ",
+      "red_flag_veto": false,
+      "thesis": "Spółka generuje wybitne wyniki z wzrostem EBIT o 314,7% r/r i przepływami pieniężnymi OCF na poziomie 6966 mln PLN, mimo wysokiego dźwignia finansowego (121,8%).",
+      "bull_points": [
+        "Eksplozywny wzrost zysku netto o 500% r/r napędzany przez poprawę marży",
+        "Silne przepływy pieniężne (OCF TTM 6966 mln PLN) i dodatni FCF"
+      ],
+      "bear_points": [
+        "Świeża sprzedaż akcji przez insiderów w grudniu 2026 roku (ESPI)",
+        "Wysoki poziom dźwignia finansowego: dług netto do kapitału na poziomie 121,8%"
+      ],
+      "last_q": "2026/Q3",
+      "pub_date": "2026-12-03",
+      "price": 32540.0,
+      "turnover20d": 95828940.0,
+      "mom_6m": 57.96116504854369,
+      "knf_short_pct": 0.0,
+      "espi_count_45d": 4,
+      "has_pdf_summary": true,
+      "llm_fallback": false,
+      "elapsed_s": 92.72,
+      "thinking_chars": 10666
+    },
+    {
+      "ticker": "ALE",
+      "quality_mom_score": 0.67561,
+      "ai_score": 78,
+      "verdict": "KUPUJ",
+      "red_flag_veto": false,
+      "thesis": "Allegro generuje silne przepływy pieniężne (FCF TTM 2414 mln PLN) przy rosnących marżach EBIT (+34% r/r), co wspiera agresywny program skupu akcji, mimo wysokiego zadłużenia netto w stosunku do kapitału (55%). Akcje blisko ATH (-1.4%) sugerują pełne wycenienie wzrostu.",
+      "bull_points": [
+        "Wzrost przychodów Q/Q +22.4% i EBIT +34.0%",
+        "Program skupu akcji własnych z podwyższoną ceną maksymalną (ESPI D-41d)"
+      ],
+      "bear_points": [
+        "Wysoka wycena - Yield na zysk 2.48% i bliskość ATH (-1.4%)",
+        "Stosunek Dług Netto do Kapitału 55.0% jest wysoki dla spółki niebankowej"
+      ],
+      "last_q": "2026/Q3",
+      "pub_date": "2026-11-12",
+      "price": 74.48,
+      "turnover20d": 338262882.0,
+      "mom_6m": 150.81663579727228,
+      "knf_short_pct": 0.0,
+      "espi_count_45d": 8,
+      "has_pdf_summary": false,
+      "llm_fallback": false,
+      "elapsed_s": 94.03,
+      "thinking_chars": 10358
+    },
+    {
+      "ticker": "IMS",
+      "quality_mom_score": 0.65472,
+      "ai_score": 78,
+      "verdict": "KUPUJ",
+      "red_flag_veto": false,
+      "thesis": "Spółka notuje silny wzrost przychodów (+43.5% r/r) i zysków netto (+76.1%) przy marży netto 13.2%, generując dodatni przepływ gotówki (FCF Yield 6.05%). Mimo wysokiego zadłużenia (D/E 66.3%), wycena przy kursie 4.04 PLN wydaje się atrakcyjna pod kątem FCF.",
+      "bull_points": [
+        "Silny wzrost kwartalny przychodów (+43.5%) i EBIT (+73.5%)",
+        "Pozytywny przepływ gotówki (FCF Yield 6.05% i konwersja OCF/EBIT 1.12)"
+      ],
+      "bear_points": [
+        "Wysoki poziom zadłużenia netto do kapitału (66.3%)",
+        "Zmienność przychodów między kwartałami (spadek w Q1 2026)"
+      ],
+      "last_q": "2026/Q3",
+      "pub_date": "2026-11-25",
+      "price": 4.035,
+      "turnover20d": 141764.0,
+      "mom_6m": 107.65466026462462,
+      "knf_short_pct": 0.0,
+      "espi_count_45d": 5,
+      "has_pdf_summary": false,
+      "llm_fallback": false,
+      "elapsed_s": 98.66,
+      "thinking_chars": 10909
+    },
+    {
+      "ticker": "DIG",
+      "quality_mom_score": 0.64079,
+      "ai_score": 78,
+      "verdict": "KUPUJ",
+      "red_flag_veto": false,
+      "thesis": "Spółka DIG wykazuje wybitną dynamikę wzrostu (przychody +153.9% r/r) i generuje silne przepływy pieniężne (OCF TTM 106 mln PLN), co przy wysokiej marży netto (24.45%) uzasadnia pozycję inwestycyjną pomimo wysokiego dźwigniowania finansowego.",
+      "bull_points": [
+        "Eksplozywny wzrost przychodów o 153.9% rok do roku oraz EBIT o 89.1%.",
+        "Silna jakość przepływów pieniężnych z konwersją OCF na EBIT powyżej 120% i dodatnim FCF TTM."
+      ],
+      "bear_points": [
+        "Wysoki wskaźnik zadłużenia netto do kapitału (196.4%) stanowi istotne ryzyko finansowe.",
+        "Ostatni momentum cenowy jest ujemny (-18.3% w 3 miesiące), co sugeruje niedawne korekty."
+      ],
+      "last_q": "2026/Q3",
+      "pub_date": "2026-11-23",
+      "price": 325.0,
+      "turnover20d": 5586840.0,
+      "mom_6m": 62.58129064532265,
+      "knf_short_pct": 0.0,
+      "espi_count_45d": 3,
+      "has_pdf_summary": true,
+      "llm_fallback": false,
+      "elapsed_s": 96.54,
+      "thinking_chars": 10500
+    },
+    {
+      "ticker": "CLD",
+      "quality_mom_score": 0.7399,
+      "ai_score": 76,
+      "verdict": "KUPUJ",
+      "red_flag_veto": false,
+      "thesis": "Spółka generuje silne wzrostowe przychody (+29.8% r/r) i posiada zdrowy bilans z ujemnym długiem netto (-17.47 mln PLN), jednak jakość zysku jest obciążona jednorazowym zdarzeniem, co wymaga ostrożnej wyceny.",
+      "bull_points": [
+        "Wysoka konwersja gotówki OCF/EBIT (1.18x) i silny FCF yield (3.32%)",
+        "Ujemny dług netto (-17.47 mln PLN) zapewnia bezpieczeństwo finansowe"
+      ],
+      "bear_points": [
+        "Zysk netto napędzany przez jednorazowe zdarzenie (według raportu)",
+        "Wysoka wycena przy earnings yield na poziomie 3.17%"
+      ],
+      "last_q": "2026/Q3",
+      "pub_date": "2026-11-30",
+      "price": 129.0,
+      "turnover20d": 554885.0,
+      "mom_6m": 100.85261155104925,
+      "knf_short_pct": 0.0,
+      "espi_count_45d": 3,
+      "has_pdf_summary": true,
+      "llm_fallback": false,
+      "elapsed_s": 94.81,
+      "thinking_chars": 10578
+    },
+    {
+      "ticker": "VOX",
+      "quality_mom_score": 0.59922,
+      "ai_score": 72,
+      "verdict": "NEUTRALNIE",
+      "red_flag_veto": true,
+      "thesis": "Spółka wykazuje silne fundamenty z wzrostem EBIT o 33,6% r/r i wysokim ROE na poziomie 27%, jednak obecność flagi ryzyka (red_flag_risk_0_2=2) wymusza ostrożność pomimo dobrych wskaźników płynności.",
+      "bull_points": [
+        "Wzrost zysku netto o 33,6% r/r przy marży operacyjnej na poziomie 25,8%",
+        "Silny momentum 6-miesięczny (+60,3%) i dodatni przepływ pieniężny (OCF TTM: 192,76 mln PLN)"
+      ],
+      "bear_points": [
+        "Aktywna flaga ryzyka w raporcie (red_flag_risk_0_2=2) sugerująca materiałne zagrożenie lub istotną korektę",
+        "Wysoka zmienność kwartalna przychodów (spadek z 184,82 mln PLN w Q2 do 155,54 mln PLN w Q3)"
+      ],
+      "last_q": "2026/Q3",
+      "pub_date": "2026-11-25",
+      "price": 158.4,
+      "turnover20d": 1028722.0,
+      "mom_6m": 60.32388663967612,
+      "knf_short_pct": 0.0,
+      "espi_count_45d": 2,
+      "has_pdf_summary": true,
+      "llm_fallback": false,
+      "elapsed_s": 97.14,
+      "thinking_chars": 10517
+    },
+    {
+      "ticker": "ZAB",
+      "quality_mom_score": 0.59608,
+      "ai_score": 72,
+      "verdict": "KUPUJ",
+      "red_flag_veto": false,
+      "thesis": "Spółka generuje wybitne przepływy pieniężne z wysokim yieldem FCF na poziomie 13,88% przy wzroście przychodów TTM o 14,3%, jednak naraża się na ryzyko finansowe przez wysoki dług netto do kapitału wynoszący 344,9%.",
+      "bull_points": [
+        "Wysoki FCF Yield na poziomie 13,88%",
+        "Konwersja gotówki OCF/EBIT > 1.0 (1.96)"
+      ],
+      "bear_points": [
+        "Duża dźwignia finansowa: Dług netto do kapitału 344,9%",
+        "Utrata zysku w Q1 2026 (-73 mln PLN)"
+      ],
+      "last_q": "2026/Q3",
+      "pub_date": "2026-10-27",
+      "price": 31.49,
+      "turnover20d": 27456241.0,
+      "mom_6m": 40.03584277207819,
+      "knf_short_pct": 0.0,
+      "espi_count_45d": 5,
+      "has_pdf_summary": false,
+      "llm_fallback": false,
+      "elapsed_s": 96.34,
+      "thinking_chars": 11406
+    },
+    {
+      "ticker": "ACT",
+      "quality_mom_score": 0.55942,
+      "ai_score": 72,
+      "verdict": "NEUTRALNIE",
+      "red_flag_veto": true,
+      "thesis": "Spółka ACT wykazuje wybitną dynamikę fundamentalną z wzrostem EBIT o 269% r/r i silnymi przepływami pieniężnymi (OCF 84,2 mln zł), jednak wynik jest częściowo napędzany jednorazowymi przychodami finansowymi. Obecny flag ryzyka (red_flag_risk_0_2 >= 1) wymusza ostrożność pomimo mocnych wskaźników.",
+      "bull_points": [
+        "Wzrost EBIT o 269% r/r do 40,45 mln zł w Q3/2026",
+        "Ujemny dług netto (-52,7 mln zł) i wysoka konwersja gotówki (OCF/EBIT = 0,93)"
+      ],
+      "bear_points": [
+        "Flag ryzyka systemowego (red_flag_risk_0_2 >= 1) wskazujący na potencjalne zagrożenie materialne",
+        "Zależność od jednorazowych przychodów finansowych (5,25 mln zł vs 0,3 mln zł rok wcześniej)"
+      ],
+      "last_q": "2026/Q3",
+      "pub_date": "2026-11-27",
+      "price": 61.9,
+      "turnover20d": 2779726.0,
+      "mom_6m": 107.02341137123747,
+      "knf_short_pct": 0.0,
+      "espi_count_45d": 3,
+      "has_pdf_summary": true,
+      "llm_fallback": false,
+      "elapsed_s": 97.49,
+      "thinking_chars": 10491
+    },
+    {
+      "ticker": "BFT",
+      "quality_mom_score": 0.65235,
+      "ai_score": 58,
+      "verdict": "NEUTRALNIE",
+      "red_flag_veto": true,
+      "thesis": "Spółka generuje silne wzrosty przychodów (+27% r/r) i zysków netto (+34%), jednak wysokie dźwignia finansowa (D/E 121%) oraz flaga ryzyka w raporcie (red_flag_risk_0_2=1) uniemożliwiają rekomendację kupna mimo dobrych wyników operacyjnych.",
+      "bull_points": [
+        "Szybki wzrost przychodów o 27,2% r/r napędzany przez rynek turecki (+169,6%).",
+        "Silny wzrost zysku netto o 34,4% r/r i dodatnie przepływy pieniężne (OCF) w Q3 2026."
+      ],
+      "bear_points": [
+        "Krytycznie wysoka dźwignia finansowa (Dług Netto do Kapitału 121,5%) sugerująca ryzyko niewypłacalności.",
+        "Aktywne flagi ryzyka w raporcie (red_flag_risk_0_2=1) oraz historyczne spłaty zadłużenia wpływające na jakość przepływów."
+      ],
+      "last_q": "2026/Q3",
+      "pub_date": "2026-11-19",
+      "price": 7150.0,
+      "turnover20d": 78126810.0,
+      "mom_6m": 76.54320987654322,
+      "knf_short_pct": 0.0,
+      "espi_count_45d": 8,
+      "has_pdf_summary": true,
+      "llm_fallback": false,
+      "elapsed_s": 91.06,
+      "thinking_chars": 9885
+    },
+    {
+      "ticker": "CMP",
+      "quality_mom_score": 0.60169,
+      "ai_score": 58,
+      "verdict": "NEUTRALNIE",
+      "red_flag_veto": true,
+      "thesis": "Spółka generuje solidne zyski operacyjne (wzrost EBIT o 64,7% r/r) i posiada umiarkowany poziom zadłużenia (26,2%), jednak jakość gotówki jest niestabilna (ujemny OCF w Q1 i Q3 2026), a obecność flagi ryzyka (red_flag_risk_0_2=2) oraz komunikaty o transakcjach przez osoby zarządzające sugerują wewnętrzne napięcia.",
+      "bull_points": [
+        "Wysoka rentowność własna (ROE TTM: 17,38%) i dodatnia marża operacyjna (11,0%).",
+        "Zarząd wykazuje zainteresowanie akcjami poprzez nabycie akcji własnych (ESPI 2026-12-18)."
+      ],
+      "bear_points": [
+        "Niestabilność przepływów pieniężnych z operacji (OCF ujemne w Q1 i Q3 2026).",
+        "Aktywność osób zarządzających na rynku akcji (sprzedaże/zbycia) oraz flaga ryzyka systemowego (red_flag_risk_0_2=2)."
+      ],
+      "last_q": "2026/Q3",
+      "pub_date": "2026-11-20",
+      "price": 129.4,
+      "turnover20d": 2162003.0,
+      "mom_6m": 122.71944922547333,
+      "knf_short_pct": 0.0,
+      "espi_count_45d": 8,
+      "has_pdf_summary": true,
+      "llm_fallback": false,
+      "elapsed_s": 91.78,
+      "thinking_chars": 9657
+    }
+  ]
+}
