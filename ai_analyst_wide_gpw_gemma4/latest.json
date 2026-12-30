@@ -1,36 +1,36 @@
 {
   "schema": "ai_analyst_wide_gpw_gemma4_shadow_v1",
   "spec_version": "ai_wide_gpw_gemma4_v1.0",
-  "updated_utc": "2026-12-29T20:43:55Z",
-  "signal_date": "20261229",
+  "updated_utc": "2026-12-30T20:41:54Z",
+  "signal_date": "20261230",
   "anchor_date": "20261216",
-  "wig_close": 162041.7188,
+  "wig_close": 161660.7344,
   "model": "gemma4:e4b",
-  "last_entry_hash": "37a3a6929fe1092ac23cc782fc9dc8c1b6d76fa3e577f9cb2bd023f0d758a95a",
+  "last_entry_hash": "4ac8326b52db932bab57622b1207848971f8c0d7332767654dbaa8cadc585252",
   "screened_liquid_count": 169,
-  "screened_sma200_count": 99,
-  "yf_fundamentals_ok": 99,
-  "llm_calls_made": 9,
+  "screened_sma200_count": 97,
+  "yf_fundamentals_ok": 97,
+  "llm_calls_made": 6,
   "top3_picks": [
     {
       "ticker": "WAS",
-      "final_score": 86.75,
-      "quant_fund_score": 85.49,
+      "final_score": 87.34,
+      "quant_fund_score": 86.69,
       "ai_score": 88,
       "verdict": "SILNE KUPUJ",
       "red_flag_veto": false,
-      "thesis": "Spółka wykazuje silny wzrost, z rocznym wzrostem przychodów na poziomie 83.1% i wzrostem zysku na poziomie 233.3%, przy jednoczesnej solidnej rentowności (ROE 30.58%). Obecna wycena (Trailing PE 13.4) wydaje się atrakcyjna w kontekście dynamiki wzrostu.",
+      "thesis": "Spółka wykazuje silne fundamenty wzrostowe, co potwierdza wzrost przychodów o 83.1% RR i wzrost zysku o 233.3% RR, przy jednoczesnej atrakcyjnej wycenie (Trailing PE 13.4).",
       "bull_points": [
-        "Wyjątkowy wzrost zysku rok do roku na poziomie 233.3%",
-        "Wysoka rentowność (ROE 30.58%) i silna pozycja finansowa (Wolna Gotówka 115.0 mln PLN)"
+        "Wysoki wzrost przychodów RR na poziomie 83.1% oraz wzrost zysku RR na poziomie 233.3%.",
+        "Silna rentowność z ROE na poziomie 30.58% i marża operacyjna na poziomie 14.81%."
       ],
       "bear_points": [
-        "Wysoka wycena względem Book to Price (3.49)",
-        "Brak danych dla Forward PE uniemożliwia pełną ocenę przyszłej wyceny"
+        "Wysoka wycena względem Book to Price (3.49) może sugerować wysokie oczekiwania rynkowe.",
+        "Brak danych dla Forward PE uniemożliwia pełną ocenę przyszłej wyceny."
       ],
       "llm_fallback": false,
-      "momentum": 118.2,
-      "close": 12.35,
+      "momentum": 123.28,
+      "close": 12.95,
       "median_turnover_20d_pln": 2805839.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
@@ -51,8 +51,8 @@
     },
     {
       "ticker": "1AT",
-      "final_score": 83.45,
-      "quant_fund_score": 78.91,
+      "final_score": 83.38,
+      "quant_fund_score": 78.75,
       "ai_score": 88,
       "verdict": "SILNE KUPUJ",
       "red_flag_veto": false,
@@ -66,9 +66,9 @@
         "Wysoki poziom zadłużenia netto wynoszący 1954.28 mln PLN."
       ],
       "llm_fallback": false,
-      "momentum": 18.93,
-      "close": 66.6,
-      "median_turnover_20d_pln": 1174104.0,
+      "momentum": 17.86,
+      "close": 66.0,
+      "median_turnover_20d_pln": 1178411.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
         "sector": "Real Estate",
@@ -87,63 +87,63 @@
       }
     },
     {
-      "ticker": "PLW",
-      "final_score": 80.37,
-      "quant_fund_score": 75.74,
-      "ai_score": 85,
-      "verdict": "KUPUJ",
+      "ticker": "MBR",
+      "final_score": 81.0,
+      "quant_fund_score": 74.0,
+      "ai_score": 88,
+      "verdict": "SILNE KUPUJ",
       "red_flag_veto": false,
-      "thesis": "Spółka wykazuje silny wzrost zysku (151.9% RR) przy atrakcyjnej wycenie forward PE na poziomie 11.4, co sugeruje potencjał wzrostu. Wysoka marża operacyjna (54.92%) i pozytywny bilans finansowy wspierają tę tezę.",
+      "thesis": "Spółka wykazuje silne fundamenty wzrostowe, co potwierdza 80.8% wzrost przychodów RR, przy jednoczesnym wysokim ROE na poziomie 54.27%. Wycena jest atrakcyjna, z trailing PE na poziomie 14.24.",
       "bull_points": [
-        "Wzrost zysku RR na poziomie 151.9% oraz wysoka marża operacyjna wynosząca 54.92%.",
-        "Niski wskaźnik zadłużenia do kapitału (1.3%) oraz dodatnia wolna gotówka (206.45 mln PLN)."
+        "Wysoki wzrost przychodów RR na poziomie 80.8%",
+        "Bardzo wysoka rentowność, z ROE wynoszącym 54.27%"
       ],
       "bear_points": [
-        "Momentum 90-dniowe (2.43%) jest umiarkowane, co sugeruje brak gwałtownego napędu cenowego.",
-        "Ostatnie kwartalne zyski wykazują zmienność, w tym wynik ujemny (-8.52 mln PLN) w jednym z ostatnich okresów."
+        "Wskaźnik zadłużenia do kapitału na poziomie 75.6%",
+        "Forward PE (15.19) jest wyższy niż Trailing PE (14.24), sugerując oczekiwany spowolnienie wzrostu"
       ],
       "llm_fallback": false,
-      "momentum": 4.07,
-      "close": 256.0,
-      "median_turnover_20d_pln": 798990.0,
+      "momentum": 28.95,
+      "close": 481.0,
+      "median_turnover_20d_pln": 3130657.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
-        "sector": "Communication Services",
-        "latest_quarter": "2026-06-30",
-        "trailing_pe": 17.34,
-        "forward_pe": 11.4,
-        "pb": 4.9,
-        "ev_ebitda": 8.72,
-        "roe_pct": 29.98,
-        "rev_growth_pct": 4.0,
-        "earn_growth_pct": 151.9,
-        "op_margin_pct": 54.92,
-        "fcf_mln_pln": 206.45,
-        "debt_to_equity_pct": 1.3,
-        "mcap_mln_pln": 1686.5
+        "sector": "Industrials",
+        "latest_quarter": "2026-09-30",
+        "trailing_pe": 14.24,
+        "forward_pe": 15.19,
+        "pb": 6.84,
+        "ev_ebitda": 9.15,
+        "roe_pct": 54.27,
+        "rev_growth_pct": 80.8,
+        "earn_growth_pct": null,
+        "op_margin_pct": 37.31,
+        "fcf_mln_pln": 62.92,
+        "debt_to_equity_pct": 75.6,
+        "mcap_mln_pln": 1693.2
       }
     }
   ],
   "top5_cards": [
     {
       "ticker": "WAS",
-      "final_score": 86.75,
-      "quant_fund_score": 85.49,
+      "final_score": 87.34,
+      "quant_fund_score": 86.69,
       "ai_score": 88,
       "verdict": "SILNE KUPUJ",
       "red_flag_veto": false,
-      "thesis": "Spółka wykazuje silny wzrost, z rocznym wzrostem przychodów na poziomie 83.1% i wzrostem zysku na poziomie 233.3%, przy jednoczesnej solidnej rentowności (ROE 30.58%). Obecna wycena (Trailing PE 13.4) wydaje się atrakcyjna w kontekście dynamiki wzrostu.",
+      "thesis": "Spółka wykazuje silne fundamenty wzrostowe, co potwierdza wzrost przychodów o 83.1% RR i wzrost zysku o 233.3% RR, przy jednoczesnej atrakcyjnej wycenie (Trailing PE 13.4).",
       "bull_points": [
-        "Wyjątkowy wzrost zysku rok do roku na poziomie 233.3%",
-        "Wysoka rentowność (ROE 30.58%) i silna pozycja finansowa (Wolna Gotówka 115.0 mln PLN)"
+        "Wysoki wzrost przychodów RR na poziomie 83.1% oraz wzrost zysku RR na poziomie 233.3%.",
+        "Silna rentowność z ROE na poziomie 30.58% i marża operacyjna na poziomie 14.81%."
       ],
       "bear_points": [
-        "Wysoka wycena względem Book to Price (3.49)",
-        "Brak danych dla Forward PE uniemożliwia pełną ocenę przyszłej wyceny"
+        "Wysoka wycena względem Book to Price (3.49) może sugerować wysokie oczekiwania rynkowe.",
+        "Brak danych dla Forward PE uniemożliwia pełną ocenę przyszłej wyceny."
       ],
       "llm_fallback": false,
-      "momentum": 118.2,
-      "close": 12.35,
+      "momentum": 123.28,
+      "close": 12.95,
       "median_turnover_20d_pln": 2805839.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
@@ -164,8 +164,8 @@
     },
     {
       "ticker": "1AT",
-      "final_score": 83.45,
-      "quant_fund_score": 78.91,
+      "final_score": 83.38,
+      "quant_fund_score": 78.75,
       "ai_score": 88,
       "verdict": "SILNE KUPUJ",
       "red_flag_veto": false,
@@ -179,9 +179,9 @@
         "Wysoki poziom zadłużenia netto wynoszący 1954.28 mln PLN."
       ],
       "llm_fallback": false,
-      "momentum": 18.93,
-      "close": 66.6,
-      "median_turnover_20d_pln": 1174104.0,
+      "momentum": 17.86,
+      "close": 66.0,
+      "median_turnover_20d_pln": 1178411.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
         "sector": "Real Estate",
@@ -200,61 +200,24 @@
       }
     },
     {
-      "ticker": "PLW",
-      "final_score": 80.37,
-      "quant_fund_score": 75.74,
-      "ai_score": 85,
-      "verdict": "KUPUJ",
-      "red_flag_veto": false,
-      "thesis": "Spółka wykazuje silny wzrost zysku (151.9% RR) przy atrakcyjnej wycenie forward PE na poziomie 11.4, co sugeruje potencjał wzrostu. Wysoka marża operacyjna (54.92%) i pozytywny bilans finansowy wspierają tę tezę.",
-      "bull_points": [
-        "Wzrost zysku RR na poziomie 151.9% oraz wysoka marża operacyjna wynosząca 54.92%.",
-        "Niski wskaźnik zadłużenia do kapitału (1.3%) oraz dodatnia wolna gotówka (206.45 mln PLN)."
-      ],
-      "bear_points": [
-        "Momentum 90-dniowe (2.43%) jest umiarkowane, co sugeruje brak gwałtownego napędu cenowego.",
-        "Ostatnie kwartalne zyski wykazują zmienność, w tym wynik ujemny (-8.52 mln PLN) w jednym z ostatnich okresów."
-      ],
-      "llm_fallback": false,
-      "momentum": 4.07,
-      "close": 256.0,
-      "median_turnover_20d_pln": 798990.0,
-      "knf_short_pct": 0.0,
-      "key_metrics": {
-        "sector": "Communication Services",
-        "latest_quarter": "2026-06-30",
-        "trailing_pe": 17.34,
-        "forward_pe": 11.4,
-        "pb": 4.9,
-        "ev_ebitda": 8.72,
-        "roe_pct": 29.98,
-        "rev_growth_pct": 4.0,
-        "earn_growth_pct": 151.9,
-        "op_margin_pct": 54.92,
-        "fcf_mln_pln": 206.45,
-        "debt_to_equity_pct": 1.3,
-        "mcap_mln_pln": 1686.5
-      }
-    },
-    {
       "ticker": "MBR",
-      "final_score": 79.6,
-      "quant_fund_score": 74.2,
-      "ai_score": 85,
-      "verdict": "KUPUJ",
+      "final_score": 81.0,
+      "quant_fund_score": 74.0,
+      "ai_score": 88,
+      "verdict": "SILNE KUPUJ",
       "red_flag_veto": false,
-      "thesis": "Spółka wykazuje silne fundamenty wzrostowe, co potwierdza 80.8% wzrost przychodów RR, przy jednoczesnym atrakcyjnym wskaźniku trailing PE na poziomie 14.24.",
+      "thesis": "Spółka wykazuje silne fundamenty wzrostowe, co potwierdza 80.8% wzrost przychodów RR, przy jednoczesnym wysokim ROE na poziomie 54.27%. Wycena jest atrakcyjna, z trailing PE na poziomie 14.24.",
       "bull_points": [
-        "Wysoki wzrost przychodów RR na poziomie 80.8% oraz marża operacyjna na poziomie 37.31%.",
-        "Wysoka rentowność ROE na poziomie 54.27% i silna pozycja gotówkowa (FCF 62.92 mln PLN)."
+        "Wysoki wzrost przychodów RR na poziomie 80.8%",
+        "Bardzo wysoka rentowność, z ROE wynoszącym 54.27%"
       ],
       "bear_points": [
-        "Wskaźnik długu do kapitału na poziomie 75.6% wymaga monitorowania.",
-        "Wzrost zysku RR nie jest podany (null), co utrudnia pełną ocenę dynamiki zysku."
+        "Wskaźnik zadłużenia do kapitału na poziomie 75.6%",
+        "Forward PE (15.19) jest wyższy niż Trailing PE (14.24), sugerując oczekiwany spowolnienie wzrostu"
       ],
       "llm_fallback": false,
-      "momentum": 29.07,
-      "close": 484.0,
+      "momentum": 28.95,
+      "close": 481.0,
       "median_turnover_20d_pln": 3130657.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
@@ -274,40 +237,77 @@
       }
     },
     {
-      "ticker": "MUR",
-      "final_score": 79.47,
-      "quant_fund_score": 73.94,
+      "ticker": "PLW",
+      "final_score": 80.37,
+      "quant_fund_score": 75.74,
       "ai_score": 85,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
-      "thesis": "Spółka wykazuje silny wzrost przychodów (80.1% RR) i zysku (122.1% RR) przy atrakcyjnych wskaźnikach wyceny (Trailing PE 6.4). Mimo wysokiego wskaźnika długu do kapitału (107.3%), wysoka rentowność (ROE 36.16%) sugeruje solidne fundamenty.",
+      "thesis": "Spółka wykazuje silny wzrost zysku (151.9% RR) przy atrakcyjnej wycenie forward PE na poziomie 11.4, co sugeruje potencjał wzrostu. Wysoka marża operacyjna (54.92%) i pozytywny bilans finansowy wspierają tę tezę.",
       "bull_points": [
-        "Wysoki wzrost przychodów RR na poziomie 80.1% oraz wzrost zysku RR na poziomie 122.1%.",
-        "Atrakcyjna wycena z Trailing PE wynoszącym 6.4 oraz wysoka marża operacyjna na poziomie 22.1%."
+        "Wzrost zysku RR na poziomie 151.9% oraz wysoka marża operacyjna wynosząca 54.92%.",
+        "Niski wskaźnik zadłużenia do kapitału (1.3%) oraz dodatnia wolna gotówka (206.45 mln PLN)."
       ],
       "bear_points": [
-        "Wskaźnik długu do kapitału wynosi 107.3%, co wskazuje na znaczące zadłużenie.",
-        "Momentum 90-dniowe jest ujemne (-1.04%), co sugeruje krótkoterminową presję spadkową."
+        "Momentum 90-dniowe (2.43%) jest umiarkowane, co sugeruje brak gwałtownego napędu cenowego.",
+        "Ostatnie kwartalne zyski wykazują zmienność, w tym wynik ujemny (-8.52 mln PLN) w jednym z ostatnich okresów."
       ],
       "llm_fallback": false,
-      "momentum": -1.81,
-      "close": 38.05,
-      "median_turnover_20d_pln": 1074850.0,
+      "momentum": 2.81,
+      "close": 256.0,
+      "median_turnover_20d_pln": 798990.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
-        "sector": "Consumer Cyclical",
+        "sector": "Communication Services",
         "latest_quarter": "2026-06-30",
-        "trailing_pe": 6.4,
-        "forward_pe": 5.47,
-        "pb": 2.24,
-        "ev_ebitda": 6.89,
-        "roe_pct": 36.16,
-        "rev_growth_pct": 80.1,
-        "earn_growth_pct": 122.1,
-        "op_margin_pct": 22.1,
-        "fcf_mln_pln": 29.42,
-        "debt_to_equity_pct": 107.3,
-        "mcap_mln_pln": 1550.4
+        "trailing_pe": 17.34,
+        "forward_pe": 11.4,
+        "pb": 4.9,
+        "ev_ebitda": 8.72,
+        "roe_pct": 29.98,
+        "rev_growth_pct": 4.0,
+        "earn_growth_pct": 151.9,
+        "op_margin_pct": 54.92,
+        "fcf_mln_pln": 206.45,
+        "debt_to_equity_pct": 1.3,
+        "mcap_mln_pln": 1686.5
+      }
+    },
+    {
+      "ticker": "IMS",
+      "final_score": 79.53,
+      "quant_fund_score": 74.06,
+      "ai_score": 85,
+      "verdict": "KUPUJ",
+      "red_flag_veto": false,
+      "thesis": "Spółka wykazuje silny wzrost przychodów (43.5% RR) i zysku (75.0% RR) przy akceptowalnej wycenie (Trailing PE 14.41). Wysoka marża operacyjna na poziomie 20.1% sugeruje silną pozycję rynkową.",
+      "bull_points": [
+        "Wzrost przychodów RR na poziomie 43.5% oraz wzrost zysku RR na poziomie 75.0%.",
+        "Wysoka marża operacyjna wynosząca 20.1% i ROE na poziomie 18.78%."
+      ],
+      "bear_points": [
+        "Wskaźnik Dług/Kapitał wynosi 55.5%, co wymaga monitorowania poziomu zadłużenia.",
+        "Forward PE nie jest dostępny, co utrudnia pełną ocenę wyceny przyszłych zysków."
+      ],
+      "llm_fallback": false,
+      "momentum": 68.44,
+      "close": 4.11,
+      "median_turnover_20d_pln": 141764.0,
+      "knf_short_pct": 0.0,
+      "key_metrics": {
+        "sector": "Communication Services",
+        "latest_quarter": "2026-06-30",
+        "trailing_pe": 14.41,
+        "forward_pe": null,
+        "pb": 2.8,
+        "ev_ebitda": 9.22,
+        "roe_pct": 18.78,
+        "rev_growth_pct": 43.5,
+        "earn_growth_pct": 75.0,
+        "op_margin_pct": 20.1,
+        "fcf_mln_pln": 8.45,
+        "debt_to_equity_pct": 55.5,
+        "mcap_mln_pln": 139.1
       }
     }
   ],
@@ -315,23 +315,23 @@
   "full_ranking": [
     {
       "ticker": "WAS",
-      "final_score": 86.75,
-      "quant_fund_score": 85.49,
+      "final_score": 87.34,
+      "quant_fund_score": 86.69,
       "ai_score": 88,
       "verdict": "SILNE KUPUJ",
       "red_flag_veto": false,
-      "thesis": "Spółka wykazuje silny wzrost, z rocznym wzrostem przychodów na poziomie 83.1% i wzrostem zysku na poziomie 233.3%, przy jednoczesnej solidnej rentowności (ROE 30.58%). Obecna wycena (Trailing PE 13.4) wydaje się atrakcyjna w kontekście dynamiki wzrostu.",
+      "thesis": "Spółka wykazuje silne fundamenty wzrostowe, co potwierdza wzrost przychodów o 83.1% RR i wzrost zysku o 233.3% RR, przy jednoczesnej atrakcyjnej wycenie (Trailing PE 13.4).",
       "bull_points": [
-        "Wyjątkowy wzrost zysku rok do roku na poziomie 233.3%",
-        "Wysoka rentowność (ROE 30.58%) i silna pozycja finansowa (Wolna Gotówka 115.0 mln PLN)"
+        "Wysoki wzrost przychodów RR na poziomie 83.1% oraz wzrost zysku RR na poziomie 233.3%.",
+        "Silna rentowność z ROE na poziomie 30.58% i marża operacyjna na poziomie 14.81%."
       ],
       "bear_points": [
-        "Wysoka wycena względem Book to Price (3.49)",
-        "Brak danych dla Forward PE uniemożliwia pełną ocenę przyszłej wyceny"
+        "Wysoka wycena względem Book to Price (3.49) może sugerować wysokie oczekiwania rynkowe.",
+        "Brak danych dla Forward PE uniemożliwia pełną ocenę przyszłej wyceny."
       ],
       "llm_fallback": false,
-      "momentum": 118.2,
-      "close": 12.35,
+      "momentum": 123.28,
+      "close": 12.95,
       "median_turnover_20d_pln": 2805839.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
@@ -352,8 +352,8 @@
     },
     {
       "ticker": "1AT",
-      "final_score": 83.45,
-      "quant_fund_score": 78.91,
+      "final_score": 83.38,
+      "quant_fund_score": 78.75,
       "ai_score": 88,
       "verdict": "SILNE KUPUJ",
       "red_flag_veto": false,
@@ -367,9 +367,9 @@
         "Wysoki poziom zadłużenia netto wynoszący 1954.28 mln PLN."
       ],
       "llm_fallback": false,
-      "momentum": 18.93,
-      "close": 66.6,
-      "median_turnover_20d_pln": 1174104.0,
+      "momentum": 17.86,
+      "close": 66.0,
+      "median_turnover_20d_pln": 1178411.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
         "sector": "Real Estate",
@@ -385,6 +385,43 @@
         "fcf_mln_pln": 406.01,
         "debt_to_equity_pct": 111.1,
         "mcap_mln_pln": 2837.9
+      }
+    },
+    {
+      "ticker": "MBR",
+      "final_score": 81.0,
+      "quant_fund_score": 74.0,
+      "ai_score": 88,
+      "verdict": "SILNE KUPUJ",
+      "red_flag_veto": false,
+      "thesis": "Spółka wykazuje silne fundamenty wzrostowe, co potwierdza 80.8% wzrost przychodów RR, przy jednoczesnym wysokim ROE na poziomie 54.27%. Wycena jest atrakcyjna, z trailing PE na poziomie 14.24.",
+      "bull_points": [
+        "Wysoki wzrost przychodów RR na poziomie 80.8%",
+        "Bardzo wysoka rentowność, z ROE wynoszącym 54.27%"
+      ],
+      "bear_points": [
+        "Wskaźnik zadłużenia do kapitału na poziomie 75.6%",
+        "Forward PE (15.19) jest wyższy niż Trailing PE (14.24), sugerując oczekiwany spowolnienie wzrostu"
+      ],
+      "llm_fallback": false,
+      "momentum": 28.95,
+      "close": 481.0,
+      "median_turnover_20d_pln": 3130657.0,
+      "knf_short_pct": 0.0,
+      "key_metrics": {
+        "sector": "Industrials",
+        "latest_quarter": "2026-09-30",
+        "trailing_pe": 14.24,
+        "forward_pe": 15.19,
+        "pb": 6.84,
+        "ev_ebitda": 9.15,
+        "roe_pct": 54.27,
+        "rev_growth_pct": 80.8,
+        "earn_growth_pct": null,
+        "op_margin_pct": 37.31,
+        "fcf_mln_pln": 62.92,
+        "debt_to_equity_pct": 75.6,
+        "mcap_mln_pln": 1693.2
       }
     },
     {
@@ -404,7 +441,7 @@
         "Ostatnie kwartalne zyski wykazują zmienność, w tym wynik ujemny (-8.52 mln PLN) w jednym z ostatnich okresów."
       ],
       "llm_fallback": false,
-      "momentum": 4.07,
+      "momentum": 2.81,
       "close": 256.0,
       "median_turnover_20d_pln": 798990.0,
       "knf_short_pct": 0.0,
@@ -425,40 +462,40 @@
       }
     },
     {
-      "ticker": "MBR",
-      "final_score": 79.6,
-      "quant_fund_score": 74.2,
+      "ticker": "IMS",
+      "final_score": 79.53,
+      "quant_fund_score": 74.06,
       "ai_score": 85,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
-      "thesis": "Spółka wykazuje silne fundamenty wzrostowe, co potwierdza 80.8% wzrost przychodów RR, przy jednoczesnym atrakcyjnym wskaźniku trailing PE na poziomie 14.24.",
+      "thesis": "Spółka wykazuje silny wzrost przychodów (43.5% RR) i zysku (75.0% RR) przy akceptowalnej wycenie (Trailing PE 14.41). Wysoka marża operacyjna na poziomie 20.1% sugeruje silną pozycję rynkową.",
       "bull_points": [
-        "Wysoki wzrost przychodów RR na poziomie 80.8% oraz marża operacyjna na poziomie 37.31%.",
-        "Wysoka rentowność ROE na poziomie 54.27% i silna pozycja gotówkowa (FCF 62.92 mln PLN)."
+        "Wzrost przychodów RR na poziomie 43.5% oraz wzrost zysku RR na poziomie 75.0%.",
+        "Wysoka marża operacyjna wynosząca 20.1% i ROE na poziomie 18.78%."
       ],
       "bear_points": [
-        "Wskaźnik długu do kapitału na poziomie 75.6% wymaga monitorowania.",
-        "Wzrost zysku RR nie jest podany (null), co utrudnia pełną ocenę dynamiki zysku."
+        "Wskaźnik Dług/Kapitał wynosi 55.5%, co wymaga monitorowania poziomu zadłużenia.",
+        "Forward PE nie jest dostępny, co utrudnia pełną ocenę wyceny przyszłych zysków."
       ],
       "llm_fallback": false,
-      "momentum": 29.07,
-      "close": 484.0,
-      "median_turnover_20d_pln": 3130657.0,
+      "momentum": 68.44,
+      "close": 4.11,
+      "median_turnover_20d_pln": 141764.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
-        "sector": "Industrials",
-        "latest_quarter": "2026-09-30",
-        "trailing_pe": 14.24,
-        "forward_pe": 15.19,
-        "pb": 6.84,
-        "ev_ebitda": 9.15,
-        "roe_pct": 54.27,
-        "rev_growth_pct": 80.8,
-        "earn_growth_pct": null,
-        "op_margin_pct": 37.31,
-        "fcf_mln_pln": 62.92,
-        "debt_to_equity_pct": 75.6,
-        "mcap_mln_pln": 1693.2
+        "sector": "Communication Services",
+        "latest_quarter": "2026-06-30",
+        "trailing_pe": 14.41,
+        "forward_pe": null,
+        "pb": 2.8,
+        "ev_ebitda": 9.22,
+        "roe_pct": 18.78,
+        "rev_growth_pct": 43.5,
+        "earn_growth_pct": 75.0,
+        "op_margin_pct": 20.1,
+        "fcf_mln_pln": 8.45,
+        "debt_to_equity_pct": 55.5,
+        "mcap_mln_pln": 139.1
       }
     },
     {
@@ -478,9 +515,9 @@
         "Momentum 90-dniowe jest ujemne (-1.04%), co sugeruje krótkoterminową presję spadkową."
       ],
       "llm_fallback": false,
-      "momentum": -1.81,
-      "close": 38.05,
-      "median_turnover_20d_pln": 1074850.0,
+      "momentum": -1.68,
+      "close": 38.15,
+      "median_turnover_20d_pln": 967667.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
         "sector": "Consumer Cyclical",
@@ -515,9 +552,9 @@
         "Brak danych dla forward_pe"
       ],
       "llm_fallback": false,
-      "momentum": -2.41,
-      "close": 28.3,
-      "median_turnover_20d_pln": 149091.0,
+      "momentum": -0.35,
+      "close": 28.8,
+      "median_turnover_20d_pln": 165375.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
         "sector": "Financial Services",
@@ -536,46 +573,9 @@
       }
     },
     {
-      "ticker": "IMS",
-      "final_score": 79.25,
-      "quant_fund_score": 73.5,
-      "ai_score": 85,
-      "verdict": "KUPUJ",
-      "red_flag_veto": false,
-      "thesis": "Spółka wykazuje silny wzrost przychodów (43.5% RR) i zysku (75.0% RR) przy akceptowalnej wycenie (Trailing PE 14.41). Wysoka marża operacyjna na poziomie 20.1% sugeruje silną pozycję rynkową.",
-      "bull_points": [
-        "Wzrost przychodów RR na poziomie 43.5% oraz wzrost zysku RR na poziomie 75.0%.",
-        "Wysoka marża operacyjna wynosząca 20.1% i ROE na poziomie 18.78%."
-      ],
-      "bear_points": [
-        "Wskaźnik Dług/Kapitał wynosi 55.5%, co wymaga monitorowania poziomu zadłużenia.",
-        "Forward PE nie jest dostępny, co utrudnia pełną ocenę wyceny przyszłych zysków."
-      ],
-      "llm_fallback": false,
-      "momentum": 64.69,
-      "close": 4.035,
-      "median_turnover_20d_pln": 141764.0,
-      "knf_short_pct": 0.0,
-      "key_metrics": {
-        "sector": "Communication Services",
-        "latest_quarter": "2026-06-30",
-        "trailing_pe": 14.41,
-        "forward_pe": null,
-        "pb": 2.8,
-        "ev_ebitda": 9.22,
-        "roe_pct": 18.78,
-        "rev_growth_pct": 43.5,
-        "earn_growth_pct": 75.0,
-        "op_margin_pct": 20.1,
-        "fcf_mln_pln": 8.45,
-        "debt_to_equity_pct": 55.5,
-        "mcap_mln_pln": 139.1
-      }
-    },
-    {
       "ticker": "CLD",
-      "final_score": 78.37,
-      "quant_fund_score": 71.74,
+      "final_score": 78.44,
+      "quant_fund_score": 71.88,
       "ai_score": 85,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -589,9 +589,9 @@
         "Ostatnie kwartalne zyski są zmienne (np. 1.28 mln PLN w ostatnim zgłoszonym kwartale)."
       ],
       "llm_fallback": false,
-      "momentum": 35.5,
-      "close": 129.0,
-      "median_turnover_20d_pln": 554885.0,
+      "momentum": 36.46,
+      "close": 131.0,
+      "median_turnover_20d_pln": 525837.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
         "sector": "Technology",
@@ -611,8 +611,8 @@
     },
     {
       "ticker": "MRC",
-      "final_score": 78.0,
-      "quant_fund_score": 67.99,
+      "final_score": 77.95,
+      "quant_fund_score": 67.91,
       "ai_score": 88,
       "verdict": "SILNE KUPUJ",
       "red_flag_veto": false,
@@ -626,8 +626,8 @@
         "Momentum 90-dniowe (3.37%) jest umiarkowane, co sugeruje brak gwałtownego popytu rynkowego."
       ],
       "llm_fallback": false,
-      "momentum": 8.04,
-      "close": 57.8,
+      "momentum": 7.48,
+      "close": 58.9,
       "median_turnover_20d_pln": 381534.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
@@ -647,9 +647,83 @@
       }
     },
     {
+      "ticker": "PGE",
+      "final_score": 77.17,
+      "quant_fund_score": 66.35,
+      "ai_score": 88,
+      "verdict": "SILNE KUPUJ",
+      "red_flag_veto": false,
+      "thesis": "Spółka wykazuje wyjątkowo silny wzrost zysku (605.3% RR) przy bardzo niskiej wycenie (Trailing PE 3.89) i wysokiej rentowności (ROE 22.36%). Mimo ujemnej wolnej gotówki (-2045.37 mln PLN), silne fundamenty sugerują duży potencjał.",
+      "bull_points": [
+        "Ekstremalny wzrost zysku rok do roku na poziomie 605.3%",
+        "Bardzo niska wycena (Trailing PE 3.89) i wysoka rentowność (ROE 22.36%)"
+      ],
+      "bear_points": [
+        "Ujemna wolna gotówka (-2045.37 mln PLN)",
+        "Niska stopa dywidendy (0.0%)"
+      ],
+      "llm_fallback": false,
+      "momentum": 74.51,
+      "close": 17.8,
+      "median_turnover_20d_pln": 59082703.0,
+      "knf_short_pct": 0.0,
+      "key_metrics": {
+        "sector": "Utilities",
+        "latest_quarter": "2026-06-30",
+        "trailing_pe": 3.89,
+        "forward_pe": 13.67,
+        "pb": 0.76,
+        "ev_ebitda": 2.59,
+        "roe_pct": 22.36,
+        "rev_growth_pct": 15.0,
+        "earn_growth_pct": 605.3,
+        "op_margin_pct": 15.34,
+        "fcf_mln_pln": -2045.37,
+        "debt_to_equity_pct": 32.7,
+        "mcap_mln_pln": 39253.8
+      }
+    },
+    {
+      "ticker": "ACT",
+      "final_score": 77.08,
+      "quant_fund_score": 69.16,
+      "ai_score": 85,
+      "verdict": "KUPUJ",
+      "red_flag_veto": false,
+      "thesis": "Spółka wykazuje silny wzrost przychodów (24.4%) i zysku (349.2%) przy atrakcyjnej wycenie (Trailing PE 10.48). Niski poziom zadłużenia (1.2%) i dodatnia wolna gotówka (81.49 mln PLN) sugerują solidne fundamenty.",
+      "bull_points": [
+        "Wysoki wzrost zysku rok do roku na poziomie 349.2% oraz wzrost przychodów na poziomie 24.4%.",
+        "Atrakcyjna wycena z Trailing PE wynoszącym 10.48 oraz niski wskaźnik zadłużenia (1.2%)."
+      ],
+      "bear_points": [
+        "Niska marża operacyjna na poziomie 2.79% i marża netto na poziomie 2.55%.",
+        "Brak danych dla Forward PE oraz brak informacji o bieżących rekomendacjach maklerskich (TP)."
+      ],
+      "llm_fallback": false,
+      "momentum": 36.9,
+      "close": 62.7,
+      "median_turnover_20d_pln": 2622453.0,
+      "knf_short_pct": 0.0,
+      "key_metrics": {
+        "sector": "Technology",
+        "latest_quarter": "2026-06-30",
+        "trailing_pe": 10.48,
+        "forward_pe": null,
+        "pb": 1.81,
+        "ev_ebitda": 6.97,
+        "roe_pct": 20.05,
+        "rev_growth_pct": 24.4,
+        "earn_growth_pct": 349.2,
+        "op_margin_pct": 2.79,
+        "fcf_mln_pln": 81.49,
+        "debt_to_equity_pct": 1.2,
+        "mcap_mln_pln": 858.8
+      }
+    },
+    {
       "ticker": "TXT",
-      "final_score": 77.38,
-      "quant_fund_score": 69.76,
+      "final_score": 77.08,
+      "quant_fund_score": 69.16,
       "ai_score": 85,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -663,8 +737,8 @@
         "Wzrost przychodów RR jest niski, wynosząc tylko 3.5%."
       ],
       "llm_fallback": false,
-      "momentum": -9.98,
-      "close": 44.9,
+      "momentum": -11.24,
+      "close": 44.38,
       "median_turnover_20d_pln": 2079997.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
@@ -684,46 +758,9 @@
       }
     },
     {
-      "ticker": "PGE",
-      "final_score": 77.33,
-      "quant_fund_score": 66.65,
-      "ai_score": 88,
-      "verdict": "SILNE KUPUJ",
-      "red_flag_veto": false,
-      "thesis": "Spółka wykazuje wyjątkowo silny wzrost zysku (605.3% RR) przy bardzo niskiej wycenie (Trailing PE 3.89) i wysokiej rentowności (ROE 22.36%). Mimo ujemnej wolnej gotówki (-2045.37 mln PLN), fundamenty sugerują silną wartość.",
-      "bull_points": [
-        "Ekstremalny wzrost zysku rok do roku na poziomie 605.3%",
-        "Bardzo niska wycena (Trailing PE 3.89) i wysoka rentowność (ROE 22.36%)"
-      ],
-      "bear_points": [
-        "Ujemna wolna gotówka (-2045.37 mln PLN)",
-        "Niska stopa dywidendy (0.0%)"
-      ],
-      "llm_fallback": false,
-      "momentum": 70.48,
-      "close": 17.815,
-      "median_turnover_20d_pln": 59855555.0,
-      "knf_short_pct": 0.0,
-      "key_metrics": {
-        "sector": "Utilities",
-        "latest_quarter": "2026-06-30",
-        "trailing_pe": 3.89,
-        "forward_pe": 13.67,
-        "pb": 0.76,
-        "ev_ebitda": 2.59,
-        "roe_pct": 22.36,
-        "rev_growth_pct": 15.0,
-        "earn_growth_pct": 605.3,
-        "op_margin_pct": 15.34,
-        "fcf_mln_pln": -2045.37,
-        "debt_to_equity_pct": 32.7,
-        "mcap_mln_pln": 39253.8
-      }
-    },
-    {
       "ticker": "SGN",
-      "final_score": 77.25,
-      "quant_fund_score": 69.5,
+      "final_score": 77.02,
+      "quant_fund_score": 69.03,
       "ai_score": 85,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -737,8 +774,8 @@
         "Brak dywidendy (stopa dywidendy 0.0%) może nie odpowiadać inwestorom preferującym dochód."
       ],
       "llm_fallback": false,
-      "momentum": 13.19,
-      "close": 88.4,
+      "momentum": 4.25,
+      "close": 88.3,
       "median_turnover_20d_pln": 558445.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
@@ -758,46 +795,46 @@
       }
     },
     {
-      "ticker": "ACT",
-      "final_score": 76.91,
-      "quant_fund_score": 68.83,
-      "ai_score": 85,
+      "ticker": "HUG",
+      "final_score": 74.62,
+      "quant_fund_score": 71.25,
+      "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
-      "thesis": "Spółka wykazuje silny wzrost przychodów (24.4%) i zysku (349.2%) przy atrakcyjnej wycenie (Trailing PE 10.48). Niski poziom zadłużenia (1.2%) i dodatnia wolna gotówka (81.49 mln PLN) sugerują solidne fundamenty.",
+      "thesis": "Spółka wykazuje silny wzrost zysku (53.8% RR) przy jednoczesnym niskim wskaźniku trailing PE (4.49), co sugeruje atrakcyjną wycenę pomimo spadku przychodów (-7.2% RR).",
       "bull_points": [
-        "Wysoki wzrost zysku rok do roku na poziomie 349.2% oraz wzrost przychodów na poziomie 24.4%.",
-        "Atrakcyjna wycena z Trailing PE wynoszącym 10.48 oraz niski wskaźnik zadłużenia (1.2%)."
+        "Wysoki wzrost zysku RR na poziomie 53.8% przy niskim trailing PE wynoszącym 4.49.",
+        "Silna rentowność operacyjna (marża operacyjna 36.45%) i wysoki ROE (34.23%)."
       ],
       "bear_points": [
-        "Niska marża operacyjna na poziomie 2.79% i marża netto na poziomie 2.55%.",
-        "Brak danych dla Forward PE oraz brak informacji o bieżących rekomendacjach maklerskich (TP)."
+        "Spadek przychodów RR o 7.2% w ostatnim okresie.",
+        "Wysoki wskaźnik Price to Book (5.94) w kontekście niskiego PE."
       ],
       "llm_fallback": false,
-      "momentum": 34.57,
-      "close": 61.9,
-      "median_turnover_20d_pln": 2779726.0,
+      "momentum": 22.83,
+      "close": 26.9,
+      "median_turnover_20d_pln": 368358.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
-        "sector": "Technology",
+        "sector": "Communication Services",
         "latest_quarter": "2026-06-30",
-        "trailing_pe": 10.48,
-        "forward_pe": null,
-        "pb": 1.81,
-        "ev_ebitda": 6.97,
-        "roe_pct": 20.05,
-        "rev_growth_pct": 24.4,
-        "earn_growth_pct": 349.2,
-        "op_margin_pct": 2.79,
-        "fcf_mln_pln": 81.49,
-        "debt_to_equity_pct": 1.2,
-        "mcap_mln_pln": 858.8
+        "trailing_pe": 4.49,
+        "forward_pe": 14.35,
+        "pb": 5.94,
+        "ev_ebitda": 6.25,
+        "roe_pct": 34.23,
+        "rev_growth_pct": -7.2,
+        "earn_growth_pct": 53.8,
+        "op_margin_pct": 36.45,
+        "fcf_mln_pln": 53.87,
+        "debt_to_equity_pct": 1.3,
+        "mcap_mln_pln": 667.2
       }
     },
     {
       "ticker": "MOL",
-      "final_score": 74.46,
-      "quant_fund_score": 60.92,
+      "final_score": 74.09,
+      "quant_fund_score": 60.17,
       "ai_score": 88,
       "verdict": "SILNE KUPUJ",
       "red_flag_veto": false,
@@ -811,8 +848,8 @@
         "Wysoki poziom długu do kapitału na poziomie 25.3%"
       ],
       "llm_fallback": false,
-      "momentum": 1.34,
-      "close": 60.55,
+      "momentum": -2.21,
+      "close": 59.65,
       "median_turnover_20d_pln": 155096.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
@@ -832,62 +869,25 @@
       }
     },
     {
-      "ticker": "HUG",
-      "final_score": 74.39,
-      "quant_fund_score": 70.78,
-      "ai_score": 78,
-      "verdict": "KUPUJ",
-      "red_flag_veto": false,
-      "thesis": "Spółka wykazuje silny wzrost zysku (53.8% RR) przy jednoczesnym niskim wskaźniku trailing PE (4.49), co sugeruje atrakcyjną wycenę pomimo spadku przychodów (-7.2% RR).",
-      "bull_points": [
-        "Wysoki wzrost zysku RR na poziomie 53.8% przy niskim trailing PE wynoszącym 4.49.",
-        "Silna rentowność operacyjna (marża operacyjna 36.45%) i wysoki ROE (34.23%)."
-      ],
-      "bear_points": [
-        "Spadek przychodów RR o 7.2% w ostatnim okresie.",
-        "Wysoki wskaźnik Price to Book (5.94) w kontekście niskiego PE."
-      ],
-      "llm_fallback": false,
-      "momentum": 19.69,
-      "close": 26.75,
-      "median_turnover_20d_pln": 384256.0,
-      "knf_short_pct": 0.0,
-      "key_metrics": {
-        "sector": "Communication Services",
-        "latest_quarter": "2026-06-30",
-        "trailing_pe": 4.49,
-        "forward_pe": 14.35,
-        "pb": 5.94,
-        "ev_ebitda": 6.25,
-        "roe_pct": 34.23,
-        "rev_growth_pct": -7.2,
-        "earn_growth_pct": 53.8,
-        "op_margin_pct": 36.45,
-        "fcf_mln_pln": 53.87,
-        "debt_to_equity_pct": 1.3,
-        "mcap_mln_pln": 667.2
-      }
-    },
-    {
       "ticker": "DOM",
-      "final_score": 74.13,
-      "quant_fund_score": 63.26,
-      "ai_score": 85,
+      "final_score": 73.1,
+      "quant_fund_score": 64.21,
+      "ai_score": 82,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
-      "thesis": "Spółka wykazuje silny wzrost przychodów (RR +36.0%) i zysku (RR +35.9%) przy atrakcyjnych wskaźnikach wyceny (Trailing PE 9.62). Wysoka rentowność (ROE 34.47%) sugeruje efektywne wykorzystanie kapitału.",
+      "thesis": "Spółka wykazuje silny wzrost przychodów (36.0% RR) i zysku (35.9% RR) przy atrakcyjnych wskaźnikach wyceny (Trailing PE 9.62). Wysoka rentowność (ROE 34.47%) sugeruje efektywne wykorzystanie kapitału.",
       "bull_points": [
         "Wzrost przychodów RR na poziomie 36.0% oraz wzrost zysku RR na poziomie 35.9%.",
         "Wysoka rentowność kapitału (ROE) wynosząca 34.47% przy relatywnie niskim Trailing PE (9.62)."
       ],
       "bear_points": [
-        "Negatywna wolna gotówka (FCF) w wysokości -208.36 mln PLN.",
-        "Wskaźnik zadłużenia do kapitału (D/E) na poziomie 43.8%."
+        "Negatywna wolna gotówka (FCF) w wysokości -208.36 mln PLN oraz ujemny OCF w 4Q (-18.9 mln PLN).",
+        "Wskaźnik długu do kapitału (D/E) na poziomie 43.8%."
       ],
       "llm_fallback": false,
-      "momentum": 9.13,
-      "close": 275.0,
-      "median_turnover_20d_pln": 1927862.0,
+      "momentum": 11.55,
+      "close": 280.0,
+      "median_turnover_20d_pln": 2567583.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
         "sector": "Real Estate",
@@ -907,8 +907,8 @@
     },
     {
       "ticker": "VOX",
-      "final_score": 73.07,
-      "quant_fund_score": 64.14,
+      "final_score": 72.65,
+      "quant_fund_score": 63.3,
       "ai_score": 82,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -922,9 +922,9 @@
         "Wskaźnik Price to Book (3.45) sugeruje pewną premię rynkową."
       ],
       "llm_fallback": false,
-      "momentum": 23.56,
-      "close": 158.4,
-      "median_turnover_20d_pln": 1028722.0,
+      "momentum": 17.96,
+      "close": 157.6,
+      "median_turnover_20d_pln": 990706.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
         "sector": "Healthcare",
@@ -940,6 +940,43 @@
         "fcf_mln_pln": 59.03,
         "debt_to_equity_pct": 34.3,
         "mcap_mln_pln": 1644.7
+      }
+    },
+    {
+      "ticker": "KGN",
+      "final_score": 71.89,
+      "quant_fund_score": 58.79,
+      "ai_score": 85,
+      "verdict": "SILNE KUPUJ",
+      "red_flag_veto": false,
+      "thesis": "Spółka wykazuje bardzo atrakcyjną wycenę (Trailing PE 5.35, Forward PE 3.06) przy solidnym wzroście przychodów (11.4% RR) i akceptowalnym ROE na poziomie 12.03%.",
+      "bull_points": [
+        "Bardzo niska wycena: Trailing PE wynosi 5.35, a Forward PE to 3.06.",
+        "Stabilny wzrost przychodów w tempie 11.4% RR oraz ROE na poziomie 12.03%."
+      ],
+      "bear_points": [
+        "Negatywny wynik netto w ostatnim kwartale (-6.21 mln PLN) oraz ujemna wolna gotówka (-39.85 mln PLN).",
+        "Brak danych o wzroście zysku RR (null)."
+      ],
+      "llm_fallback": false,
+      "momentum": 67.06,
+      "close": 112.6,
+      "median_turnover_20d_pln": 1060403.0,
+      "knf_short_pct": 0.0,
+      "key_metrics": {
+        "sector": "Utilities",
+        "latest_quarter": "2026-06-30",
+        "trailing_pe": 5.35,
+        "forward_pe": 3.06,
+        "pb": 0.61,
+        "ev_ebitda": 3.24,
+        "roe_pct": 12.03,
+        "rev_growth_pct": 11.4,
+        "earn_growth_pct": null,
+        "op_margin_pct": 12.8,
+        "fcf_mln_pln": -39.85,
+        "debt_to_equity_pct": 14.1,
+        "mcap_mln_pln": 1686.7
       }
     },
     {
@@ -959,8 +996,8 @@
         "Brak danych o przychodach z ostatniego kwartału (ostatnie_4q_przychody_mln: [])"
       ],
       "llm_fallback": false,
-      "momentum": -4.29,
-      "close": 5.36,
+      "momentum": -3.74,
+      "close": 5.4,
       "median_turnover_20d_pln": 103656.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
@@ -980,46 +1017,9 @@
       }
     },
     {
-      "ticker": "KGN",
-      "final_score": 71.67,
-      "quant_fund_score": 58.34,
-      "ai_score": 85,
-      "verdict": "SILNE KUPUJ",
-      "red_flag_veto": false,
-      "thesis": "Spółka wykazuje bardzo atrakcyjną wycenę (Trailing PE 5.35, Forward PE 3.06) przy solidnym wzroście przychodów (11.4% RR) i akceptowalnej marży operacyjnej na poziomie 12.8%.",
-      "bull_points": [
-        "Bardzo niska wycena: Trailing PE wynosi 5.35, a Forward PE to 3.06.",
-        "Stabilny wzrost przychodów w tempie 11.4% RR oraz marża operacyjna na poziomie 12.8%."
-      ],
-      "bear_points": [
-        "Wolna gotówka (FCF) jest ujemna (-39.85 mln PLN).",
-        "W ostatnim kwartale (2026-06-30) odnotowano ujemny zysk netto (-6.21 mln PLN)."
-      ],
-      "llm_fallback": false,
-      "momentum": 69.23,
-      "close": 114.4,
-      "median_turnover_20d_pln": 1126575.0,
-      "knf_short_pct": 0.0,
-      "key_metrics": {
-        "sector": "Utilities",
-        "latest_quarter": "2026-06-30",
-        "trailing_pe": 5.35,
-        "forward_pe": 3.06,
-        "pb": 0.61,
-        "ev_ebitda": 3.24,
-        "roe_pct": 12.03,
-        "rev_growth_pct": 11.4,
-        "earn_growth_pct": null,
-        "op_margin_pct": 12.8,
-        "fcf_mln_pln": -39.85,
-        "debt_to_equity_pct": 14.1,
-        "mcap_mln_pln": 1686.7
-      }
-    },
-    {
       "ticker": "ARH",
-      "final_score": 71.14,
-      "quant_fund_score": 60.27,
+      "final_score": 71.16,
+      "quant_fund_score": 60.33,
       "ai_score": 82,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -1033,9 +1033,9 @@
         "Ujemna wolna gotówka (FCF) w ostatnim okresie (-167.52 mln PLN)"
       ],
       "llm_fallback": false,
-      "momentum": 7.6,
-      "close": 56.6,
-      "median_turnover_20d_pln": 123161.0,
+      "momentum": 7.98,
+      "close": 56.8,
+      "median_turnover_20d_pln": 149789.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
         "sector": "Real Estate",
@@ -1055,8 +1055,8 @@
     },
     {
       "ticker": "DIG",
-      "final_score": 70.94,
-      "quant_fund_score": 63.89,
+      "final_score": 70.98,
+      "quant_fund_score": 63.97,
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -1070,8 +1070,8 @@
         "Wysoka wycena względem zysku (Trailing PE 28.19) i księgi (Price to Book 11.11)."
       ],
       "llm_fallback": false,
-      "momentum": 6.91,
-      "close": 325.0,
+      "momentum": 7.45,
+      "close": 320.2,
       "median_turnover_20d_pln": 5586840.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
@@ -1092,8 +1092,8 @@
     },
     {
       "ticker": "GPP",
-      "final_score": 70.67,
-      "quant_fund_score": 63.35,
+      "final_score": 70.76,
+      "quant_fund_score": 63.52,
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -1107,7 +1107,7 @@
         "Wskaźnik Price to Book (7.99) sugeruje wyższą wycenę względem wartości księgowej."
       ],
       "llm_fallback": false,
-      "momentum": 18.15,
+      "momentum": 19.25,
       "close": 63.8,
       "median_turnover_20d_pln": 1796003.0,
       "knf_short_pct": 0.0,
@@ -1129,8 +1129,8 @@
     },
     {
       "ticker": "VRC",
-      "final_score": 70.05,
-      "quant_fund_score": 62.09,
+      "final_score": 69.98,
+      "quant_fund_score": 61.97,
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -1144,8 +1144,8 @@
         "Trailing P/E na poziomie 32.43, co wskazuje na stosunkowo wysoką wycenę bieżącą."
       ],
       "llm_fallback": false,
-      "momentum": 20.94,
-      "close": 159.4,
+      "momentum": 20.15,
+      "close": 158.6,
       "median_turnover_20d_pln": 3637070.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
@@ -1165,80 +1165,6 @@
       }
     },
     {
-      "ticker": "ASB",
-      "final_score": 69.28,
-      "quant_fund_score": 60.57,
-      "ai_score": 78,
-      "verdict": "KUPUJ",
-      "red_flag_veto": false,
-      "thesis": "Spółka wykazuje silny wzrost przychodów (135.3% RR) i zysku (337.0% RR) przy akceptowalnej wycenie (Trailing PE 14.98). Mimo wysokiego zadłużenia (81.1%), generuje znaczną wolną gotówkę (174.12 mln PLN).",
-      "bull_points": [
-        "Wzrost przychodów RR na poziomie 135.3% oraz wzrost zysku RR na poziomie 337.0%.",
-        "Wysoka rentowność ROE na poziomie 41.9% i pozytywny przepływ gotówki (FCF 174.12 mln PLN)."
-      ],
-      "bear_points": [
-        "Wysoki wskaźnik zadłużenia do kapitału na poziomie 81.1%.",
-        "Wysoki wskaźnik Price to Book (19.61) sugerujący potencjalnie wysokie oczekiwania rynkowe."
-      ],
-      "llm_fallback": false,
-      "momentum": 29.15,
-      "close": 167.9,
-      "median_turnover_20d_pln": 37162235.0,
-      "knf_short_pct": 0.0,
-      "key_metrics": {
-        "sector": "Technology",
-        "latest_quarter": "2026-09-30",
-        "trailing_pe": 14.98,
-        "forward_pe": 27.88,
-        "pb": 19.61,
-        "ev_ebitda": 35.52,
-        "roe_pct": 41.9,
-        "rev_growth_pct": 135.3,
-        "earn_growth_pct": 337.0,
-        "op_margin_pct": 3.74,
-        "fcf_mln_pln": 174.12,
-        "debt_to_equity_pct": 81.1,
-        "mcap_mln_pln": 8913.3
-      }
-    },
-    {
-      "ticker": "STX",
-      "final_score": 69.18,
-      "quant_fund_score": 60.36,
-      "ai_score": 78,
-      "verdict": "KUPUJ",
-      "red_flag_veto": false,
-      "thesis": "Spółka wykazuje silny wzrost zysku (48.3% RR) przy atrakcyjnej wycenie (P/E trailing 3.67) i wysokiej marży operacyjnej (25.44%). Mimo ujemnej wolnej gotówki (-77.47 mln PLN), pozytywne wskaźniki rentowności sugerują solidne fundamenty.",
-      "bull_points": [
-        "Wysoki wzrost zysku rok do roku na poziomie 48.3% RR.",
-        "Atrakcyjna wycena z trailing P/E wynoszącym 3.67 oraz ROE na poziomie 19.93%."
-      ],
-      "bear_points": [
-        "Wolna gotówka (FCF) jest ujemna na poziomie -77.47 mln PLN.",
-        "Ostatnie kwartalne zyski są zmienne, z wartościami -33.07 mln PLN w jednym z okresów."
-      ],
-      "llm_fallback": false,
-      "momentum": 15.75,
-      "close": 2.065,
-      "median_turnover_20d_pln": 576800.0,
-      "knf_short_pct": 0.0,
-      "key_metrics": {
-        "sector": "Industrials",
-        "latest_quarter": "2026-09-30",
-        "trailing_pe": 3.67,
-        "forward_pe": null,
-        "pb": 0.74,
-        "ev_ebitda": -0.84,
-        "roe_pct": 19.93,
-        "rev_growth_pct": 8.6,
-        "earn_growth_pct": 48.3,
-        "op_margin_pct": 25.44,
-        "fcf_mln_pln": -77.47,
-        "debt_to_equity_pct": 0.7,
-        "mcap_mln_pln": 516.8
-      }
-    },
-    {
       "ticker": "QRS",
       "final_score": 69.05,
       "quant_fund_score": 70.09,
@@ -1255,9 +1181,9 @@
         "Momentum cenowe na 90 dni jest negatywne (-8.51%)"
       ],
       "llm_fallback": false,
-      "momentum": -6.07,
-      "close": 13.3,
-      "median_turnover_20d_pln": 169464.0,
+      "momentum": -3.28,
+      "close": 13.58,
+      "median_turnover_20d_pln": 182904.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
         "sector": "Financial Services",
@@ -1276,9 +1202,83 @@
       }
     },
     {
+      "ticker": "STX",
+      "final_score": 69.02,
+      "quant_fund_score": 60.03,
+      "ai_score": 78,
+      "verdict": "KUPUJ",
+      "red_flag_veto": false,
+      "thesis": "Spółka wykazuje silny wzrost zysku (48.3% RR) przy atrakcyjnej wycenie (Trailing PE 3.67) i wysokiej marży operacyjnej (25.44%). Mimo ujemnej wolnej gotówki (-77.47 mln PLN), wysoki wzrost przychodów (8.6% RR) i silne wskaźniki rentowności sugerują potencjał.",
+      "bull_points": [
+        "Wysoki wzrost zysku rok do roku na poziomie 48.3% RR.",
+        "Atrakcyjna wycena z Trailing PE wynoszącym 3.67 oraz ROE na poziomie 19.93%."
+      ],
+      "bear_points": [
+        "Wolna gotówka (FCF) jest ujemna na poziomie -77.47 mln PLN.",
+        "Ostatnie kwartalne zyski są zmienne, w tym wynik -33.07 mln PLN w jednym z ostatnich okresów."
+      ],
+      "llm_fallback": false,
+      "momentum": 16.57,
+      "close": 2.075,
+      "median_turnover_20d_pln": 615190.0,
+      "knf_short_pct": 0.0,
+      "key_metrics": {
+        "sector": "Industrials",
+        "latest_quarter": "2026-09-30",
+        "trailing_pe": 3.67,
+        "forward_pe": null,
+        "pb": 0.74,
+        "ev_ebitda": -0.84,
+        "roe_pct": 19.93,
+        "rev_growth_pct": 8.6,
+        "earn_growth_pct": 48.3,
+        "op_margin_pct": 25.44,
+        "fcf_mln_pln": -77.47,
+        "debt_to_equity_pct": 0.7,
+        "mcap_mln_pln": 516.8
+      }
+    },
+    {
+      "ticker": "ASB",
+      "final_score": 68.93,
+      "quant_fund_score": 59.86,
+      "ai_score": 78,
+      "verdict": "KUPUJ",
+      "red_flag_veto": false,
+      "thesis": "Spółka wykazuje silny wzrost przychodów (135.3% RR) i zysku (337.0% RR) przy akceptowalnej wycenie (Trailing PE 14.98). Mimo wysokiego zadłużenia (81.1%), generuje znaczną wolną gotówkę (174.12 mln PLN).",
+      "bull_points": [
+        "Wzrost przychodów RR na poziomie 135.3% oraz wzrost zysku RR na poziomie 337.0%.",
+        "Wysoka rentowność ROE na poziomie 41.9% i pozytywny przepływ gotówki (FCF 174.12 mln PLN)."
+      ],
+      "bear_points": [
+        "Wysoki wskaźnik zadłużenia do kapitału na poziomie 81.1%.",
+        "Wysoki wskaźnik Price to Book (19.61) sugerujący potencjalnie wysokie oczekiwania rynkowe."
+      ],
+      "llm_fallback": false,
+      "momentum": 28.42,
+      "close": 167.2,
+      "median_turnover_20d_pln": 36174411.0,
+      "knf_short_pct": 0.0,
+      "key_metrics": {
+        "sector": "Technology",
+        "latest_quarter": "2026-09-30",
+        "trailing_pe": 14.98,
+        "forward_pe": 27.88,
+        "pb": 19.61,
+        "ev_ebitda": 35.52,
+        "roe_pct": 41.9,
+        "rev_growth_pct": 135.3,
+        "earn_growth_pct": 337.0,
+        "op_margin_pct": 3.74,
+        "fcf_mln_pln": 174.12,
+        "debt_to_equity_pct": 81.1,
+        "mcap_mln_pln": 8913.3
+      }
+    },
+    {
       "ticker": "GPW",
-      "final_score": 68.63,
-      "quant_fund_score": 59.26,
+      "final_score": 68.55,
+      "quant_fund_score": 59.09,
       "ai_score": 78,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -1292,9 +1292,9 @@
         "Momentum 90-dniowe (3.13%) jest umiarkowane, co wskazuje na brak gwałtownego poparcia rynkowego."
       ],
       "llm_fallback": false,
-      "momentum": 6.15,
-      "close": 104.5,
-      "median_turnover_20d_pln": 7617874.0,
+      "momentum": 4.22,
+      "close": 103.7,
+      "median_turnover_20d_pln": 7405026.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
         "sector": "Financial Services",
@@ -1329,8 +1329,8 @@
         "Momentum 90-dniowe na poziomie 1.84% wskazuje na brak silnego trendu wzrostowego"
       ],
       "llm_fallback": false,
-      "momentum": 3.45,
-      "close": 461.2,
+      "momentum": 3.7,
+      "close": 460.0,
       "median_turnover_20d_pln": 7493288.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
@@ -1351,8 +1351,8 @@
     },
     {
       "ticker": "CBF",
-      "final_score": 66.55,
-      "quant_fund_score": 61.1,
+      "final_score": 66.47,
+      "quant_fund_score": 60.93,
       "ai_score": 72,
       "verdict": "KUPUJ",
       "red_flag_veto": false,
@@ -1366,9 +1366,9 @@
         "Dług do kapitału na poziomie 55.5%."
       ],
       "llm_fallback": false,
-      "momentum": 35.71,
-      "close": 258.4,
-      "median_turnover_20d_pln": 8956306.0,
+      "momentum": 35.63,
+      "close": 260.0,
+      "median_turnover_20d_pln": 10073518.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
         "sector": "Technology",
@@ -1388,8 +1388,8 @@
     },
     {
       "ticker": "LPP",
-      "final_score": 64.41,
-      "quant_fund_score": 60.83,
+      "final_score": 64.8,
+      "quant_fund_score": 61.59,
       "ai_score": 68,
       "verdict": "NEUTRALNIE",
       "red_flag_veto": false,
@@ -1403,9 +1403,9 @@
         "Zmienność zysku netto w ostatnich kwartałach (768.0 mln PLN, 475.0 mln PLN, 714.0 mln PLN, -18.0 mln PLN)"
       ],
       "llm_fallback": false,
-      "momentum": 51.91,
-      "close": 32540.0,
-      "median_turnover_20d_pln": 95828940.0,
+      "momentum": 59.03,
+      "close": 32920.0,
+      "median_turnover_20d_pln": 90923900.0,
       "knf_short_pct": 0.0,
       "key_metrics": {
         "sector": "Consumer Cyclical",

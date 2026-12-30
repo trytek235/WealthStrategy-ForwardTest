@@ -18,17 +18,17 @@
         "GPP": 53.8
       },
       "entry_wig": 158738.3438,
-      "as_of": "20261229",
+      "as_of": "20261230",
       "ticker_returns_pct": {
-        "IPE": -4.66,
-        "ASB": 8.46,
+        "IPE": -0.47,
+        "ASB": 8.01,
         "GPP": 18.59
       },
-      "portfolio_return_pct": 7.46,
-      "wig_return_pct": 2.08,
-      "excess_vs_wig_pp": 5.38
+      "portfolio_return_pct": 8.71,
+      "wig_return_pct": 1.84,
+      "excess_vs_wig_pp": 6.87
     }
   ],
   "closed_cycles_multiplier": 1.0,
-  "updated": "20261229"
+  "updated": "20261230"
 }

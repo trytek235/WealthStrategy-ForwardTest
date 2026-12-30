@@ -1,7 +1,7 @@
 {
   "schema": "ai_fundamental_analyst_shadow_v1",
   "spec_version": "ai_analyst_v1.0",
-  "updated": "20261229",
+  "updated": "20261230",
   "anchor_date": "20261203",
   "cost_levels_reported_pct": {
     "c015": 0.15,
@@ -14,30 +14,81 @@
       "mode": "ai_fundamental",
       "live_track_start_signal": "20261203",
       "live_track_start_exec": "20261204",
-      "as_of": "20261229",
+      "as_of": "20261230",
       "current_holdings": [
         "WAS",
         "1AT",
         "ACT"
       ],
-      "pending_order": null,
-      "next_review_signal_date": "20261230",
-      "cumulative_gross_return_pct": 7.13,
-      "cumulative_net_return_pct": 6.6,
+      "pending_order": {
+        "signal_date": "20261230",
+        "signal_source": "20261230",
+        "target": [
+          "WAS",
+          "ACT",
+          "IMS"
+        ],
+        "kept_by_buffer": [
+          "WAS",
+          "ACT"
+        ],
+        "top_buf_at_signal": [
+          "WAS",
+          "IMS",
+          "ACT",
+          "MBR",
+          "DOM"
+        ],
+        "signal_flags": [
+          "next_session_guessed"
+        ],
+        "rf_checks": [
+          {
+            "ticker": "WAS",
+            "verdict": {
+              "vetoed": false,
+              "source": "qwen3.5:9b",
+              "verdict": "KUPUJ",
+              "thesis": "Spółka wykazuje wybitne fundamenty finansowe z dynamicznym wzrostem przychodów o 83,1% r/r oraz eksplozywnym wzrostem zysku netto o 233,3% r/r. Niska wycena (PE 13,4) i wysoka rentowność (ROE 30,6%) przy silnej pozycji pieniężnej (FCF 115 mln PLN) wskazują na atrakcyjność inwestycyjną."
+            }
+          },
+          {
+            "ticker": "ACT",
+            "verdict": {
+              "vetoed": false,
+              "source": "qwen3.5:9b",
+              "verdict": "KUPUJ",
+              "thesis": "Spółka ACT wykazuje wyjątkową dynamikę wzrostu z rocznym wzrostem zysku netto na poziomie 349,2% przy stabilnych marżach operacyjnych (2,79%) i dodatniej wolnej gotówce w wysokości 81,49 mln PLN. Niska wycena (EV/EBITDA 6,97x) oraz wysoka stopa zwrotu z kapitału (ROE 20,05%) sugerują atrakcyjność inwestycyjną mimo braku dywidend."
+            }
+          },
+          {
+            "ticker": "IMS",
+            "verdict": {
+              "vetoed": false,
+              "source": "qwen3.5:9b",
+              "verdict": "KUPUJ",
+              "thesis": "Spółka wykazuje wybitną dynamikę wzrostową z rokiem do roku (YoY) przychodów na poziomie 43,5% oraz zysku netto wzrastającym o 75%, co napędza wysoką marżę operacyjną (20,1%) i solidny zwrot z kapitału własnego (ROE 18,78%). Wycena przy P/E 14,4x jest atrakcyjna w kontekście tak silnych fundamentów wzrostowych."
+            }
+          }
+        ]
+      },
+      "next_review_signal_date": "20270129",
+      "cumulative_gross_return_pct": 9.22,
+      "cumulative_net_return_pct": 8.68,
       "net_return_pct_by_cost": {
         "c015": {
-          "mtm": 6.97,
-          "liquidation": 6.81
+          "mtm": 9.06,
+          "liquidation": 8.9
         },
         "c050": {
-          "mtm": 6.6,
-          "liquidation": 6.06
+          "mtm": 8.68,
+          "liquidation": 8.14
         }
       },
-      "wig_return_pct": 2.37,
-      "excess_net_vs_wig_pp": 4.23,
+      "wig_return_pct": 2.13,
+      "excess_net_vs_wig_pp": 6.55,
       "total_trades": 3,
-      "reviews": 1,
+      "reviews": 2,
       "rebalance_history": [
         {
           "signal_date": "20261203",
@@ -115,7 +166,7 @@
     }
   },
   "ex_ante_daily_candidates_as_of": {
-    "signal_date": "20261229",
+    "signal_date": "20261230",
     "top3_picks": [
       "WAS",
       "IMS",

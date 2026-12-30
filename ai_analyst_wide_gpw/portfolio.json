@@ -1,10 +1,10 @@
 {
   "schema": "ai_analyst_wide_gpw_shadow_v1",
   "spec_version": "ai_wide_gpw_v1.0",
-  "updated": "20261229",
+  "updated": "20261230",
   "anchor_date": "20261203",
   "screened_liquid_count": 169,
-  "screened_sma200_count": 99,
+  "screened_sma200_count": 97,
   "cost_levels_reported_pct": {
     "c015": 0.15,
     "c050": 0.5
@@ -16,30 +16,81 @@
       "mode": "ai_wide_gpw",
       "live_track_start_signal": "20261203",
       "live_track_start_exec": "20261204",
-      "as_of": "20261229",
+      "as_of": "20261230",
       "current_holdings": [
         "WAS",
         "1AT",
         "SGN"
       ],
-      "pending_order": null,
-      "next_review_signal_date": "20261230",
-      "cumulative_gross_return_pct": 9.6,
-      "cumulative_net_return_pct": 9.06,
+      "pending_order": {
+        "signal_date": "20261230",
+        "signal_source": "20261230",
+        "target": [
+          "WAS",
+          "1AT",
+          "CLD"
+        ],
+        "kept_by_buffer": [
+          "WAS",
+          "1AT"
+        ],
+        "top_buf_at_signal": [
+          "WAS",
+          "1AT",
+          "CLD",
+          "IMS",
+          "PLW"
+        ],
+        "signal_flags": [
+          "next_session_guessed"
+        ],
+        "rf_checks": [
+          {
+            "ticker": "WAS",
+            "verdict": {
+              "vetoed": false,
+              "source": "qwen3.5:9b",
+              "verdict": "KUPUJ",
+              "thesis": "Spółka wykazuje wybitne fundamenty finansowe z dynamicznym wzrostem przychodów o 83,1% r/r oraz eksplozywnym wzrostem zysku netto o 233,3% r/r. Niska wycena (PE 13,4) i wysoka rentowność (ROE 30,6%) przy silnej pozycji pieniężnej (FCF 115 mln PLN) wskazują na atrakcyjność inwestycyjną."
+            }
+          },
+          {
+            "ticker": "1AT",
+            "verdict": {
+              "vetoed": false,
+              "source": "qwen3.5:9b",
+              "verdict": "KUPUJ",
+              "thesis": "Spółka prezentuje wyjątkowo silne fundamenty wzrostowe z dynamicznym wzrostem przychodów o 97,2% i zysku o 101,8%, przy zachowaniu wysokiej marży netto na poziomie 20,08%. Mimo wysokiego zadłużenia (111,1%), solidny ROE (23,19%) i dodatnia wolna gotówka (406 mln PLN) wskazują na efektywną generację przepływów pieniężnych."
+            }
+          },
+          {
+            "ticker": "CLD",
+            "verdict": {
+              "vetoed": false,
+              "source": "qwen3.5:9b",
+              "verdict": "KUPUJ",
+              "thesis": "Spółka CLD wykazuje wyjątkową dynamikę wzrostu z rocznym wzrostem przychodów na poziomie 29,8% oraz eksponencjalnym skokiem zysku netto o 228,6%, co potwierdza mocną pozycję rynkową w segmencie infrastruktury IT. Wysoka marża operacyjna (37,26%) i dodatni przepływ pieniężny z operacji (19,96 mln PLN) wskazują na zdrowe fundamenty finansowe mimo wysokiej wyceny P/E."
+            }
+          }
+        ]
+      },
+      "next_review_signal_date": "20270129",
+      "cumulative_gross_return_pct": 11.27,
+      "cumulative_net_return_pct": 10.71,
       "net_return_pct_by_cost": {
         "c015": {
-          "mtm": 9.44,
-          "liquidation": 9.27
+          "mtm": 11.1,
+          "liquidation": 10.94
         },
         "c050": {
-          "mtm": 9.06,
-          "liquidation": 8.51
+          "mtm": 10.71,
+          "liquidation": 10.16
         }
       },
-      "wig_return_pct": 2.37,
-      "excess_net_vs_wig_pp": 6.69,
+      "wig_return_pct": 2.13,
+      "excess_net_vs_wig_pp": 8.58,
       "total_trades": 3,
-      "reviews": 1,
+      "reviews": 2,
       "rebalance_history": [
         {
           "signal_date": "20261203",
@@ -117,7 +168,7 @@
     }
   },
   "ex_ante_daily_candidates_as_of": {
-    "signal_date": "20261229",
+    "signal_date": "20261230",
     "top3_picks": [
       "WAS",
       "1AT",
