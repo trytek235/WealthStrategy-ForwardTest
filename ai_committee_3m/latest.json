@@ -1,0 +1,473 @@
+{
+  "schema": "ai_committee_3m_ex_ante_v1",
+  "spec_version": "ai_committee_3m_v1.0",
+  "updated_utc": "2026-12-31T11:10:57Z",
+  "signal_date": "20261230",
+  "anchor_date": "20261230",
+  "wig_close": 161660.7344,
+  "last_entry_hash": "6724b56fcf97583f557c1af065fbdb10c5755043d2851518e3a048be0c4b374e",
+  "last_review_signal_date": "20261230",
+  "next_review_signal_date": "20270129",
+  "models_status": {
+    "models_called": [
+      "neon",
+      "opus",
+      "deepseek"
+    ],
+    "models_cached": [],
+    "models_failed": [],
+    "timings": {
+      "neon_s": 90.2,
+      "opus_s": 41.5,
+      "deepseek_s": 6.5
+    }
+  },
+  "last_review_models_status": {
+    "models_called": [
+      "neon",
+      "opus",
+      "deepseek"
+    ],
+    "models_cached": [],
+    "models_failed": [],
+    "timings": {
+      "neon_s": 90.2,
+      "opus_s": 41.5,
+      "deepseek_s": 6.5
+    }
+  },
+  "top12_committee": [
+    {
+      "qm_rank": 1,
+      "ticker": "LPP",
+      "anon_id": "SPOLKA_10",
+      "quality_mom_score": 0.748,
+      "mom_6m": 63.13,
+      "price": 32920.0,
+      "turnover20d": 90923900.0,
+      "neon": {
+        "ai_score": 92,
+        "verdict": "SILNE KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Wybitna dynamika i jakosc zyskow: przychody Q0 +20,8% r/r, EBIT +314,7% r/r (+15,36 pp marzy), ROE 48,99% oraz potezna generacja gotowki (OCF TTM 6966,0 mln zl, OCF/EBIT 1,59, w Q0 az 2777,0 mln zl). Dlug netto (6348,0 mln zl) jest bezpiecznie pokryty rocznym OCF przy rozsadnej wycenie (EY 5,17%).",
+        "ok": true
+      },
+      "opus": {
+        "ai_score": 86,
+        "verdict": "SILNE KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "EBIT Q0 1609 mln (+314,7% r/r, marża +15,4 pp) w pełni pokryty gotówką: OCF Q0 2777 mln, TTM 6966 mln, konwersja 1,59. Dług/kapitał 121,8% (dług netto 6348 mln) jest bezpieczny wobec FCF 2995 mln.",
+        "ok": true
+      },
+      "deepseek": {
+        "ai_score": 82,
+        "verdict": "KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Spółka wykazuje silny wzrost przychodów (20.8% r/r) i EBIT (314.7% r/r) przy wysokiej konwersji gotówki (OCF/EBIT=1.59) i solidnym FCF yield (4.89%). Dług do kapitału 121.8% jest podwyższony, ale nie ekstremalny, a ROE 48.99% i marża operacyjna 16.88% potwierdzają wysoką rentowność.",
+        "ok": true
+      },
+      "models_ok_count": 3,
+      "v_lt30_cnt": 0,
+      "v_lt35_cnt": 0,
+      "v_raw_cnt": 0,
+      "avg2_on": 89.0,
+      "avg3": 86.67
+    },
+    {
+      "qm_rank": 2,
+      "ticker": "CLD",
+      "anon_id": "SPOLKA_03",
+      "quality_mom_score": 0.7242,
+      "mom_6m": 103.97,
+      "price": 131.0,
+      "turnover20d": 525837.0,
+      "neon": {
+        "ai_score": 79,
+        "verdict": "KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Wybitne marze (EBIT 37,26%, netto 32,6%), silna pozycja gotowki netto (-17,5 mln zl dlugu netto, dlug/kapital 1,2%) oraz rosnacy kwartalnie OCF (OCF/EBIT 1,18) przy wzroscie przychodow +29,8% r/r. Ocene lekko tonuje niewielka skala biznesu, zmiennosc kwartalnego EBIT i wysoka wycena (EY 3,12%).",
+        "ok": true
+      },
+      "opus": {
+        "ai_score": 77,
+        "verdict": "KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Mała, wysokomarżowa spółka (marża EBIT 37,3%) z gotówką netto 17,5 mln i konwersją OCF/EBIT 1,18 (OCF Q0 10,8 mln). Przy skali przychodów ok. 16 mln/kw. wyniki są zmienne, np. EBIT Q0 4,9 mln wobec 7,7 mln w Q-1.",
+        "ok": true
+      },
+      "deepseek": {
+        "ai_score": 88,
+        "verdict": "SILNE KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Spółka wykazuje silny wzrost przychodów (29.8% r/r) i EBIT (121.5% r/r) przy wysokiej marży operacyjnej 37.3% i ROE 22.7%. Konwersja gotówki OCF/EBIT 1.18 oraz dodatni FCF (21.4 mln PLN) potwierdzają jakość zysków, a niski dług netto (-17.5 mln PLN) i wskaźnik długu do kapitału 1.2% zapewniają bezpieczeństwo bilansowe.",
+        "ok": true
+      },
+      "models_ok_count": 3,
+      "v_lt30_cnt": 0,
+      "v_lt35_cnt": 0,
+      "v_raw_cnt": 0,
+      "avg2_on": 78.0,
+      "avg3": 81.33
+    },
+    {
+      "qm_rank": 3,
+      "ticker": "WAS",
+      "anon_id": "SPOLKA_05",
+      "quality_mom_score": 0.703,
+      "mom_6m": 54.81,
+      "price": 12.95,
+      "turnover20d": 2805839.0,
+      "neon": {
+        "ai_score": 83,
+        "verdict": "SILNE KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Skokowa poprawa wynikow (przychody Q0 +83,1% r/r, EBIT +251,8% r/r) polaczona z duza gotowka netto (-166,1 mln zl, dlug/kapital 9,9%) i atrakcyjnym FCF yield 10,08% (OCF/EBIT 1,42). Jedynym czynnikiem ryzyka jest sezonowa zmiennosc OCF (ujemne -53,8 mln zl w Q-1, ale odbicie do +66,4 mln zl w Q0).",
+        "ok": true
+      },
+      "opus": {
+        "ai_score": 76,
+        "verdict": "KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Gotówka netto 166 mln (dług/kapitał 9,9%), OCF TTM 161 mln przy konwersji 1,42 i FCF yield 10,1%. Wynik EBIT Q0 33,6 mln (+252% r/r) jest projektowo zmienny, a jednorazowo ujemny OCF -53,8 mln w Q-1 został odrobiony w Q0.",
+        "ok": true
+      },
+      "deepseek": {
+        "ai_score": 88,
+        "verdict": "SILNE KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Spółka wykazuje silny wzrost przychodów (+83% r/r) i EBIT (+252% r/r) przy wysokiej konwersji gotówki (OCF/EBIT=1.42) i ujemnym długu netto (-166 mln PLN). Rentowność ROE 27% i marża operacyjna 14.7% potwierdzają jakość biznesu, a FCF yield 10% wspiera atrakcyjną wycenę.",
+        "ok": true
+      },
+      "models_ok_count": 3,
+      "v_lt30_cnt": 0,
+      "v_lt35_cnt": 0,
+      "v_raw_cnt": 0,
+      "avg2_on": 79.5,
+      "avg3": 82.33
+    },
+    {
+      "qm_rank": 4,
+      "ticker": "ASB",
+      "anon_id": "SPOLKA_08",
+      "quality_mom_score": 0.6726,
+      "mom_6m": 154.79,
+      "price": 167.2,
+      "turnover20d": 36174411.0,
+      "neon": {
+        "ai_score": 64,
+        "verdict": "NEUTRALNIE",
+        "red_flag_veto": false,
+        "thesis": "Imponujacy wzrost skali (przychody Q0 +149,1% r/r, EBIT +237,8% r/r) oraz dobry FCF TTM (737,8 mln zl, FCF yield 7,95%, OCF/EBIT 0,96), ale biznes cechuje bardzo niska marza (EBIT 3,73%, netto 2,52%) i duza zmiennosc kapitalu obrotowego (ujemny OCF -178,4 mln zl w Q0 przy 198,3 mln zl zysku netto).",
+        "ok": true
+      },
+      "opus": {
+        "ai_score": 33,
+        "verdict": "UNIKAJ",
+        "red_flag_veto": true,
+        "thesis": "Przychody rosną +149% r/r do 8408 mln przy marży EBIT tylko 3,7%, a OCF w Q0 wynosi -178 mln i w Q-2 -76 mln. W ostatnich 3 kwartałach OCF to ok. 114 mln wobec EBIT 726 mln (konwersja ok. 0,16), więc zysk rośnie na papierze, a kapitał obrotowy pochłania gotówkę.",
+        "ok": true
+      },
+      "deepseek": {
+        "ai_score": 72,
+        "verdict": "KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Spółka wykazuje silny wzrost przychodów (149% r/r w ostatnim kwartale) i zysków (EBIT +238% r/r), z solidną konwersją gotówki (OCF/EBIT 0.96) i zdrowym bilansem (dług do kapitału 69.6%). Mimo ujemnego OCF w dwóch kwartałach, roczny OCF jest dodatni (866 mln PLN), a FCF yield 7.95% wspiera atrakcyjność. Ryzyko stanowi z",
+        "ok": true
+      },
+      "models_ok_count": 3,
+      "v_lt30_cnt": 0,
+      "v_lt35_cnt": 1,
+      "v_raw_cnt": 1,
+      "avg2_on": 48.5,
+      "avg3": 56.33
+    },
+    {
+      "qm_rank": 5,
+      "ticker": "MBR",
+      "anon_id": "SPOLKA_07",
+      "quality_mom_score": 0.667,
+      "mom_6m": 42.93,
+      "price": 481.0,
+      "turnover20d": 3130657.0,
+      "neon": {
+        "ai_score": 85,
+        "verdict": "SILNE KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Bardzo silny wzrost przychodow (+80,8% Q r/r) i EBIT (+370,5% Q r/r) przy wysokich marzach (EBIT 37,07%, netto 26,92%), ROE 47,96% i zdrowym bilansie (dlug/kapital 76,1%). Wyniki maja pelne pokrycie w gotowce (OCF/EBIT 0,92, dodatni OCF w kazdym kwartale) przy atrakcyjnej wycenie (EY 7,03%, FCF yield 6,43%).",
+        "ok": true
+      },
+      "opus": {
+        "ai_score": 81,
+        "verdict": "KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Silna akceleracja: przychody Q0 150 mln (+80,8% r/r), EBIT 63,1 mln (+370,5%), ROE 48%. Zysk jest pokryty gotówką (OCF TTM 151 mln, konwersja 0,92), a dług/kapitał wynosi 76%.",
+        "ok": true
+      },
+      "deepseek": {
+        "ai_score": 88,
+        "verdict": "SILNE KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Spółka wykazuje bardzo silny wzrost przychodów (+80.8% r/r w ostatnim kwartale) i zysków, wysoką rentowność (marża operacyjna 37.1%, ROE 48.0%) oraz solidną konwersję gotówki (OCF/EBIT 0.92, FCF yield 6.4%). Bilans jest bezpieczny (dług do kapitału 76.1%), a momentum rynkowe potwierdza trend wzrostowy.",
+        "ok": true
+      },
+      "models_ok_count": 3,
+      "v_lt30_cnt": 0,
+      "v_lt35_cnt": 0,
+      "v_raw_cnt": 0,
+      "avg2_on": 83.0,
+      "avg3": 84.67
+    },
+    {
+      "qm_rank": 6,
+      "ticker": "ALE",
+      "anon_id": "SPOLKA_09",
+      "quality_mom_score": 0.6475,
+      "mom_6m": 162.72,
+      "price": 75.65,
+      "turnover20d": 325339525.0,
+      "neon": {
+        "ai_score": 81,
+        "verdict": "KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Wysokiej jakosci, stabilny biznes z rosnacymi wynikami (przychody Q0 +22,4% r/r, EBIT +34,0% r/r), marza EBIT 21,9%, niskim dlugiem (dlug/kapital 55,0%) i silnym OCF (3711,8 mln zl, OCF/EBIT 1,33). Od najwyzszej oceny powstrzymuje wysoka wycena (EY 2,45%, FCF yield 3,14%) po rajdzie 6m (+162,7%).",
+        "ok": true
+      },
+      "opus": {
+        "ai_score": 80,
+        "verdict": "KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Stabilny wzrost EBIT do 790 mln w Q0 (+34% r/r) przy marży 21,9%, OCF TTM 3712 mln (konwersja 1,33) i umiarkowanym długu 55% kapitału. Słaby OCF w Q-2 (125 mln) był jednorazowy, a wycena jest wymagająca (earnings yield 2,45%).",
+        "ok": true
+      },
+      "deepseek": {
+        "ai_score": 82,
+        "verdict": "KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Spółka wykazuje solidny wzrost przychodów i zysków (Q r/r: +22.4% przychody, +34% EBIT, +45.1% zysk netto) przy wysokiej konwersji gotówki (OCF/EBIT=1.33) i zdrowym bilansie (dług/kapitał=55%). Momentum rynkowe jest bardzo silne (3M +55.6%, 6M +162.7%), a wskaźniki rentowności (ROE 17.3%, marża operacyjna 21.9%) potwie",
+        "ok": true
+      },
+      "models_ok_count": 3,
+      "v_lt30_cnt": 0,
+      "v_lt35_cnt": 0,
+      "v_raw_cnt": 0,
+      "avg2_on": 80.5,
+      "avg3": 81.0
+    },
+    {
+      "qm_rank": 7,
+      "ticker": "IMS",
+      "anon_id": "SPOLKA_04",
+      "quality_mom_score": 0.6206,
+      "mom_6m": 114.74,
+      "price": 4.11,
+      "turnover20d": 141764.0,
+      "neon": {
+        "ai_score": 77,
+        "verdict": "KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Dynamiczne przyspieszenie wynikow (przychody Q0 +43,5% r/r, EBIT +73,5% r/r) wsparte zdrowa konwersja gotowki (OCF/EBIT 1,12, dodatni OCF w kazdym kwartale) i rozsadnym bilansem (dlug/kapital 66,3%). Atrakcyjna wycena (EY 7,25%, FCF yield 5,94%) przy mocnym momentum 6m (+114,7%).",
+        "ok": true
+      },
+      "opus": {
+        "ai_score": 66,
+        "verdict": "KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Przychody +43,5% r/r i EBIT +73,5% przy dodatnim OCF w każdym kwartale (TTM 17,6 mln, konwersja 1,12). Skala jest mała, a dług netto 30,5 mln (66% kapitału) jest umiarkowany wobec EBIT TTM ok. 15,7 mln.",
+        "ok": true
+      },
+      "deepseek": {
+        "ai_score": 78,
+        "verdict": "KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Spółka wykazuje silny wzrost przychodów i zysków (Q r/r: +43.5% przychody, +73.5% EBIT, +76.1% zysk netto) przy zdrowej konwersji gotówki (OCF/EBIT=1.12) i umiarkowanym zadłużeniu (dług/kapitał=66.3%). Marże poprawiają się (EBIT +3.33 pp r/r), a ROE 20.7% potwierdza efektywność, choć FCF yield 5.94% jest nieco niższy o",
+        "ok": true
+      },
+      "models_ok_count": 3,
+      "v_lt30_cnt": 0,
+      "v_lt35_cnt": 0,
+      "v_raw_cnt": 0,
+      "avg2_on": 71.5,
+      "avg3": 73.67
+    },
+    {
+      "qm_rank": 8,
+      "ticker": "BFT",
+      "anon_id": "SPOLKA_02",
+      "quality_mom_score": 0.6203,
+      "mom_6m": 76.32,
+      "price": 7120.0,
+      "turnover20d": 73074570.0,
+      "neon": {
+        "ai_score": 87,
+        "verdict": "SILNE KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Powtarzalny, stabilny wzrost przychodow (+27,2% Q r/r) i EBIT (+40,7% Q r/r) przy marzy EBIT 17,77%, ROE 31,9% oraz wysokim OCF powyzej 400 mln zl w kazdym z 4 kwartalow (OCF/EBIT 1,71). Jedyne ograniczenia to umiarkowany FCF yield (2,12%) i podwyzszona dzwignia (dlug/kapital 121,5%).",
+        "ok": true
+      },
+      "opus": {
+        "ai_score": 80,
+        "verdict": "KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Rosnąca jakość: EBIT rośnie kwartał po kwartale ze 167 do 337 mln (+40,7% r/r), marża +2,15 pp, a OCF 1716 mln daje konwersję 1,71. Minusy to wysoki capex (FCF tylko 499 mln) i dług/kapitał 121,5%.",
+        "ok": true
+      },
+      "deepseek": {
+        "ai_score": 82,
+        "verdict": "KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Spółka wykazuje silny wzrost przychodów (36,1% r/r TTM) i EBIT (40,7% r/r) przy wysokiej konwersji gotówki (OCF/EBIT=1,71) i solidnym ROE 31,9%. Bilans umiarkowanie zadłużony (dług do kapitału 121,5%), ale stabilne przepływy operacyjne i rosnące marże wspierają jakość zysków.",
+        "ok": true
+      },
+      "models_ok_count": 3,
+      "v_lt30_cnt": 0,
+      "v_lt35_cnt": 0,
+      "v_raw_cnt": 0,
+      "avg2_on": 83.5,
+      "avg3": 83.0
+    },
+    {
+      "qm_rank": 9,
+      "ticker": "DIG",
+      "anon_id": "SPOLKA_06",
+      "quality_mom_score": 0.5951,
+      "mom_6m": 57.89,
+      "price": 320.2,
+      "turnover20d": 5586840.0,
+      "neon": {
+        "ai_score": 59,
+        "verdict": "NEUTRALNIE",
+        "red_flag_veto": false,
+        "thesis": "Mimo wysokiej marzy EBIT (39,02%) i solidnej konwersji gotowki (OCF/EBIT 1,28, dodatni OCF we wszystkich kwartalach), spolka wykazuje gleboka kompresje marzy EBIT (-12,87 pp r/r), wysokie zadluzenie (dlug/kapital 196,4%) oraz slabe momentum 3m (-20,0%) przy wymagajacej wycenie (EY 3,56%).",
+        "ok": true
+      },
+      "opus": {
+        "ai_score": 57,
+        "verdict": "NEUTRALNIE",
+        "red_flag_veto": false,
+        "thesis": "Przychody +153,9% r/r i dobra konwersja 1,28 (OCF TTM 106 mln), ale marża EBIT spada o 12,9 pp. Dług netto 240,6 mln (196,4% kapitału, ok. 2,9x EBIT TTM) jest wysoki, a momentum 3M wynosi -20%.",
+        "ok": true
+      },
+      "deepseek": {
+        "ai_score": 55,
+        "verdict": "NEUTRALNIE",
+        "red_flag_veto": false,
+        "thesis": "Spółka wykazuje bardzo wysoką dynamikę przychodów (153.9% r/r) i solidną konwersję gotówki (OCF/EBIT=1.28), ale wysoki dług netto (240.56 mln PLN) i wskaźnik długu do kapitału 196.4% stanowią istotne ryzyko bilansowe. Marża operacyjna spadła o 12.87 pp r/r, a momentum 3-miesięczne jest ujemne (-20%), co sugeruje możliw",
+        "ok": true
+      },
+      "models_ok_count": 3,
+      "v_lt30_cnt": 0,
+      "v_lt35_cnt": 0,
+      "v_raw_cnt": 0,
+      "avg2_on": 58.0,
+      "avg3": 57.0
+    },
+    {
+      "qm_rank": 10,
+      "ticker": "CMP",
+      "anon_id": "SPOLKA_11",
+      "quality_mom_score": 0.5593,
+      "mom_6m": 122.98,
+      "price": 130.0,
+      "turnover20d": 2389692.0,
+      "neon": {
+        "ai_score": 56,
+        "verdict": "NEUTRALNIE",
+        "red_flag_veto": false,
+        "thesis": "Zdrowy bilans (dlug/kapital 26,2%) i dobra konwersja gotowki TTM (OCF/EBIT 1,38), jednak wzrost przychodow jest slaby (+4,5% Q r/r przy spadku kw/kw do 198,5 mln zl), a OCF jest mocno niestabilny (ujemny w Q-2: -28,9 mln zl i Q0: -2,2 mln zl). Wycena (EY 3,21%) jest wymagajaca po wzroscie kursu o 123,0% w 6m.",
+        "ok": true
+      },
+      "opus": {
+        "ai_score": 47,
+        "verdict": "NEUTRALNIE",
+        "red_flag_veto": false,
+        "thesis": "Konwersja TTM 1,38 opiera się wyłącznie na Q-3 (OCF 139,7 mln). W ostatnich 3 kwartałach OCF wynosi ok. 7 mln przy EBIT 82 mln, z ujemnym OCF w Q-2 i Q0, a przychody Q0 spadły do 198,5 mln. To prawdopodobnie sezonowość przy niskim długu (26,2%), ale wymaga potwierdzenia.",
+        "ok": true
+      },
+      "deepseek": {
+        "ai_score": 72,
+        "verdict": "KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Spółka wykazuje solidną rentowność (ROE 17.4%, marża operacyjna 11%) i dobrą konwersję gotówki (OCF/EBIT 1.38), ale zmienność kwartalnych przepływów operacyjnych (od -28.9 do 139.7 mln PLN) wymaga monitorowania. Wskaźniki zadłużenia są bezpieczne (dług do kapitału 26.2%), a momentum rynkowe jest silne (wzrost 123% w 6 ",
+        "ok": true
+      },
+      "models_ok_count": 3,
+      "v_lt30_cnt": 0,
+      "v_lt35_cnt": 0,
+      "v_raw_cnt": 0,
+      "avg2_on": 51.5,
+      "avg3": 58.33
+    },
+    {
+      "qm_rank": 11,
+      "ticker": "VOX",
+      "anon_id": "SPOLKA_12",
+      "quality_mom_score": 0.5506,
+      "mom_6m": 59.19,
+      "price": 157.6,
+      "turnover20d": 990706.0,
+      "neon": {
+        "ai_score": 89,
+        "verdict": "SILNE KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Wzorcowa powtarzalnosc wynikow: EBIT i zysk netto rosna kwartal po kwartale (+33,6% Q r/r) przy wysokiej marzy operacyjnej 25,8%, ROE 27,01% i bardzo niskim zadluzeniu (dlug/kapital 34,9%). Stabilny, dodatni OCF w kazdym kwartale (OCF/EBIT 1,14) idzie w parze z atrakcyjna wycena (EY 7,77%).",
+        "ok": true
+      },
+      "opus": {
+        "ai_score": 85,
+        "verdict": "SILNE KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Powtarzalna jakość: EBIT rośnie systematycznie z 33,9 do 49,0 mln (+33,6% r/r, marża +5,8 pp do 25,8% TTM), a OCF jest dodatni w każdym kwartale (TTM 192,8 mln, konwersja 1,14). Bilans jest zdrowy (dług/kapitał 34,9%) przy atrakcyjnym earnings yield 7,77%.",
+        "ok": true
+      },
+      "deepseek": {
+        "ai_score": 82,
+        "verdict": "KUPUJ",
+        "red_flag_veto": false,
+        "thesis": "Spółka wykazuje solidną jakość: marża operacyjna TTM 25.8%, ROE 27.0%, konwersja OCF/EBIT 1.14, FCF yield 4.5%, umiarkowane zadłużenie (dług/kapitał 34.9%). Momentum 6M +59.2%, wzrost EBIT r/r +33.6%, poprawa marży o 5.84 pp. Brak czerwonych flag.",
+        "ok": true
+      },
+      "models_ok_count": 3,
+      "v_lt30_cnt": 0,
+      "v_lt35_cnt": 0,
+      "v_raw_cnt": 0,
+      "avg2_on": 87.0,
+      "avg3": 85.33
+    },
+    {
+      "qm_rank": 12,
+      "ticker": "ZAB",
+      "anon_id": "SPOLKA_01",
+      "quality_mom_score": 0.5446,
+      "mom_6m": 41.44,
+      "price": 31.5,
+      "turnover20d": 26331586.0,
+      "neon": {
+        "ai_score": 52,
+        "verdict": "NEUTRALNIE",
+        "red_flag_veto": false,
+        "thesis": "Bardzo silna generacja gotowki (OCF TTM 4480,4 mln zl, FCF yield 13,88%, OCF/EBIT 1,96) i wzrost EBIT Q0 o 21,2% r/r, jednak ocene mocno obniza wysokie zadluzenie bilansowe (dlug/kapital 344,9%, dlug netto 8113,1 mln zl) oraz niska marza netto (4,34%) ze strata netto -73,0 mln zl w Q-2.",
+        "ok": true
+      },
+      "opus": {
+        "ai_score": 50,
+        "verdict": "NEUTRALNIE",
+        "red_flag_veto": false,
+        "thesis": "Gotówka bardzo mocna (OCF TTM 4480 mln, konwersja 1,96, FCF yield 13,9%), ale dług/kapitał 344,9% (dług netto 8113 mln) i strata netto -73 mln w Q-2 przy marży operacyjnej 7,6% czynią z niej mocno lewarowaną, cykliczną spółkę. ROE 47,8% wynika głównie z dźwigni, a dług netto to ok. 1,9x FCF, więc nie jest to pułapka go",
+        "ok": true
+      },
+      "deepseek": {
+        "ai_score": 55,
+        "verdict": "NEUTRALNIE",
+        "red_flag_veto": false,
+        "thesis": "Spółka wykazuje solidny wzrost przychodów i EBIT oraz bardzo dobrą konwersję gotówki (OCF/EBIT=1.96), ale wysoki dług netto (8113 mln PLN) i wskaźnik długu do kapitału 344.9% stanowią istotne ryzyko bilansowe. Mimo dodatnich przepływów i poprawy marż, wysoka dźwignia finansowa ogranicza ocenę jakości biznesu.",
+        "ok": true
+      },
+      "models_ok_count": 3,
+      "v_lt30_cnt": 0,
+      "v_lt35_cnt": 0,
+      "v_raw_cnt": 0,
+      "avg2_on": 51.0,
+      "avg3": 52.33
+    }
+  ]
+}
