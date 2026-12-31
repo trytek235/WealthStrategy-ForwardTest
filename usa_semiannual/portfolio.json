@@ -2,7 +2,7 @@
   "schema": "usa_semiannual_ex_ante_portfolio_v1",
   "spec_version": "usa_semiannual_v1.0",
   "created_at_utc": "2026-12-26T20:47:20Z",
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "variants": {
     "USA_SEMI_PURE_TOP3": {
       "status": "WAITING_FOR_SIGNAL",
@@ -13,8 +13,67 @@
       "cash_gross": 1.0,
       "units_gross": {},
       "entry_prices": {},
-      "pending": null,
-      "last_signal_cycle": null,
+      "pending": {
+        "cycle_id": "2027-H1",
+        "signal_date": "2026-12-31",
+        "target": {
+          "S": 0.333333,
+          "RBRK": 0.333333,
+          "ANF": 0.333333
+        },
+        "selection_details": [
+          {
+            "ticker": "S",
+            "short_name": "SentinelOne, Inc.",
+            "quote_type": "EQUITY",
+            "mom_6m_pct": 131.64,
+            "price_start": 16.97,
+            "price_signal": 39.31,
+            "dv_q_musd": 332.5,
+            "rec_key": "buy",
+            "rec_mean": 2.06,
+            "num_analysts": 30,
+            "target_mean": 32.8,
+            "upside_pct": -16.6,
+            "rev_growth_pct": 21.5,
+            "forward_pe": 81.2
+          },
+          {
+            "ticker": "RBRK",
+            "short_name": "Rubrik, Inc.",
+            "quote_type": "EQUITY",
+            "mom_6m_pct": 108.52,
+            "price_start": 80.28,
+            "price_signal": 167.4,
+            "dv_q_musd": 441.4,
+            "rec_key": "strong_buy",
+            "rec_mean": 1.2,
+            "num_analysts": 29,
+            "target_mean": 125.28,
+            "upside_pct": -25.2,
+            "rev_growth_pct": 31.8,
+            "forward_pe": 192.7
+          },
+          {
+            "ticker": "ANF",
+            "short_name": "Abercrombie & Fitch Company",
+            "quote_type": "EQUITY",
+            "mom_6m_pct": 107.3,
+            "price_start": 90.01,
+            "price_signal": 186.59,
+            "dv_q_musd": 201.8,
+            "rec_key": "buy",
+            "rec_mean": 2.13,
+            "num_analysts": 11,
+            "target_mean": 190.36,
+            "upside_pct": 2.0,
+            "rev_growth_pct": 11.2,
+            "forward_pe": 13.9
+          }
+        ],
+        "analyst_relaxed_filter": false
+      },
+      "last_signal_cycle": "2027-H1",
       "active_cycle_id": null,
       "start_bench": null,
       "rebalance_history": [],
@@ -40,8 +99,67 @@
       "cash_gross": 1.0,
       "units_gross": {},
       "entry_prices": {},
-      "pending": null,
-      "last_signal_cycle": null,
+      "pending": {
+        "cycle_id": "2027-H1",
+        "signal_date": "2026-12-31",
+        "target": {
+          "RBRK": 0.333333,
+          "GKOS": 0.333333,
+          "ZETA": 0.333333
+        },
+        "selection_details": [
+          {
+            "ticker": "RBRK",
+            "short_name": "Rubrik, Inc.",
+            "quote_type": "EQUITY",
+            "mom_6m_pct": 108.52,
+            "price_start": 80.28,
+            "price_signal": 167.4,
+            "dv_q_musd": 441.4,
+            "rec_key": "strong_buy",
+            "rec_mean": 1.2,
+            "num_analysts": 29,
+            "target_mean": 125.28,
+            "upside_pct": -25.2,
+            "rev_growth_pct": 31.8,
+            "forward_pe": 192.7
+          },
+          {
+            "ticker": "GKOS",
+            "short_name": "Glaukos Corporation",
+            "quote_type": "EQUITY",
+            "mom_6m_pct": 94.74,
+            "price_start": 139.76,
+            "price_signal": 272.17,
+            "dv_q_musd": 308.0,
+            "rec_key": "strong_buy",
+            "rec_mean": 1.38,
+            "num_analysts": 13,
+            "target_mean": 282.23,
+            "upside_pct": 3.7,
+            "rev_growth_pct": 58.0,
+            "forward_pe": 193.1
+          },
+          {
+            "ticker": "ZETA",
+            "short_name": "Zeta Global Holdings Corp.",
+            "quote_type": "EQUITY",
+            "mom_6m_pct": 85.65,
+            "price_start": 19.68,
+            "price_signal": 36.53,
+            "dv_q_musd": 174.8,
+            "rec_key": "strong_buy",
+            "rec_mean": 1.4,
+            "num_analysts": 14,
+            "target_mean": 43.29,
+            "upside_pct": 18.5,
+            "rev_growth_pct": 46.1,
+            "forward_pe": 26.3
+          }
+        ],
+        "analyst_relaxed_filter": false
+      },
+      "last_signal_cycle": "2027-H1",
       "active_cycle_id": null,
       "start_bench": null,
       "rebalance_history": [],

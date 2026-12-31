@@ -1,7 +1,7 @@
 {
   "schema": "ai_analyst_deep_duel_shadow_v1",
   "spec_version": "ai_deep_duel_v1.0",
-  "updated_utc": "2026-12-30T20:56:20Z",
+  "updated_utc": "2026-12-31T20:38:48Z",
   "signal_date": "20261230",
   "anchor_date": "20261228",
   "wig_close": 161660.7344,
@@ -18,10 +18,10 @@
       "stats": {
         "model": "gemma4:12b",
         "think": false,
-        "llm_calls_made": 6,
+        "llm_calls_made": 0,
         "llm_fallbacks": 0,
-        "total_llm_seconds": 248.0,
-        "avg_llm_seconds": 41.34,
+        "total_llm_seconds": 0.0,
+        "avg_llm_seconds": 0.0,
         "avg_thinking_chars": 0.0
       },
       "top3_picks": [
@@ -1522,11 +1522,11 @@
       "stats": {
         "model": "qwen3.5:9b",
         "think": true,
-        "llm_calls_made": 6,
+        "llm_calls_made": 0,
         "llm_fallbacks": 0,
-        "total_llm_seconds": 599.9,
-        "avg_llm_seconds": 99.98,
-        "avg_thinking_chars": 11120.3
+        "total_llm_seconds": 0.0,
+        "avg_llm_seconds": 0.0,
+        "avg_thinking_chars": 0.0
       },
       "top3_picks": [
         {

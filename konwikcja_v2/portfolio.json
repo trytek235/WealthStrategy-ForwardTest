@@ -323,7 +323,7 @@
   },
   "v1_veterans_fast_rotation_live_since_2026_10_16": {
     "note": "Weterani v1 (ANALYSTS) + obrot >= progu spec (mediana 20 sesji, dni bez obrotu = 0) + bufor TOP 5. Przeglady wg kalendarza sesji (ostatnia sesja tygodnia / co drugiego tygodnia / miesiaca), wykonanie T+1 Close, buy-and-hold miedzy rebalansami. Stan zamrozony w ledger.jsonl. Odcinek do daty bootstrapu = RETROACTIVE_BOOTSTRAP (warianty 4-7 zaprojektowano 2026-11-20 po obejrzeniu tego okresu).",
-    "state_source": "incremental",
+    "state_source": "frozen_entry",
     "4_V1_VET_MONTHLY_BUF5": {
       "registration_type": "RETROACTIVE_BOOTSTRAP",
       "bootstrap_as_of": "20261123",

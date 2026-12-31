@@ -1,7 +1,7 @@
 {
   "schema": "ai_v2_espi_pit_ex_ante_v1",
   "spec_version": "ai_v2_espi_pit_v1.1",
-  "updated_utc": "2026-12-30T21:24:10Z",
+  "updated_utc": "2026-12-31T20:39:58Z",
   "signal_date": "20261230",
   "anchor_date": "20261228",
   "wig_close": 161660.7344,
@@ -9,9 +9,9 @@
   "last_entry_hash": "d16eff85b00011de65db49ac1f802d57c0a829e90f95ecea635011dea9f13392",
   "universe_pit_count": 163,
   "mech_vetoed_count": 34,
-  "llm_calls_made": 15,
+  "llm_calls_made": 0,
   "llm_fallbacks": 0,
-  "total_llm_seconds": 1585.6,
+  "total_llm_seconds": 0.0,
   "vetoed_by_ai": [
     "BFT",
     "CMP",

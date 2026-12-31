@@ -1,14 +1,14 @@
 {
   "schema": "ai_fundamental_analyst_shadow_v1",
   "spec_version": "ai_analyst_v1.0",
-  "updated_utc": "2026-12-30T20:40:39Z",
+  "updated_utc": "2026-12-31T20:38:09Z",
   "signal_date": "20261230",
   "anchor_date": "20261203",
   "wig_close": 161660.7344,
   "model": "qwen3.5:9b",
   "last_entry_hash": "24f0a020488568130e3e27ea3df10de617b879a9dfaa617a7d52cb877ee71a0f",
   "yf_fundamentals_ok": 30,
-  "llm_calls_made": 12,
+  "llm_calls_made": 1,
   "top3_picks": [
     {
       "ticker": "WAS",
@@ -1290,11 +1290,11 @@
       "ai_score": 35,
       "verdict": "UNIKAJ",
       "red_flag_veto": true,
-      "thesis": "Spółka znajduje się w kryzysie płynnościowym z negatywną wolną gotówką (-650 mln PLN) i drastycznym spadkiem przychodów o 50,3% r/r, co jest potwierdzone przez głębokie straty operacyjne (marża netto -13,54%) oraz ekstremalnie wysoki wskaźnik P/E trailing wynoszący 200.",
+      "thesis": "Spółka znajduje się w kryzysie płynnościowym z negatywną wolną gotówką (-650 mln PLN) i drastycznym spadkiem przychodów o 50,3% r/r, co przy PE trailing wynoszącym 200 wskazuje na całkowite braki w fundamentach. Negatywny ROE (-7,47%) oraz wysoki dług do kapitału (90,4%) potwierdzają nieopłacalność inwestycji.",
       "bull_points": [],
       "bear_points": [
-        "Drastyczny spadek przychodów o 50,3% r/r i negatywna wolna gotówka (-650 mln PLN) wskazują na utratę modelu biznesowego.",
-        "Ekstremalnie wysoki wskaźnik P/E trailing (200) oraz dodatnia wartość EV/EBITDA (-52,7) wynikająca ze strat operacyjnych sugerują fundamentalną niewydolność fin"
+        "Drastyczny spadek przychodów o -50,3% r/r i negatywna wolna gotówka (-650,67 mln PLN) wskazują na utratę modelu biznesowego.",
+        "Głębokie straty operacyjne (marża netto -13,54%) oraz ekstremalnie wysoka wycena PE trailing (200x) przy negatywnym EBITDA."
       ],
       "llm_fallback": false,
       "momentum": 41.78,

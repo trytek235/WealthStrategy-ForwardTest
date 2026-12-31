@@ -1,6 +1,6 @@
 {
   "as_of_market_date": "2026-12-30",
-  "last_updated": "2026-12-30 22:24:30",
+  "last_updated": "2026-12-31 21:41:55",
   "excess_return_note": "Excess return obliczane względem indeksu cenowego mWIG40 (czysty wzrost kursu, bez dywidend).",
   "active_strategies": [
     {
@@ -39,7 +39,7 @@
       "excess_return_vs_mwig40tr_pct": -8.68,
       "intra_cycle_min_ret_pct": -18.78,
       "intra_cycle_max_ret_pct": 1.72,
-      "calendar_days_in_trade": 97,
+      "calendar_days_in_trade": 98,
       "sessions_in_trade": 67
     },
     {
@@ -86,7 +86,7 @@
       "excess_return_vs_mwig40tr_pct": -8.83,
       "intra_cycle_min_ret_pct": -16.93,
       "intra_cycle_max_ret_pct": 1.64,
-      "calendar_days_in_trade": 97,
+      "calendar_days_in_trade": 98,
       "sessions_in_trade": 67
     }
   ]

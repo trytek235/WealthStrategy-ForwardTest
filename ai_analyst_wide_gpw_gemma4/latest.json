@@ -1,7 +1,7 @@
 {
   "schema": "ai_analyst_wide_gpw_gemma4_shadow_v1",
   "spec_version": "ai_wide_gpw_gemma4_v1.0",
-  "updated_utc": "2026-12-30T20:41:54Z",
+  "updated_utc": "2026-12-31T20:38:38Z",
   "signal_date": "20261230",
   "anchor_date": "20261216",
   "wig_close": 161660.7344,
@@ -10,7 +10,7 @@
   "screened_liquid_count": 169,
   "screened_sma200_count": 97,
   "yf_fundamentals_ok": 97,
-  "llm_calls_made": 6,
+  "llm_calls_made": 0,
   "top3_picks": [
     {
       "ticker": "WAS",
