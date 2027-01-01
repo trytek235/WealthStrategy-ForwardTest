@@ -2,11 +2,11 @@
   "schema": "usa_semiannual_ex_ante_v1",
   "spec_version": "usa_semiannual_v1.0",
   "as_of": "2026-12-31",
-  "updated_at_utc": "2026-12-31T20:41:48Z",
+  "updated_at_utc": "2027-01-01T20:39:16Z",
   "next_signal_date": "2027-06-30",
   "benchmarks_close": {
-    "^GSPC": 7263.45,
-    "^IXIC": 24480.99
+    "^GSPC": 7265.61,
+    "^IXIC": 24493.17
   },
   "variants": {
     "USA_SEMI_PURE_TOP3": {
