@@ -1,7 +1,7 @@
 {
   "schema": "konwikcja_v3_shadow_v1",
   "spec_version": "v3.0",
-  "updated_utc": "2027-01-01T20:36:28Z",
+  "updated_utc": "2027-01-02T20:37:43Z",
   "signal_date": "20261230",
   "anchor_date": "20261124",
   "wig_close": 161660.7344,
@@ -11,7 +11,7 @@
     "pool_size": 30,
     "mapped_bankier_count": 30,
     "espi_items_45d": 217,
-    "espi_archived_added": 2,
+    "espi_archived_added": 1,
     "rek_items_120d": 37,
     "rek_archived_added": 0,
     "knf_shorts_total": 29,

@@ -1,7 +1,7 @@
 {
   "schema": "ai_v2_espi_pit_ex_ante_v1",
   "spec_version": "ai_v2_espi_pit_v1.1",
-  "updated_utc": "2027-01-01T20:38:50Z",
+  "updated_utc": "2027-01-02T20:40:55Z",
   "signal_date": "20261230",
   "anchor_date": "20261228",
   "wig_close": 161660.7344,
